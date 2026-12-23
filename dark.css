@@ -1,0 +1,61 @@
+:root {
+  color-scheme: dark;
+  --page: #0b182c;
+  --surface: #1c3351;
+  --ink: #f5faff;
+  --text: #c3daef;
+  --muted: #b6cce2;
+  --blue: #50c4ff;
+  --link: #72d3ff;
+  --line: #263d58;
+  --sky: linear-gradient(175deg, #0e1c3b 5%, #153164 58%, #3159a0);
+  --guides: #122541;
+  --edge: #091425;
+  --outline: #365774;
+  --panel: #132945;
+  --hover: #29496c;
+  --burst: #1b57a8;
+  --rays: #2263b8;
+}
+
+.sky::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url(assets/stars.svg) center top / 43rem auto repeat;
+  pointer-events: none;
+  mask-image: radial-gradient(ellipse 42% 72% at 50% 40%, transparent 50%, #000 95%);
+}
+.hero::before {
+  mask-image: radial-gradient(ellipse 27% 50% at max(24%, 50% - 23rem) 50%, transparent 58%, #000 100%);
+}
+
+.clouds {
+  background-image: url(assets/moon.svg);
+  opacity: 1;
+}
+.clouds::before, .clouds::after { opacity: .09; }
+
+.stores a {
+  background-color: #08172e;
+  outline: 1px solid #5384af;
+  outline-offset: -1px;
+}
+.stores a:hover { outline-color: #b3e4ff; }
+.stores a:focus-visible { outline: 3px solid var(--link); outline-offset: 5px; }
+dialog::backdrop { background: #020b1dc9; }
+.theme-toggle { color: #ffcd36; background: #233d60; }
+.theme-toggle .moon { display: none; }
+.theme-toggle .sun { display: block; }
+
+@media (max-width: 800px) {
+  .hero::before {
+    mask-image: radial-gradient(ellipse 55% 40% at 50% 30%, transparent 65%, #000 100%);
+  }
+  .clouds { width: 10vw; height: 9vw; left: 87%; top: 15%; }
+  .clouds::before { right: 79vw; }
+}
+@media (max-width: 350px) {
+  .clouds { background-image: none; }
+}

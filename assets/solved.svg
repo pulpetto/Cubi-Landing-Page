@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 210 156">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .shadow { fill: #203857; }
+    }
+  </style>
+  <defs><path id="spark" d="M0-15Q2-2 13 0 2 2 0 15-2 2-13 0-2-2 0-15Z"/></defs>
+  <ellipse cx="105" cy="146" rx="54" ry="7" class="shadow" fill="#dcf7da"/>
+  <g transform="translate(113 28) rotate(8) scale(.9)">
+    <path d="M0 0 60 28v65l-60 30-60-30V28Z" fill="#183652" stroke="#183652" stroke-linejoin="round" stroke-width="6"/>
+    <g transform="matrix(.4 .187 -.4 .187 0 0)">
+      <rect x="4" y="4" width="42" height="42" rx="8" fill="#ffd218"/>
+      <rect x="54" y="4" width="42" height="42" rx="8" fill="#ffd218"/>
+      <rect x="104" y="4" width="42" height="42" rx="8" fill="#ffd218"/>
+      <rect x="4" y="54" width="42" height="42" rx="8" fill="#ffd218"/>
+      <rect x="54" y="54" width="42" height="42" rx="8" fill="#ffd218"/>
+      <rect x="104" y="54" width="42" height="42" rx="8" fill="#ffd218"/>
+      <rect x="4" y="104" width="42" height="42" rx="8" fill="#ffd218"/>
+      <rect x="54" y="104" width="42" height="42" rx="8" fill="#ffd218"/>
+      <rect x="104" y="104" width="42" height="42" rx="8" fill="#ffd218"/>
+    </g>
+    <g transform="matrix(.4 .2 0 .433 -60 28)">
+      <rect x="4" y="4" width="42" height="42" rx="8" fill="#1eb4fe"/>
+      <rect x="54" y="4" width="42" height="42" rx="8" fill="#1eb4fe"/>
+      <rect x="104" y="4" width="42" height="42" rx="8" fill="#1eb4fe"/>
+      <rect x="4" y="54" width="42" height="42" rx="8" fill="#1eb4fe"/>
+      <rect x="54" y="54" width="42" height="42" rx="8" fill="#1eb4fe"/>
+      <rect x="104" y="54" width="42" height="42" rx="8" fill="#1eb4fe"/>
+      <rect x="4" y="104" width="42" height="42" rx="8" fill="#1eb4fe"/>
+      <rect x="54" y="104" width="42" height="42" rx="8" fill="#1eb4fe"/>
+      <rect x="104" y="104" width="42" height="42" rx="8" fill="#1eb4fe"/>
+    </g>
+    <g transform="matrix(.4 -.2 0 .433 0 58)">
+      <rect x="4" y="4" width="42" height="42" rx="8" fill="#ff565b"/>
+      <rect x="54" y="4" width="42" height="42" rx="8" fill="#ff565b"/>
+      <rect x="104" y="4" width="42" height="42" rx="8" fill="#ff565b"/>
+      <rect x="4" y="54" width="42" height="42" rx="8" fill="#ff565b"/>
+      <rect x="54" y="54" width="42" height="42" rx="8" fill="#ff565b"/>
+      <rect x="104" y="54" width="42" height="42" rx="8" fill="#ff565b"/>
+      <rect x="4" y="104" width="42" height="42" rx="8" fill="#ff565b"/>
+      <rect x="54" y="104" width="42" height="42" rx="8" fill="#ff565b"/>
+      <rect x="104" y="104" width="42" height="42" rx="8" fill="#ff565b"/>
+    </g>
+  </g>
+  <g fill="#ffc50d" transform="translate(96 31) rotate(-16)">
+    <path d="m-26 8-7-27 21 13L0-27 12-6l21-13-7 27Z"/>
+    <circle cx="-33" cy="-19" r="4.5"/><circle cy="-24" r="4.5"/><circle cx="33" cy="-19" r="4.5"/>
+    <rect x="-28" y="4" width="56" height="9" rx="4.5" fill="#ff9625"/>
+    <path d="M-21-5l-3-4" stroke="#fff491" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g fill="#ffc400">
+    <use xlink:href="#spark" transform="translate(29 44)"/>
+    <use xlink:href="#spark" transform="translate(178 36) scale(1.3)"/>
+    <use xlink:href="#spark" transform="translate(185 106) scale(.7)"/>
+    <use xlink:href="#spark" transform="translate(28 108) scale(.65)"/>
+  </g>
+  <path d="m32 80-9 4m136 41 6 8" stroke="#4fd522" stroke-width="7" stroke-linecap="round"/>
+</svg>

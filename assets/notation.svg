@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .sky { fill: #28679f; }
+      .wave { fill: #1d5185; }
+    }
+  </style>
+  <path class="sky" fill="#b8eeff" d="M0 0h360v180H0z"/>
+  <path class="wave" fill="#94e0ff" d="M0 131C69 153 126 36 198 47s74 77 162 25v108H0Z"/>
+  <g transform="translate(180 90) scale(.58) translate(-181 -91)">
+  <g fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M60 55q17-29 56-23m-9-13 13 14-16 10M308 118q-7 32-49 32m9-14-12 15 13 12"/>
+  </g>
+  <g transform="translate(46 78) rotate(-14 40 40)">
+    <rect x="0" y="7" width="77" height="77" rx="17" fill="#e43743"/>
+    <rect width="77" height="77" rx="17" fill="#ff5c60"/>
+    <path d="M25 57V20h15a12 12 0 0 1 0 24H25m14 0 13 13" fill="none" stroke="white" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(134 35) rotate(6 40 40)">
+    <rect y="8" width="87" height="87" rx="18" fill="#fb901f"/>
+    <rect width="87" height="87" rx="18" fill="#ffc416"/>
+    <path d="M26 23v24a17.5 17.5 0 0 0 35 0V23" fill="none" stroke="white" stroke-width="13" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(238 47) rotate(17 35 35)">
+    <rect y="7" width="70" height="70" rx="15" fill="#0675c8"/>
+    <rect width="70" height="70" rx="15" fill="#07a4ff"/>
+    <path d="M24 52V18h25M24 36h18" fill="none" stroke="white" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  </g>
+</svg>

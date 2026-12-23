@@ -10,17 +10,6 @@
   --link: #1899d6;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --ink: #f1f7fb;
-    --muted: #a6b4bd;
-    --line: #37464f;
-    --surface: #1a252c;
-    --page: #131f24;
-    --link: #49c0f8;
-  }
-}
-
 * {
   box-sizing: border-box;
 }

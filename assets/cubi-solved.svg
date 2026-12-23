@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 560" fill="none">
+  <defs>
+    <path id="shine" d="M0-23C3-7 6-4 19 0 6 4 3 7 0 23-3 7-6 4-19 0-6-4-3-7 0-23Z"/>
+    <g id="row">
+      <rect x="3" y="3" width="44" height="44" rx="8"/>
+      <rect x="53" y="3" width="44" height="44" rx="8"/>
+      <rect x="103" y="3" width="44" height="44" rx="8"/>
+    </g>
+    <g id="face">
+      <use xlink:href="#row"/>
+      <use xlink:href="#row" y="50"/>
+      <use xlink:href="#row" y="100"/>
+    </g>
+  </defs>
+
+  <!-- Confetti and glints -->
+  <g stroke-linecap="round">
+    <path d="m108 60 11 19M561 182l15-9M519 482l7 14" stroke="#ff5366" stroke-width="11"/>
+    <path d="m32 338-6 14M557 86l10-17M228 527l-9 12" stroke="#159afa" stroke-width="11"/>
+    <path d="m473 44 3-13M578 437l13 7" stroke="#ffb400" stroke-width="10"/>
+    <path d="M146 173q-17-11-37-15M153 153l-12-19M137 197l-43 4" stroke="#fff" stroke-width="9"/>
+    <use xlink:href="#shine" x="204" y="55" fill="#ffbf00"/>
+    <use xlink:href="#shine" x="61" y="242" fill="#ffbf00" transform="rotate(-8 61 242)"/>
+    <use xlink:href="#shine" x="516" y="129" fill="#fff" transform="translate(516 129) scale(1.3) translate(-516 -129)"/>
+    <use xlink:href="#shine" x="60" y="457" fill="#fff"/>
+    <use xlink:href="#shine" x="390" y="517" fill="#ffbf00" transform="translate(390 517) scale(.73) translate(-390 -517)"/>
+    <circle cx="602" cy="128" r="6" fill="#fff"/>
+    <circle cx="280" cy="38" r="5" fill="#fff"/>
+    <circle cx="60" cy="119" r="5" fill="#16aff9"/>
+    <circle cx="309" cy="503" r="7" fill="#fff"/>
+  </g>
+
+  <!-- Curled tail -->
+  <path fill="#39b624" d="M386 343c62 27 80-31 93-72 20-66 87-84 123-42 46 53 7 157-85 194-45 18-99 15-135-2Z"/>
+  <path fill="#66d500" d="M418 355c50-1 48-84 76-117 32-37 84-42 112-7 40 51-2 137-78 167-48 18-86 12-117-6Z"/>
+  <path d="M459 389c58 11 130-57 122-111-6-44-64-39-70 2-6 39 36 42 39 13 1-7-2-12-7-12" stroke="#33b320" stroke-width="16" stroke-linecap="round"/>
+  <path d="M484 267c14-38 49-58 82-49" stroke="#94ea13" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- Back, belly and legs -->
+  <path fill="#38b723" d="M432 206q66 8 54 62 37 25 8 64 16 54-45 67l-34-62Z"/>
+  <path fill="#63d000" d="M198 279c4-56 114-123 197-74 82 48 107 160 62 211-36 42-150 69-228 11-56-42-38-94-31-148Z"/>
+  <path fill="#acec34" d="M248 234c95-18 159 84 127 160-19 44-81 70-139 37-41-23-54-87-43-132Z"/>
+  <path fill="#d4f96c" d="M256 289c76-23 120 86 55 140l-54 15-60-88Z"/>
+  <g fill="#4abd0b">
+    <circle cx="451" cy="281" r="11"/>
+    <circle cx="466" cy="311" r="6"/>
+    <circle cx="439" cy="307" r="6"/>
+  </g>
+  <path fill="#38b723" d="M373 377c18-23 63-17 73 13l9 52-56 25c-37-25-48-61-26-90Z"/>
+  <path fill="#67d600" d="M384 373c34-25 76 8 71 52l-2 19-9 21c-44 17-92-64-60-92Z"/>
+  <g id="foot" transform="rotate(32 445 456)">
+    <path fill="#47bb13" d="M398 447c1-26 20-43 40-37 11-23 38-23 41-1 18-1 25 20 11 32 11 4 11 21-1 28-14 8-29 1-37 9-27 31-63 7-54-31Z"/>
+    <path fill="#79de00" d="M402 454c0-32 19-42 36-44 11-23 38-23 41-1 18-1 25 20 11 32 11 4 11 21-1 28-14 8-25-7-44 5-27 17-43 1-43-20Z"/>
+    <ellipse cx="432" cy="450" rx="19" ry="15" fill="#b9f346" transform="rotate(-32 432 450)"/>
+    <g fill="#c6f660">
+      <circle cx="461" cy="410" r="9"/><circle cx="480" cy="426" r="8"/><circle cx="481" cy="453" r="7"/>
+    </g>
+  </g>
+  <path fill="#3db819" d="M253 412q32 84-45 102c-46 12-84-30-78-63l56-42Z"/>
+  <use xlink:href="#foot" transform="translate(550 85) scale(-.88 .88)"/>
+
+  <!-- Head and crest -->
+  <path fill="#35b123" d="M181 198c0-74 58-112 113-115l111-9c46-8 78 46 63 84 50 68-56 143-177 122-77-13-110-29-110-82Z"/>
+  <path fill="#44be0c" d="M337 97c31-52 72-60 92-10 33-1 59 34 48 70 21 12 21 43-1 61l-50 26Z"/>
+  <path fill="#72da00" d="M179 155c2-48 42-86 96-84 29-34 74-56 100-53 24 3 27 39 17 70 34 5 64 32 69 70 27 71-52 116-153 110-71-4-161-28-129-113Z"/>
+  <path fill="#72da00" d="M182 133c14-61 104-53 147-50 97-9 144 32 132 108-8 46-75 71-156 70-102-2-165-34-123-128Z"/>
+  <path fill="#96eb0a" d="M235 78q18-8 40-7c29-34 74-56 100-53 11 1 17 9 20 21-12-14-73 16-96 52-24-10-43-15-64-13Z"/>
+  <path fill="#5bc400" d="M336 91c19-20 41-29 61-30l-5 27c-16-3-36-2-56 3Z"/>
+  <path d="M318 61q22-18 42-24" stroke="#bffa44" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="303" cy="75" r="4" fill="#bffa44"/>
+  <g fill="#53c009">
+    <circle cx="426" cy="184" r="9"/>
+    <circle cx="443" cy="169" r="5"/>
+    <circle cx="441" cy="198" r="5"/>
+  </g>
+
+  <!-- Eyes and smile -->
+  <g transform="rotate(6 238 145)">
+    <ellipse cx="238" cy="145" rx="48" ry="54" fill="#fff"/>
+    <ellipse cx="238" cy="158" rx="31" ry="36" fill="#102c34"/>
+    <path d="M212 167c10 14 33 19 51 9-13 22-42 21-51-9Z" fill="#195055"/>
+    <circle cx="249" cy="141" r="10" fill="white"/>
+    <circle cx="225" cy="168" r="4.5" fill="white"/>
+  </g>
+  <g transform="rotate(6 364 155)">
+    <ellipse cx="364" cy="155" rx="57" ry="60" fill="#fff"/>
+    <ellipse cx="354" cy="168" rx="36" ry="40" fill="#102c34"/>
+    <path d="M325 179c12 16 34 21 59 6-14 27-48 26-59-6Z" fill="#195055"/>
+    <circle cx="365" cy="148" r="12" fill="white"/>
+    <circle cx="338" cy="177" r="5" fill="white"/>
+  </g>
+  <g fill="#316523">
+    <ellipse cx="281" cy="190" rx="4" ry="6.5" transform="rotate(17 281 190)"/>
+    <ellipse cx="301" cy="192" rx="4" ry="6.5" transform="rotate(-15 301 192)"/>
+  </g>
+  <ellipse cx="212" cy="209" rx="16" ry="8" fill="#ffad71" transform="rotate(10 212 209)"/>
+  <ellipse cx="388" cy="223" rx="19" ry="9" fill="#ffad71" transform="rotate(-10 388 223)"/>
+  <path fill="#163934" d="M253 204c25 12 46 16 76 10 5-1 7 2 4 8-24 45-73 28-85-12-2-5 0-8 5-6Z"/>
+  <path fill="#ff6474" d="M262 233c13-14 42-10 52 8-14 10-37 7-52-8Z"/>
+
+  <!-- A solved 3×3. Each side is the same rounded grid in perspective. -->
+  <g transform="translate(191 356) rotate(-8) scale(.96)" stroke-linejoin="round">
+    <path d="M-120-67 0-123.5 120-67V64L0 124-120 64Z" fill="#132f4d" stroke="#132f4d" stroke-width="11"/>
+    <use xlink:href="#face" fill="#ffcd00" transform="matrix(.8 .377 -.8 .377 0 -123.5)"/>
+    <use xlink:href="#face" fill="#15b7ff" transform="matrix(.8 .4 0 .8733 -120 -67)"/>
+    <use xlink:href="#face" fill="#ff5154" transform="matrix(.8 -.4 0 .8733 0 -7)"/>
+    <path d="M-110-57q-4-1-4 5v17M-70-37q-4-1-4 5v17M-30-17q-4-1-4 5V5" stroke="#73e4ff" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M7 25V3q0-6 6-9l18-9M47 5v-22q0-6 6-9l18-9M87-15v-22q0-6 6-9l18-9" stroke="#ff8983" stroke-width="4" stroke-linecap="round"/>
+    <path d="m-105-68 24-11m16-8 24-11m16-8 24-11" stroke="#fff497" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Hands -->
+  <g transform="translate(-1 15)">
+  <path fill="#42ac16" d="M58 327c-11 20 4 70 45 74 28 2 42-8 37-20 13-1 14-19 8-25 14-10-13-57-45-57-23 0-40 9-45 28Z"/>
+  <path fill="#77de00" d="M57 330c3-42 70-45 92-7 11 18-6 31-34 11 14 20 45 16 36 37-5 12-26 6-43-1 8 11 36 11 31 21-6 13-45 4-63-11-17-14-22-32-19-50Z"/>
+  <path d="M68 328q6-18 25-20" stroke="#a9f238" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <g transform="rotate(-13 398 293)">
+  <path fill="#37ae1a" d="M396 277c50 17 21 91-50 104-32 6-63-17-78-30l24-59c54 40 66-26 104-15Z"/>
+  <path fill="#67d600" d="M387 269c65 8 10 100-65 93l-11-49c26-3 33-49 76-44Z"/>
+  <path fill="#77de00" d="M354 288c-27-33-91-22-94 4-1 15 16 17 35 13-12 12-48 9-44 27 3 17 29 13 50 7-16 14-38 10-34 24 6 19 68 14 89-11 18-20 16-48-2-64Z"/>
+  <path d="M280 287q14-9 32-6" stroke="#a9f238" stroke-width="8" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .sky { fill: #a55231; }
+      .stripes { fill: #c16b2b; }
+    }
+  </style>
+  <path class="sky" fill="#ffe9a8" d="M0 0h360v180H0z"/>
+  <path d="M0 127h98l-98 9v44h360V81l-86 10 86-25V24L0 111Z" class="stripes" fill="#ffd46a"/>
+  <g stroke="white" stroke-width="9" fill="none" stroke-linecap="round">
+    <path d="m52 86 103-15M21 117l77-11m-34 35 85-13"/>
+  </g>
+  <g transform="rotate(15 190 101)">
+    <path d="M190 22v31m45 9 10-13" stroke="#133650" stroke-width="16"/>
+    <rect x="172" y="11" width="36" height="19" rx="7" fill="#32729c"/>
+    <circle fill="#cc3e55" cx="190" cy="104" r="64"/>
+    <circle fill="#ff575e" cx="190" cy="98" r="64"/>
+    <circle fill="#fff" cx="190" cy="98" r="49"/>
+    <path fill="#bbf1ff" d="M190 49v49l39-30q-13-18-39-19Z"/>
+    <path stroke="#bce9fa" stroke-width="6" stroke-linecap="round" d="M190 134v5m-41-41h5m72 0h5"/>
+    <path stroke="#133650" stroke-width="9" stroke-linecap="round" d="M190 98l28-28"/>
+    <circle cx="190" cy="98" r="10" fill="#133650"/>
+  </g>
+  <path fill="#fff" d="M284 20q4 20 19 23-16 4-19 22-4-18-19-22 15-3 19-23Zm6 75q2 12 12 14-10 3-12 15-3-12-12-15 10-2 12-14Z"/>
+</svg>

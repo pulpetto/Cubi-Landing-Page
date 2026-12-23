@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1500 280" preserveAspectRatio="none">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .trunk { stroke: #0f3162; }
+      .leaf { fill: #167993; }
+      .shade { fill: #105672; }
+      .tip { fill: #20a6a4; }
+      .stem { fill: #113953; }
+      .sprout { fill: #13647b; }
+      .ridge { fill: #274b90; }
+      .peaks { fill: #223f7c; }
+      .trees { fill: #133567; }
+      .hills { fill: #163663; }
+      .slope { fill: #102b50; }
+      .bushes { fill: #0d4361; }
+      .foreground { fill: #0b182c; }
+    }
+  </style>
+  <defs>
+    <g id="tree">
+      <path d="M0 0v-30" class="trunk" stroke="#52cbde" stroke-width="8"/>
+      <path d="M0-108c-18 0-28 45-28 68 0 31 56 31 56 0 0-23-10-68-28-68Z"/>
+    </g>
+    <g id="leaves">
+      <path class="leaf" fill="#21c7bc" d="M4 123C-32 75-44-13-24-15-9-17-1 18 6 36 9 10 43-38 55-29 75-13 9 81 4 123Z"/>
+      <path class="shade" fill="#14b6af" d="M4 123C-32 75-44-13-24-15q9 42 23 79 21-45 56-93C48 4 9 81 4 123Z"/>
+      <path class="tip" fill="#40d5be" d="M0 128C10 55 82 8 89 30c6 21-46 25-89 98Z"/>
+      <path class="stem" fill="#02a8b7" d="M12 140Q-58 43-87 68c-7 9 3 19 14 23 44 14 53 24 85 49Z"/>
+      <path class="sprout" fill="#00afac" d="M3 131c15-46 73-64 75-43 2 18-56 19-75 43Z"/>
+    </g>
+  </defs>
+
+  <!-- Far hills -->
+  <path class="ridge" fill="#a2e8fa" d="M0 45C133 42 285 257 523 177c250-82 267-120 571-33 178 52 262-129 406-138v274H0Z"/>
+  <g class="peaks" fill="#89dff4">
+    <path d="M0 26q67 12 172 122-120-71-172-64ZM1500 3q-69 7-170 119 110-69 170-61Z"/>
+    <path d="M0 59q147 25 255 148H0Z"/>
+    <path d="M1500 44q-89-6-288 142l288 22Z"/>
+    <path d="M577 178c32-12 73-96 132-92s138 84 190 93Z"/>
+  </g>
+  <g class="trees" fill="#7edfec">
+    <use xlink:href="#tree" transform="translate(88 172) scale(.63)"/>
+    <use xlink:href="#tree" transform="translate(121 188) scale(.45)"/>
+    <use xlink:href="#tree" transform="translate(1352 163) scale(.75)"/>
+    <use xlink:href="#tree" transform="translate(1316 169) scale(.5)"/>
+    <use xlink:href="#tree" transform="translate(685 172) scale(.52)"/>
+    <use xlink:href="#tree" transform="translate(655 177) scale(.36)"/>
+  </g>
+  <path class="hills" fill="#72dcea" d="M0 139c193-24 336 87 553 31 280-73 399 21 573 10 161-9 265-89 374-97v197H0Z"/>
+  <path class="slope" fill="#4dd5da" d="M0 123c188 10 223 97 458 98 277 2 772-56 895-88 61-16 101-26 147-21v168H0Z"/>
+  <g class="bushes" fill="#22c5cc">
+    <path d="M0 117q29-13 48 26 49-18 69 21 22-18 48 9 38-3 60 40v45H0Z"/>
+    <path d="M1500 104q-24-22-58 13-27-13-48 18-53-16-64 34-51-27-78 27v45h248Z"/>
+  </g>
+  <use xlink:href="#leaves" transform="translate(18 90) rotate(6)"/>
+  <use xlink:href="#leaves" transform="translate(116 156) scale(.66) rotate(23)"/>
+  <use xlink:href="#leaves" transform="translate(1470 65) scale(-1.15 1.15) rotate(5)"/>
+  <use xlink:href="#leaves" transform="translate(1359 137) scale(-.84 .84) rotate(26)"/>
+  <path class="foreground" fill="#fff" d="M0 173c256 2 325 98 667 43s518 51 833-56v121H0Z"/>
+</svg>
