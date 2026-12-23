@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="zh">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>三阶魔方怎么还原：新手教程（图解公式）</title>
+    <meta name="description" content="用新手方法 7 步还原三阶魔方（鲁比克魔方）：白色十字、角块、中间层和黄色面。每一步都有公式和图解。" />
+    <link rel="canonical" href="https://trycubi.app/zh/guides/how-to-solve-a-3x3-cube/" />
+    <link rel="alternate" hreflang="en" href="https://trycubi.app/guides/how-to-solve-a-3x3-cube/" />
+    <link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/how-to-solve-a-3x3-cube/" />
+    <link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/how-to-solve-a-3x3-cube/" />
+    <link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/how-to-solve-a-3x3-cube/" />
+    <link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/how-to-solve-a-3x3-cube/" />
+    <link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/how-to-solve-a-3x3-cube/" />
+    <link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/how-to-solve-a-3x3-cube/" />
+    <link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/how-to-solve-a-3x3-cube/" />
+    <link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/how-to-solve-a-3x3-cube/" />
+    <link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/how-to-solve-a-3x3-cube/" />
+    <link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/how-to-solve-a-3x3-cube/" />
+    <link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/how-to-solve-a-3x3-cube/" />
+    <link rel="alternate" hreflang="x-default" href="https://trycubi.app/guides/how-to-solve-a-3x3-cube/" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Cubi" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:url" content="https://trycubi.app/zh/guides/how-to-solve-a-3x3-cube/" />
+    <meta property="og:title" content="三阶魔方怎么还原：新手教程（图解公式）" />
+    <meta property="og:description" content="用新手方法 7 步还原三阶魔方（鲁比克魔方）：白色十字、角块、中间层和黄色面。每一步都有公式和图解。" />
+    <meta property="og:image" content="https://trycubi.app/assets/og-image.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://trycubi.app/zh/guides/how-to-solve-a-3x3-cube/#article",
+      "headline": "第一次还原三阶魔方，怎么做",
+      "description": "用新手方法 7 步还原三阶魔方（鲁比克魔方）：白色十字、角块、中间层和黄色面。每一步都有公式和图解。",
+      "url": "https://trycubi.app/zh/guides/how-to-solve-a-3x3-cube/",
+      "mainEntityOfPage": "https://trycubi.app/zh/guides/how-to-solve-a-3x3-cube/",
+      "image": "https://trycubi.app/assets/og-image.jpg",
+      "inLanguage": "zh",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "author": {
+        "@id": "https://trycubi.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://trycubi.app/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Cubi",
+          "item": "https://trycubi.app/zh/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "第一次还原三阶魔方，怎么做",
+          "item": "https://trycubi.app/zh/guides/how-to-solve-a-3x3-cube/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://trycubi.app/#organization",
+      "name": "WIKTOR BARON LABS",
+      "url": "https://trycubi.app/",
+      "logo": "https://trycubi.app/assets/cubi_icon.png",
+      "email": "developer@breadlabs.app",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ul. Jana Heweliusza 11/811",
+        "postalCode": "80-890",
+        "addressLocality": "Gdańsk",
+        "addressCountry": "PL"
+      },
+      "sameAs": [
+        "https://apps.apple.com/app/id6828014930",
+        "https://play.google.com/store/apps/details?id=app.trycubi"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://trycubi.app/zh/guides/how-to-solve-a-3x3-cube/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "学会要多久？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "跟着 Cubi 的计划，每天 10 分钟，大约两周。理解步骤很快，要记熟才需要练习。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "要背很多东西吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不用。一共七个公式，而第一个 R U R' U' 也是黄色十字公式的一部分。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "每个魔方都能还原吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "只要是转动打乱的，都能还原。如果有人把块拆下来装错了，或者硬拧过角块，你可能会卡在最后几步。这时把魔方拆开，按还原的样子重新装好就行。"
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <link rel="preload" href="/assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/landing.css" />
+    <link rel="stylesheet" href="/guide.css" />
+    <link id="dark-theme" rel="stylesheet" href="/dark.css" media="(prefers-color-scheme: dark)" />
+    <script src="/theme.js"></script>
+  </head>
+  <body>
+    <header class="wrapper">
+      <a class="brand" href="/zh/" aria-label="Cubi 首页">
+        <img class="icon" src="/assets/cubi_icon.png" alt="" width="52" height="52" />Cubi
+      </a>
+      <div class="actions">
+        <button class="theme-toggle" aria-label="深色模式" aria-pressed="false" hidden>
+          <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M11 2.4A9.9 9.9 0 1 0 21.6 13 8.3 8.3 0 0 1 11 2.4Z"/>
+            <path d="M18 1.5Q18.6 5 22 6q-3.4.8-4 4.5Q17.3 6.8 14 6q3.3-1 4-4.5Z"/>
+          </svg>
+          <svg class="sun" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <circle cx="12" cy="12" r="5.6"/>
+            <path d="M12 1.5V4m0 16v2.5M1.5 12H4m16 0h2.5M4.6 4.6l1.8 1.8m11.2 11.2 1.8 1.8m0-14.8-1.8 1.8M6.4 17.6l-1.8 1.8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <a class="button" href="/zh/#download">下载 Cubi</a>
+      </div>
+    </header>
+
+    <main class="wrapper guide">
+      <a class="tag" href="/zh/#guides">魔方教程</a>
+<h1>第一次还原三阶魔方，怎么做</h1>
+<p class="updated">更新日期: <time datetime="2026-12-23">2026-12-23</time></p>
+<p class="answer">三阶魔方要一层一层还原：先拼白色十字，再放好白色角块，填满中间层，最后完成黄色面。一共七步，七个简短的公式。这套新手方法适用于任何标准三阶魔方，包括鲁比克魔方。</p>
+<h2>开始之前</h2>
+<ul>
+  <li><strong>中心块</strong>只有一种颜色，彼此的位置永远不变。白色中心所在的面就是白色面，绿色中心所在的面就是绿色面。</li>
+  <li><strong>棱块</strong>有两种颜色，<strong>角块</strong>有三种。每一块都只有一个正确的位置。</li>
+  <li>转动用字母表示：<code>R</code> 把右面顺时针转，<code>R'</code> 往回转，<code>U2</code> 把顶面转两次。第一次见？先看看<a href="/zh/guides/cube-notation/">怎么看懂魔方公式</a>。</li>
+</ul>
+<p>七个步骤都保持<strong>黄色朝上</strong>、<strong>绿色朝前</strong>。图中是标准配色，白色在黄色的对面。需要转动整个魔方时，黄色仍然朝上。</p>
+<h2>第 1 步：拼白色十字</h2>
+<img src="/assets/guides/daisy.svg" alt="黄色中心周围有四个白色棱块，像一朵小花" width="250" height="260" />
+<p>先把四个白色棱块放到黄色中心周围，像小花的花瓣。然后一次处理一片花瓣：转动顶面，直到它侧面的颜色对准同色的中心，再把那一面转两次。花瓣就会落到底部，挨着白色中心。</p>
+<p>这样做四次，就得到一个和每一面都对得上的白色十字。卡住了？看看<a href="/zh/guides/white-cross/">白色十字的详细步骤</a>。</p>
+<h2>第 2 步：放好白色角块</h2>
+<img src="/assets/guides/corner.svg" alt="顶层的白色角块，正好在它的位置上方" width="250" height="260" />
+<p>在顶层找一个白色角块。转动顶面，直到它位于另外两种颜色的两个面之间，然后让它处在<strong>右前方</strong>。重复下面的动作，直到角块归位、白色朝下：</p>
+<p class="moves" translate="no"><code><b>R</b> <b>U</b> <b>R'</b> <b>U'</b></code></p>
+<p>需要做一次、三次或五次。如果白色角块卡在底层、方向不对，就让它处在右前方，做一次公式把它弹出来。</p>
+<h2>第 3 步：填满中间层</h2>
+<img src="/assets/guides/middle.svg" alt="顶层的棱块与前面的中心颜色对齐" width="250" height="260" />
+<p>在顶层找一个<strong>没有黄色</strong>的棱块。转动顶面，直到它前面的颜色与下方的中心一致。再看它朝上的颜色。</p>
+<p>如果这个颜色和<strong>右</strong>面一致：</p>
+<p class="moves" translate="no"><code><b>U</b> <b>R</b> <b>U'</b> <b>R'</b> <b>U'</b> <b>F'</b> <b>U</b> <b>F</b></code></p>
+<p>如果和<strong>左</strong>面一致：</p>
+<p class="moves" translate="no"><code><b>U'</b> <b>L'</b> <b>U</b> <b>L</b> <b>U</b> <b>F</b> <b>U'</b> <b>F'</b></code></p>
+<p>如果有棱块在中间层放反了，就把任意另一个棱块放进它的位置，它就会回到顶层。</p>
+<h2>第 4 步：拼黄色十字</h2>
+<img src="/assets/guides/line.svg" alt="顶面从左到右的一条黄色直线" width="250" height="260" />
+<p>只看顶面的黄色棱块。你会看到一个点、一个 L 形、一字，或者已经拼好的十字。公式始终一样：</p>
+<p class="moves" translate="no"><code><b>F</b> <b>R</b> <b>U</b> <b>R'</b> <b>U'</b> <b>F'</b></code></p>
+<ul>
+  <li><strong>一字：</strong>横着放，做一次公式。</li>
+  <li><strong>L 形：</strong>让它指向后方和左方，做两次公式。</li>
+  <li><strong>点：</strong>做一次公式会得到 L 形，把 L 形转到后方和左方，再做两次。</li>
+</ul>
+<h2>第 5 步：对齐黄色棱块</h2>
+<img src="/assets/guides/edges.svg" alt="后面和右面的棱块已对齐的黄色十字" width="250" height="260" />
+<p>转动顶面，直到十字上至少有两个棱块与所在面的中心颜色一致。如果四个都一致，直接看第 6 步。</p>
+<p>如果对齐的两个棱块相邻，让它们处在<strong>后面</strong>和<strong>右面</strong>：</p>
+<p class="moves" translate="no"><code><b>R</b> <b>U</b> <b>R'</b> <b>U</b> <b>R</b> <b>U2</b> <b>R'</b> <b>U</b></code></p>
+<p>如果它们相对，就从任意一面做一次公式。再转动顶面，就能找到相邻的两个。</p>
+<h2>第 6 步：让黄色角块归位</h2>
+<img src="/assets/guides/corners.svg" alt="黄色十字，右前方的角块已经在正确位置" width="250" height="260" />
+<p>一个角块的三种颜色与周围三个面一致，它就算归位了，哪怕方向还是歪的。让一个已归位的角块处在<strong>右前方</strong>，重复下面的动作，直到四个都归位：</p>
+<p class="moves" translate="no"><code><b>U</b> <b>R</b> <b>U'</b> <b>L'</b> <b>U</b> <b>R'</b> <b>U'</b> <b>L</b></code></p>
+<p>需要做一次或两次。如果没有角块归位，就从任意一面做一次公式，再看一遍。</p>
+<h2>第 7 步：拧正最后的角块</h2>
+<img src="/assets/guides/twist.svg" alt="除了两个方向不对的黄色角块，其余都已还原的魔方" width="250" height="260" />
+<p>让一个方向不对的角块处在<strong>右前方</strong>。重复下面的动作，直到它的黄色朝上：</p>
+<p class="moves" translate="no"><code><b>R'</b> <b>D'</b> <b>R</b> <b>D</b></code></p>
+<p>需要做两次或四次。然后<strong>只转顶面</strong>，把下一个方向不对的角块转到右前方，做同样的动作。这期间下面两层看起来是乱的，这很正常，拧好最后一个角块时它们就会恢复。最后转动顶面对齐，魔方就还原了。</p>
+<h2>常见问题</h2>
+<h3>学会要多久？</h3>
+<p>跟着 Cubi 的计划，每天 10 分钟，大约两周。理解步骤很快，要记熟才需要练习。</p>
+<h3>要背很多东西吗？</h3>
+<p>不用。一共七个公式，而第一个 <code>R U R' U'</code> 也是黄色十字公式的一部分。</p>
+<h3>每个魔方都能还原吗？</h3>
+<p>只要是转动打乱的，都能还原。如果有人把块拆下来装错了，或者硬拧过角块，你可能会卡在最后几步。这时把魔方拆开，按还原的样子重新装好就行。</p>
+      <aside class="cta">
+        <img src="/assets/cubi-solved.svg" alt="" width="640" height="560" loading="lazy" />
+        <div>
+          <h2>想边转边学？</h2>
+          <p>Cubi 用 3D 魔方教这套方法，每次两分钟，转错了还会帮你退回去。第一节课免费。</p>
+          <a class="button" href="/zh/#download">下载 Cubi</a>
+        </div>
+      </aside>
+      <h2 class="next">接着看</h2>
+      <div class="articles">
+          <article>
+            <img src="/assets/notation.svg" loading="lazy" alt="" width="360" height="180" />
+            <div>
+              <span class="tag">基础</span>
+              <h3><a href="/zh/guides/cube-notation/">怎么看懂魔方公式，不再迷糊</a></h3>
+            </div>
+          </article>
+          <article>
+            <img src="/assets/cross.svg" loading="lazy" alt="" width="360" height="180" />
+            <div>
+              <span class="tag">第一层</span>
+              <h3><a href="/zh/guides/white-cross/">怎么拼出每一面都对得上的白色十字</a></h3>
+            </div>
+          </article>
+          <article>
+            <img src="/assets/practice.svg" loading="lazy" alt="" width="360" height="180" />
+            <div>
+              <span class="tag">提速</span>
+              <h3><a href="/zh/guides/get-faster/">第一次还原之后，三个提速方法</a></h3>
+            </div>
+          </article>
+      </div>
+    </main>
+    <footer class="wrapper">
+      <a class="brand" href="/zh/"><img class="icon" src="/assets/cubi_icon.png" width="38" height="38" alt="" />Cubi</a>
+      <a href="/zh/pricing/">价格</a>
+      <a href="/refunds/">退款政策</a>
+      <a href="/privacy/">隐私政策</a>
+      <a href="/terms/">使用条款</a>
+      <span>© 2026 Wiktor Baron</span>
+      <nav class="languages" aria-label="语言"><a href="/guides/how-to-solve-a-3x3-cube/" hreflang="en" lang="en">English</a> <a href="/de/guides/how-to-solve-a-3x3-cube/" hreflang="de" lang="de">Deutsch</a> <a href="/es/guides/how-to-solve-a-3x3-cube/" hreflang="es" lang="es">Español</a> <a href="/fr/guides/how-to-solve-a-3x3-cube/" hreflang="fr" lang="fr">Français</a> <a href="/it/guides/how-to-solve-a-3x3-cube/" hreflang="it" lang="it">Italiano</a> <a href="/pt/guides/how-to-solve-a-3x3-cube/" hreflang="pt" lang="pt">Português</a> <a href="/pl/guides/how-to-solve-a-3x3-cube/" hreflang="pl" lang="pl">Polski</a> <a href="/ru/guides/how-to-solve-a-3x3-cube/" hreflang="ru" lang="ru">Русский</a> <a href="/tr/guides/how-to-solve-a-3x3-cube/" hreflang="tr" lang="tr">Türkçe</a> <a href="/ja/guides/how-to-solve-a-3x3-cube/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/guides/how-to-solve-a-3x3-cube/" hreflang="ko" lang="ko">한국어</a> <b lang="zh">简体中文</b></nav>
+      <small>Rubik’s Cube（鲁比克魔方）是其所有者的商标，Cubi 与其没有关联。</small>
+    </footer>
+  </body>
+</html>

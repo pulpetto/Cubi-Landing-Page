@@ -1,0 +1,11 @@
+# The website's pages
+
+`python3 tools/site/build.py` writes the home page, pricing and guides in 12 languages, plus
+`sitemap.xml` and `llms.txt`. Change the words in `tools/site/text/<language>.txt`, not in
+the HTML. The build stops if a language is missing a text, a step, a move or a link.
+
+- A new guide: add a section to every language file and a picture to `CARDS` in `build.py`.
+- When payments work on app.trycubi.app: set `WEB_APP = True` in `build.py`.
+- `UPDATED` in `build.py` is the date shown on the guides.
+- Prices are in the language files and have to match the stores.
+- Privacy, terms and refunds are only in English and are edited by hand.

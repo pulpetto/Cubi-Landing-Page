@@ -63,6 +63,12 @@ const turnButton = attempt.querySelector(".turn");
 const calm = matchMedia("(prefers-reduced-motion: reduce)");
 const cube = Cube.turn(Cube.create(), "U'");
 let solved = false;
+const words = {
+  turn: turnButton.textContent,
+  again: turnButton.dataset.again,
+  unsolved: picture.getAttribute("aria-label"),
+  solved: picture.dataset.solved,
+};
 let turning = false;
 let visible = false;
 
@@ -95,8 +101,8 @@ function showResult() {
   attempt.classList.toggle("solved", solved);
   for (const part of attempt.querySelectorAll(".after")) part.hidden = !solved;
   for (const part of attempt.querySelectorAll(".before")) part.hidden = solved;
-  turnButton.textContent = solved ? "Do it again" : "Make the last turn";
-  picture.setAttribute("aria-label", solved ? "A solved 3×3 cube" : "A 3×3 cube with its top layer one turn from solved");
+  turnButton.textContent = solved ? words.again : words.turn;
+  picture.setAttribute("aria-label", solved ? words.solved : words.unsolved);
   attempt.querySelector(".confetti")?.remove();
   if (!solved || calm.matches) return;
   const confetti = document.createElement("div");

@@ -1,0 +1,395 @@
+name: Français
+locale: fr_FR
+title: Cubi – Apprends à résoudre un cube 3×3 pas à pas
+description: Apprends à résoudre seul un cube 3×3, comme le Rubik’s Cube, avec des leçons de 2 minutes. La première est gratuite. Sans compte, sans pub.
+og_description: Arrête de tourner au hasard et résous un cube 3×3 sans aide. La première leçon de 2 minutes de Cubi est gratuite.
+og_alt: Le caméléon Cubi avec un cube 3×3 résolu à côté des mots « Solve your first cube. »
+app_description: Apprends à résoudre un cube 3×3 sans aide, avec des leçons de 2 minutes. La première leçon de Cubi est gratuite.
+nav_home: Accueil de Cubi
+nav_toggle: Afficher ou masquer le menu
+nav_main: Principal
+nav_how: Comment ça marche
+nav_guides: Guides du cube
+nav_faq: Questions
+dark: Mode sombre
+get: Obtenir Cubi
+hero: Résous ton <span>premier cube.</span>
+hero_text: Arrête de tourner au hasard et apprends à résoudre un 3×3 sans aide, deux minutes à la fois.
+apple: <small>Télécharger dans l’</small>App Store
+google: <small>Disponible sur</small>Google Play
+perk_free: Première leçon gratuite
+perk_ads: Sans pub
+perk_account: Sans créer de compte
+mascot_alt: Le caméléon Cubi fête un cube 3×3 résolu
+try_title: Il ne manque qu’un mouvement.
+try_text: Vas-y, termine-le.
+try_done: Voilà, c’est cette sensation.
+try_done_text: Imagine maintenant y arriver depuis n’importe quel mélange, sans aide.
+try_more: Apprends-moi la suite
+try_turn: Faire le dernier mouvement
+try_again: Recommencer
+try_alt: Un cube 3×3 dont la couche du haut est à un mouvement d’être résolue
+try_alt_done: Un cube 3×3 résolu
+scene_title: « Attends, tu sais faire ça ? »
+scene_text: On te tend un cube mélangé. Tu le rends résolu.
+scene_alt: Une personne souriante montre un cube 3×3 terminé pendant qu’une autre se prend la tête, incrédule.
+how_title: Du mélange à la solution
+how_text: Environ deux semaines à 10 minutes par jour, avec le plan de Cubi.
+step1_alt: Cube avec une croix blanche sur le dessus
+step1: Tu sais par où commencer
+step1_text: Tout désordre a une entrée. Trouve quatre arêtes blanches et fais une croix.
+step2_alt: Cube dont toute la face blanche est résolue
+step2: Tu termines une face entière
+step2_text: Ta première grande victoire, et tu sais exactement comment tu y es arrivé.
+step3_alt: Cube dont les deux couches du bas sont résolues
+step3: Tu ne défais plus ton travail
+step3_text: Deux couches sont finies. Tu peux bouger une pièce et laisser le reste en place.
+step4_alt: Cube résolu
+step4: Tu le résous sans aide
+step4_text: Du début à la fin, sans vidéo à mettre en pause. Mélange-le et recommence.
+inside_title: Tu as déjà abandonné un cube ? <br />Cette fois, tu vas finir.
+inside_label: Apprendre avec Cubi, ça ressemble à quoi
+screen1: Il y a toujours un prochain mouvement
+screen1_text: Quand tu bloques, demande un indice et Cubi te montre le chemin.
+screen1_alt: Une leçon où Cubi explique comment finir la couche blanche.
+screen2: Deux minutes suffisent pour avancer
+screen2_text: Le temps d’attendre le bus, tu finis une leçon.
+screen2_alt: Le parcours de leçons, au milieu de l’étape des coins blancs.
+screen3: Tu auras envie de revenir demain
+screen3_text: Entraîne-toi un peu chaque jour et regarde ta série grandir.
+screen3_alt: Une série de 12 jours dans Cubi.
+guides_text: Des lectures courtes et gratuites pour quand un cube te résiste.
+faq_title: Avant de commencer
+faq_more: Une autre question ? <a href="mailto:developer@breadlabs.app">Écris à Cubi</a>
+q_cube: Est-ce qu’il me faut un vrai cube ?
+a_cube: Non. Tu peux apprendre tous les mouvements sur le cube 3D de l’appli. Si tu as un 3×3 chez toi, tu peux aussi suivre avec lui.
+q_rubik: Est-ce que ça marche avec un Rubik’s Cube ?
+a_rubik: Oui. Cubi enseigne une méthode pour débutants qui marche avec tous les 3×3 standards, y compris le Rubik’s Cube. Cubi est une appli indépendante, sans lien avec les fabricants du Rubik’s Cube ni soutien de leur part.
+q_free: Cubi est-il gratuit ?
+a_free: La première leçon est gratuite. Cubi Pro débloque le cours complet et les exercices. Choisis un abonnement annuel ou un achat unique à vie. <a href="{pricing}">Voir les prix</a>
+q_saved: Où ma progression est-elle enregistrée ?
+a_saved: Sur ton appareil.
+a_saved_web: Sur ton appareil. Pour utiliser Cubi sur ton téléphone et ton ordinateur, connecte-toi avec Google ou Apple dans les Réglages : ta progression et Cubi Pro te suivent. Le compte est facultatif.
+q_restore: Comment retrouver Cubi Pro sur un nouvel appareil ?
+a_restore: Ouvre Cubi, touche la roue dentée de l’onglet Progrès pour ouvrir les Réglages, choisis <strong>Passer à Cubi Pro</strong> puis touche <strong>Restaurer les achats</strong>. Utilise le compte Apple ou Google avec lequel tu as acheté Cubi Pro. Si tu as enregistré Cubi Pro sur un compte ou si tu l’as acheté sur le web, il suffit de te connecter.
+q_cancel: Comment annuler mon abonnement ?
+a_cancel: Un abonnement se gère là où il a été acheté. Sur iPhone, ouvre <a href="https://support.apple.com/118428">Réglages → ton nom → Abonnements</a>. Sur Android, ouvre <a href="https://support.google.com/googleplay/answer/7018481">Google Play → Paiements et abonnements → Abonnements</a>. Si tu l’as acheté sur le web, ouvre les Réglages dans Cubi et choisis <strong>Gérer l’abonnement</strong>. Supprimer l’appli n’annule pas l’abonnement.
+q_refund: Puis-je être remboursé ?
+a_refund: Les paiements passent par Apple ou Google, donc les remboursements suivent leurs règles. Tu peux en demander un sur <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> ou sur la <a href="https://support.google.com/googleplay/answer/2479637">page de remboursement de Google Play</a>. Pour les achats sur le web, gérés par Paddle, va sur <a href="https://paddle.net">paddle.net</a> ou écris-nous. Consulte notre <a href="/refunds/">politique de remboursement</a> (en anglais).
+end_title: Ton premier cube résolu commence par un mouvement.
+end_text: Essaie la première leçon gratuitement. Ton téléphone suffit.
+end_text_web: Essaie la première leçon gratuitement. Ton téléphone suffit, ou <a href="https://app.trycubi.app">ton ordinateur</a>.
+web: Sur un ordinateur ? <a href="https://app.trycubi.app">Apprends dans ton navigateur</a>
+qr_alt: QR code pour ouvrir trycubi.app sur ton téléphone
+qr: Scanne avec ton téléphone
+get_close: Fermer les options de téléchargement
+get_text: Essaie la première leçon gratuitement.
+pricing: Prix
+refunds: Remboursements
+privacy: Confidentialité
+terms: Conditions
+languages: Langues
+trademark: Rubik’s Cube est une marque de son propriétaire. Cubi n’a aucun lien avec elle.
+back: ← Retour
+home: Accueil
+p_description: Le prix de Cubi Pro : une formule annuelle avec 3 jours d’essai gratuit ou un achat unique à vie.
+p_intro: La première leçon est gratuite. Cubi Pro débloque tout le reste, et tu choisis comment payer.
+p_yearly: Annuel
+p_yearly_price: 54,99 € <small>par an</small>
+p_yearly_text: Commence par 3 jours d’essai gratuit pour les nouveaux abonnés, puis se renouvelle chaque année jusqu’à l’annulation.
+p_lifetime: À vie
+p_lifetime_price: 99,99 € <small>une fois</small>
+p_lifetime_text: Un seul paiement, pas d’abonnement. Rien à renouveler ni à annuler.
+p_includes: Ce que comprend Cubi Pro
+p_includes_text: Les deux formules comprennent la même chose :
+p_item1: Le cours complet, du premier mouvement au cube résolu
+p_item2: Toute la méthode pour débutants, couche par couche
+p_item3: Des exercices sur un cube 3D, avec des indices
+p_item4: Un plan personnel à ton rythme
+p_item5: Aucune pub
+p_digital: Cubi Pro est numérique et se débloque dès le paiement ou le début de l’essai. Rien n’est expédié, et tu n’as pas besoin d’avoir un cube.
+p_countries: Prix dans d’autres pays
+p_countries_text: Les prix ci-dessus sont ceux de la France. Les autres pays ont leurs propres prix, par exemple :
+p_country: Pays
+p_rows: Belgique | 54,99 € | 99,99 € || Suisse | 49 CHF | 99 CHF || Canada | 69,99 $ CA | 139,99 $ CA
+p_countries_more: Tu vois toujours le prix exact pour ton pays avant de payer. Les prix peuvent varier légèrement entre l’App Store, Google Play et le web, et nous proposons parfois une réduction dans l’appli.
+p_trial: Essai, renouvellement et annulation
+p_trial_text: L’essai gratuit demande un moyen de paiement. Si tu annules avant la fin, tu ne paies rien ; sinon, la première année est facturée. Ensuite, l’abonnement se renouvelle chaque année. Tu peux annuler à tout moment et garder Cubi Pro jusqu’à la fin de la période payée.
+p_web: <strong>Acheté sur le web :</strong> dans Cubi, ouvre Réglages → Gérer l’abonnement, ou va sur <a href="https://paddle.net">paddle.net</a>.
+p_ios: <strong>Acheté sur iPhone ou iPad :</strong> ouvre Réglages → ton nom → Abonnements.
+p_android: <strong>Acheté sur Android :</strong> ouvre Google Play → Paiements et abonnements → Abonnements.
+p_24h: Apple et Google demandent d’annuler au moins 24 heures avant la fin de l’essai ou de la période.
+p_payments: Paiements et remboursements
+p_payments_text: Les commandes sur le web sont traitées par notre revendeur en ligne Paddle.com, vendeur officiel (merchant of record). Les achats dans les applis mobiles sont traités par Apple ou Google. Consulte notre <a href="/refunds/">politique de remboursement</a> et nos <a href="/terms/">conditions d’utilisation</a> (en anglais).
+p_questions: Des questions ? Écris à <a href="mailto:developer@breadlabs.app">developer@breadlabs.app</a>.
+g_updated: Mis à jour
+g_next: À lire ensuite
+g_cta: Tu préfères apprendre en tournant ?
+g_cta_text: Cubi enseigne cette méthode sur un cube 3D, deux minutes à la fois, et annule tes mauvais mouvements. La première leçon est gratuite.
+
+=== how-to-solve-a-3x3-cube
+tag: Commence ici
+card: Comment résoudre un cube 3×3 pour la première fois
+card_text: Toute la méthode pour débutants au même endroit, de la première arête blanche à la dernière torsion.
+title: Résoudre un Rubik’s Cube 3×3 : le guide pour débutants
+description: Résous un Rubik’s Cube 3×3 en 7 étapes avec la méthode pour débutants : croix blanche, coins, couche du milieu et face jaune. Avec des dessins.
+
+# Comment résoudre un cube 3×3 pour la première fois
+
+> Un cube 3×3 se résout couche par couche : fais une croix blanche, ajoute les coins blancs, complète la couche du milieu, puis termine la face jaune. Il y a sept étapes et sept courtes suites de mouvements. Cette méthode pour débutants marche avec tous les 3×3 standards, y compris le Rubik’s Cube.
+
+## Avant de commencer
+
+- Les **centres** ont une couleur et ne changent jamais de place entre eux. Le centre blanc indique la face blanche, le vert la face verte.
+- Les **arêtes** ont deux couleurs et les **coins** trois. Chaque pièce a une seule bonne place.
+- Les mouvements s’écrivent avec des lettres : `R` tourne la face droite dans le sens horaire, `R'` la ramène et `U2` tourne le dessus deux fois. C’est nouveau pour toi ? Lis d’abord [comment marche la notation](cube-notation).
+
+Tiens le cube avec le **jaune en haut** et le **vert devant** pendant les sept étapes. Les dessins utilisent les couleurs standards, avec le blanc à l’opposé du jaune. Si une étape demande de tourner le cube entier, garde le jaune en haut.
+
+## Étape 1 : fais la croix blanche
+
+![Centre jaune entouré de quatre arêtes blanches, comme une marguerite](daisy)
+
+Place d’abord les quatre arêtes blanches autour du centre jaune, comme les pétales d’une marguerite. Puis prends les pétales un par un : tourne le dessus jusqu’à ce que la couleur du côté soit au-dessus du centre de la même couleur, et tourne cette face deux fois. Le pétale descend à côté du centre blanc.
+
+Fais-le quatre fois et tu as une croix blanche qui correspond à chaque face. Ça coince ? Voici [la croix blanche pas à pas](white-cross).
+
+## Étape 2 : ajoute les coins blancs
+
+![Coin blanc dans la couche du haut, juste au-dessus de sa place](corner)
+
+Trouve un coin blanc dans la couche du haut. Tourne le dessus jusqu’à ce qu’il soit entre les deux faces de ses autres couleurs, puis tiens-le **devant à droite**. Répète ceci jusqu’à ce que le coin entre avec le blanc vers le bas :
+
+`R U R' U'`
+
+Il faut un, trois ou cinq tours. Si un coin blanc est mal placé dans la couche du bas, tiens-le devant à droite et fais les mouvements une fois pour le sortir.
+
+## Étape 3 : complète la couche du milieu
+
+![Arête dans la couche du haut alignée avec le centre de devant](middle)
+
+Trouve dans la couche du haut une arête **sans jaune**. Tourne le dessus jusqu’à ce que sa couleur de devant corresponde au centre en dessous. Regarde maintenant sa couleur sur le dessus.
+
+Si cette couleur correspond à la face **droite** :
+
+`U R U' R' U' F' U F`
+
+Si elle correspond à la face **gauche** :
+
+`U' L' U L U F U' F'`
+
+Si une arête est à l’envers dans la couche du milieu, mets n’importe quelle autre à sa place. Elle remonte alors en haut.
+
+## Étape 4 : fais la croix jaune
+
+![Ligne jaune sur le dessus, de gauche à droite](line)
+
+Regarde seulement les arêtes jaunes du dessus. Tu vois un point, un L, une ligne ou la croix déjà faite. Les mouvements sont toujours les mêmes :
+
+`F R U R' U' F'`
+
+- **Ligne :** tiens-la de gauche à droite et fais les mouvements une fois.
+- **L :** tiens-le pour qu’il pointe vers l’arrière et la gauche. Fais les mouvements deux fois.
+- **Point :** fais les mouvements une fois pour obtenir un L, mets-le vers l’arrière et la gauche, puis fais-les encore deux fois.
+
+## Étape 5 : aligne les arêtes jaunes
+
+![Croix jaune dont les arêtes arrière et droite correspondent à leur face](edges)
+
+Tourne le dessus jusqu’à ce qu’au moins deux arêtes de la croix correspondent aux centres de leurs faces. Si les quatre correspondent, passe à l’étape 6.
+
+Si les deux arêtes alignées sont voisines, tiens-les **derrière** et à **droite** :
+
+`R U R' U R U2 R' U`
+
+Si elles sont face à face, fais les mouvements une fois depuis n’importe quel côté. Tourne à nouveau le dessus et tu trouveras deux voisines.
+
+## Étape 6 : ramène les coins jaunes chez eux
+
+![Croix jaune avec un coin déjà à sa place, devant à droite](corners)
+
+Un coin est chez lui quand ses trois couleurs correspondent aux trois faces autour de lui, même s’il est tordu. Tiens un coin qui est chez lui **devant à droite** et fais ceci jusqu’à ce que les quatre le soient :
+
+`U R U' L' U R' U' L`
+
+Il faut un ou deux tours. Si aucun coin n’est chez lui, fais les mouvements une fois depuis n’importe quel côté, puis regarde à nouveau.
+
+## Étape 7 : tourne les derniers coins
+
+![Cube résolu sauf deux coins jaunes tordus](twist)
+
+Tiens un coin tordu **devant à droite**. Répète ceci jusqu’à ce que son jaune soit en haut :
+
+`R' D' R D`
+
+Il faut deux ou quatre tours. Tourne ensuite **seulement le dessus** pour amener le prochain coin tordu devant à droite, et fais pareil. Entre-temps, les couches du bas ont l’air cassées. C’est normal : elles reviennent avec le dernier coin. Tourne le dessus pour tout aligner, et ton cube est résolu.
+
+## Questions fréquentes
+
+### Combien de temps faut-il pour apprendre ?
+
+Avec le plan de Cubi, environ deux semaines à 10 minutes par jour. Comprendre les étapes va vite ; c’est les savoir par cœur qui demande de l’entraînement.
+
+### Y a-t-il beaucoup à mémoriser ?
+
+Non. Il y a sept suites, et la première, `R U R' U'`, fait aussi partie de celle de la croix jaune.
+
+### Peut-on résoudre tous les cubes ?
+
+Tous ceux qui ont été mélangés en tournant. Si une pièce a été retirée puis remise autrement, ou si un coin a été tordu de force, tu risques de bloquer aux dernières étapes. Démonte alors le cube et remonte-le résolu.
+
+=== cube-notation
+tag: Les bases
+card: Lire la notation du cube sans s’y perdre
+title: Notation du cube 3×3 : que veulent dire R, U’ et F2
+description: Que veulent dire R, U', F2 et les autres lettres sur un cube 3×3 ? La notation expliquée en cinq minutes, avec des dessins et un tableau.
+
+# Lire la notation du cube sans s’y perdre
+
+> Chaque lettre désigne une face du cube : R droite, L gauche, U dessus, D dessous, F devant et B derrière. La lettre seule tourne cette face d’un quart de tour dans le sens horaire, une apostrophe (R') la tourne dans l’autre sens et un 2 (R2) la tourne deux fois.
+
+## Les six lettres
+
+Le sens horaire, c’est toujours **comme si tu regardais cette face de front**. Pour les faces que tu vois, c’est facile :
+
+![La face droite tourne vers le haut](R)
+![Le dessus tourne, sa rangée avant va vers la gauche](U)
+![La face avant tourne à droite comme un volant](F)
+
+| Mouvement | Face | Ce que tu vois | Avec une apostrophe |
+| `R` | Droite | l’avant de la face monte | `R'` descend |
+| `L` | Gauche | l’avant de la face descend | `L'` monte |
+| `U` | Dessus | la rangée avant va à gauche | `U'` à droite |
+| `D` | Dessous | la rangée avant va à droite | `D'` à gauche |
+| `F` | Devant | tourne à droite, comme un volant | `F'` à gauche |
+| `B` | Derrière | la rangée du haut va à gauche | `B'` à droite |
+
+## Pourquoi L et D semblent à l’envers
+
+`R` monte, mais `L` descend. Les deux vont dans le sens horaire. Imagine que tu fais le tour du cube pour regarder la face gauche : de là, le sens horaire fait descendre son bord avant. C’est pareil pour `D`, qu’il faudrait regarder d’en dessous, et pour `B`, de derrière.
+
+Pas besoin d’y réfléchir à chaque fois. Apprends le tableau en tournant, et tes mains s’en souviendront vite.
+
+## Essaie : quatre mouvements
+
+Prends un cube résolu et fais ceci lentement :
+
+`R U R' U'`
+
+Droite vers le haut, dessus à gauche, droite vers le bas, dessus à droite. Fais ces quatre mouvements **six fois** en tout et le cube est à nouveau résolu. Sinon, un mouvement est parti dans le mauvais sens. Résous-le et réessaie.
+
+## Trois erreurs à éviter
+
+- **Tourner le cube dans tes mains.** Choisis une face avant et garde-la jusqu’à la fin de la suite.
+- **Confondre l’apostrophe et le 2.** L’apostrophe change le sens. Le 2 est un demi-tour, et là le sens n’a pas d’importance.
+- **Se presser.** Au début, dis les lettres à voix haute. La vitesse vient toute seule.
+
+## D’autres lettres que tu peux croiser
+
+- `x`, `y` et `z` tournent le **cube entier**. `y` le tourne dans le même sens que `U`.
+- `M` tourne la tranche entre la gauche et la droite, dans le même sens que `L`.
+- Les petites lettres, comme `r`, ou `Rw`, tournent deux couches à la fois.
+
+Tu n’as besoin de rien de tout ça pour ton premier cube. Envie de passer à la pratique ? Voici [comment résoudre un cube 3×3](how-to-solve-a-3x3-cube).
+
+=== white-cross
+tag: Première couche
+card: Faire une croix blanche alignée sur toutes les faces
+title: Comment faire la croix blanche sur un cube 3×3
+description: Fais une croix blanche qui correspond à toutes les faces du cube 3×3 : commence par une marguerite, aligne chaque pétale et descends-le.
+
+# Faire une croix blanche alignée sur toutes les faces
+
+> Fais d’abord une marguerite : quatre arêtes blanches autour du centre jaune. Tourne ensuite le dessus jusqu’à ce que la couleur du côté d’un pétale corresponde au centre en dessous, et tourne cette face deux fois. Fais-le pour les quatre pétales et la croix blanche est alignée sur toutes les faces.
+
+## À quoi ressemble une croix terminée
+
+![Croix blanche dont les arêtes correspondent aux centres des faces](cross)
+
+Un simple plus blanc ne suffit pas. Chaque arête de la croix a une deuxième couleur, qui doit correspondre au centre de sa face. Si l’arête verte et blanche est à côté du centre rouge, la croix n’est pas encore résolue et les couches suivantes n’iront pas.
+
+## Étape 1 : fais pousser la marguerite
+
+![Centre jaune entouré de quatre arêtes blanches, comme une marguerite](daisy)
+
+Tiens le cube avec le **jaune en haut**. Trouve une arête blanche et regarde où elle est :
+
+- **Dans la couche du milieu :** tourne la face qui la monte avec le blanc vers le haut.
+- **En bas, le blanc vers le bas :** tourne sa face deux fois.
+- **Dans la couche du haut ou du bas, le blanc sur le côté :** tourne sa face une fois. Elle est maintenant dans la couche du milieu, monte-la depuis là.
+
+Il y a déjà un pétale à l’endroit que tu veux remplir ? Tourne le **dessus** jusqu’à ce que la place soit libre, puis monte l’arête. Cette seule règle protège tes pétales.
+
+## Étape 2 : aligne un pétale et descends-le
+
+![Pétale à l’avant dont la couleur du côté correspond au centre avant](petal)
+
+Regarde la couleur du côté d’un pétale. Tourne le dessus jusqu’à ce que cette couleur soit juste au-dessus du centre de la même couleur. Tourne alors cette face deux fois, par exemple :
+
+`F2`
+
+Le pétale est maintenant sur la face blanche, directement à sa place. Tourne le dessus pour aligner le suivant et recommence.
+
+## Étape 3 : vérifie les quatre faces
+
+Fais le tour du cube et regarde l’arête du bas de chaque face. Sa couleur doit correspondre au centre au-dessus, quatre fois. Puis retourne le cube : voilà ta croix blanche.
+
+## Si quelque chose ne va pas
+
+- **Une arête a la mauvaise couleur :** tourne sa face deux fois pour la remonter. Aligne-la avec son propre centre et tourne cette face deux fois.
+- **Deux arêtes sont inversées :** remonte les deux, puis redescends-les une par une.
+- **Un pétale a disparu :** tu en as monté un nouveau à une place occupée. Cherche l’arête perdue dans la couche du milieu et remonte-la.
+
+## Faut-il toujours passer par la marguerite ?
+
+Non. La marguerite est la façon la plus simple d’apprendre, car chaque pétale s’aligne séparément. Plus tard, tu pourras placer les arêtes blanches directement en bas, avec moins de mouvements. C’est l’une des [trois façons d’aller plus vite](get-faster).
+
+La croix est faite ? Place aux coins blancs, l’étape 2 de [comment résoudre un cube 3×3](how-to-solve-a-3x3-cube).
+
+=== get-faster
+tag: Plus vite
+card: Trois façons d’aller plus vite après ton premier cube
+title: Résoudre un cube 3×3 plus vite : 3 conseils pour débutants
+description: Tu as résolu ton premier cube 3×3 ? Va plus vite sans nouvel algorithme : tourne moins vite et anticipe, sers-toi de tes doigts, fais la croix en bas.
+
+# Trois façons d’aller plus vite après ton premier cube
+
+> Pour aller plus vite, le mieux est d’arrêter les pauses : tourne un peu plus lentement et cherche la pièce suivante pendant que tes mains finissent la précédente. Ensuite, sers-toi de tes doigts plutôt que de tes poignets, et fais la croix blanche directement en bas. Tu n’as besoin d’aucun nouvel algorithme.
+
+## 1. Tourne plus lentement, mais sans t’arrêter
+
+Au début, on passe surtout du temps à regarder, pas à tourner. Les mains s’arrêtent pendant que les yeux cherchent la pièce suivante.
+
+Tourne plutôt à un rythme calme et régulier. Dès que tu connais la fin d’une suite par cœur, arrête de la regarder et cherche le prochain coin blanc ou la prochaine arête sans jaune. Ça paraît lent, mais les pauses disparaissent et le chrono le montre.
+
+## 2. Sers-toi de tes doigts
+
+![Le dessus tourne, sa rangée avant va vers la gauche](U)
+
+Si tu lâches le cube à chaque mouvement, tu perds du temps deux fois. Garde les pouces devant, les autres doigts derrière, et pousse le dessus du bout du doigt :
+
+- `U` : tire vers toi le coin arrière droit du dessus avec l’index droit.
+- `U'` : fais pareil avec l’index gauche.
+- `R` et `R'` : tourne le poignet droit sans lâcher le cube.
+
+Entraîne-toi sur les mouvements que tu utilises le plus. Fais-les jusqu’à sentir un seul geste :
+
+`R U R' U'`
+
+## 3. Saute la marguerite
+
+![Croix blanche dont les arêtes correspondent aux centres des faces](cross)
+
+La marguerite déplace chaque arête blanche deux fois : en haut, puis en bas. Quand c’est devenu facile, place les arêtes directement sur la face blanche. Tiens le **blanc en bas** et descends les arêtes une par une, dans le bon ordre autour du centre.
+
+Avant de commencer, observe le cube et prévois tes deux premières arêtes. Avec le temps, tu prévoiras les quatre avant le premier mouvement.
+
+## Mesure bien ton temps
+
+Un coup de chance ne dit pas grand-chose. Chronomètre cinq essais, enlève le meilleur et le pire, et fais la moyenne des trois autres. Fais-le une fois par semaine et note le résultat.
+
+Travaille une seule chose à la fois. Si tu essaies les trois en même temps, tout ira moins bien pendant un moment.
+
+## Et après ?
+
+Quand tu résous sans pause, la grande étape suivante est de placer un coin blanc en même temps que son arête du milieu. Ça s’appelle le **F2L**, de l’anglais « first two layers », et ça remplace les étapes 2 et 3 de la [méthode pour débutants](how-to-solve-a-3x3-cube).

@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Würfel-Notation erklärt: Was R, U’ und F2 bedeuten</title>
+    <meta name="description" content="Was bedeuten R, U', F2 und die anderen Buchstaben beim 3×3-Würfel? Die Notation in fünf Minuten erklärt, mit Bildern und Tabelle." />
+    <link rel="canonical" href="https://trycubi.app/de/guides/cube-notation/" />
+    <link rel="alternate" hreflang="en" href="https://trycubi.app/guides/cube-notation/" />
+    <link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/cube-notation/" />
+    <link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/cube-notation/" />
+    <link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/cube-notation/" />
+    <link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/cube-notation/" />
+    <link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/cube-notation/" />
+    <link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/cube-notation/" />
+    <link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/cube-notation/" />
+    <link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/cube-notation/" />
+    <link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/cube-notation/" />
+    <link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/cube-notation/" />
+    <link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/cube-notation/" />
+    <link rel="alternate" hreflang="x-default" href="https://trycubi.app/guides/cube-notation/" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Cubi" />
+    <meta property="og:locale" content="de_DE" />
+    <meta property="og:url" content="https://trycubi.app/de/guides/cube-notation/" />
+    <meta property="og:title" content="Würfel-Notation erklärt: Was R, U’ und F2 bedeuten" />
+    <meta property="og:description" content="Was bedeuten R, U', F2 und die anderen Buchstaben beim 3×3-Würfel? Die Notation in fünf Minuten erklärt, mit Bildern und Tabelle." />
+    <meta property="og:image" content="https://trycubi.app/assets/og-image.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://trycubi.app/de/guides/cube-notation/#article",
+      "headline": "Würfel-Notation lesen, ohne den Faden zu verlieren",
+      "description": "Was bedeuten R, U', F2 und die anderen Buchstaben beim 3×3-Würfel? Die Notation in fünf Minuten erklärt, mit Bildern und Tabelle.",
+      "url": "https://trycubi.app/de/guides/cube-notation/",
+      "mainEntityOfPage": "https://trycubi.app/de/guides/cube-notation/",
+      "image": "https://trycubi.app/assets/og-image.jpg",
+      "inLanguage": "de",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "author": {
+        "@id": "https://trycubi.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://trycubi.app/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Cubi",
+          "item": "https://trycubi.app/de/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Würfel-Notation lesen, ohne den Faden zu verlieren",
+          "item": "https://trycubi.app/de/guides/cube-notation/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://trycubi.app/#organization",
+      "name": "WIKTOR BARON LABS",
+      "url": "https://trycubi.app/",
+      "logo": "https://trycubi.app/assets/cubi_icon.png",
+      "email": "developer@breadlabs.app",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ul. Jana Heweliusza 11/811",
+        "postalCode": "80-890",
+        "addressLocality": "Gdańsk",
+        "addressCountry": "PL"
+      },
+      "sameAs": [
+        "https://apps.apple.com/app/id6828014930",
+        "https://play.google.com/store/apps/details?id=app.trycubi"
+      ]
+    }
+  ]
+}
+    </script>
+    <link rel="preload" href="/assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/landing.css" />
+    <link rel="stylesheet" href="/guide.css" />
+    <link id="dark-theme" rel="stylesheet" href="/dark.css" media="(prefers-color-scheme: dark)" />
+    <script src="/theme.js"></script>
+  </head>
+  <body>
+    <header class="wrapper">
+      <a class="brand" href="/de/" aria-label="Cubi-Startseite">
+        <img class="icon" src="/assets/cubi_icon.png" alt="" width="52" height="52" />Cubi
+      </a>
+      <div class="actions">
+        <button class="theme-toggle" aria-label="Dunkles Design" aria-pressed="false" hidden>
+          <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M11 2.4A9.9 9.9 0 1 0 21.6 13 8.3 8.3 0 0 1 11 2.4Z"/>
+            <path d="M18 1.5Q18.6 5 22 6q-3.4.8-4 4.5Q17.3 6.8 14 6q3.3-1 4-4.5Z"/>
+          </svg>
+          <svg class="sun" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <circle cx="12" cy="12" r="5.6"/>
+            <path d="M12 1.5V4m0 16v2.5M1.5 12H4m16 0h2.5M4.6 4.6l1.8 1.8m11.2 11.2 1.8 1.8m0-14.8-1.8 1.8M6.4 17.6l-1.8 1.8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <a class="button" href="/de/#download">Cubi laden</a>
+      </div>
+    </header>
+
+    <main class="wrapper guide">
+      <a class="tag" href="/de/#guides">Anleitungen</a>
+<h1>Würfel-Notation lesen, ohne den Faden zu verlieren</h1>
+<p class="updated">Aktualisiert: <time datetime="2026-12-23">2026-12-23</time></p>
+<p class="answer">Jeder Buchstabe steht für eine Seite: R rechts, L links, U oben, D unten, F vorne, B hinten. Der Buchstabe allein dreht diese Seite eine Vierteldrehung im Uhrzeigersinn, ein Strich (R') dreht sie andersherum und eine 2 (R2) dreht sie zweimal.</p>
+<h2>Die sechs Buchstaben</h2>
+<p>Im Uhrzeigersinn heißt immer: <strong>so, als würdest du direkt auf diese Seite schauen</strong>. Bei den Seiten, die du siehst, ist das leicht:</p>
+<div class="pictures"><img src="/assets/guides/R.svg" alt="Die rechte Seite dreht sich nach oben" width="250" height="260" /><img src="/assets/guides/U.svg" alt="Die Oberseite dreht sich, ihre vordere Reihe wandert nach links" width="250" height="260" /><img src="/assets/guides/F.svg" alt="Die Vorderseite dreht sich wie ein Lenkrad nach rechts" width="250" height="260" /></div>
+<div class="table"><table>
+<thead><tr><th scope="col">Zug</th><th scope="col">Seite</th><th scope="col">Was du siehst</th><th scope="col">Mit Strich</th></tr></thead>
+<tbody>
+  <tr><th scope="row"><code>R</code></th><td>Rechts</td><td>ihre Vorderkante geht nach oben</td><td><code>R'</code> nach unten</td></tr>
+  <tr><th scope="row"><code>L</code></th><td>Links</td><td>ihre Vorderkante geht nach unten</td><td><code>L'</code> nach oben</td></tr>
+  <tr><th scope="row"><code>U</code></th><td>Oben</td><td>die vordere Reihe geht nach links</td><td><code>U'</code> nach rechts</td></tr>
+  <tr><th scope="row"><code>D</code></th><td>Unten</td><td>die vordere Reihe geht nach rechts</td><td><code>D'</code> nach links</td></tr>
+  <tr><th scope="row"><code>F</code></th><td>Vorne</td><td>dreht nach rechts, wie ein Lenkrad</td><td><code>F'</code> nach links</td></tr>
+  <tr><th scope="row"><code>B</code></th><td>Hinten</td><td>die obere Reihe geht nach links</td><td><code>B'</code> nach rechts</td></tr>
+</tbody>
+</table></div>
+<h2>Warum L und D verkehrt wirken</h2>
+<p><code>R</code> geht nach oben, aber <code>L</code> nach unten. Beides ist im Uhrzeigersinn. Stell dir vor, du gehst um den Würfel herum und schaust auf die linke Seite: Von dort wandert ihre Vorderkante im Uhrzeigersinn nach unten. Genauso ist es bei <code>D</code>, das du von unten ansehen müsstest, und bei <code>B</code>, von hinten.</p>
+<p>Das musst du nicht jedes Mal durchdenken. Lerne die Tabelle beim Drehen, dann merken es sich deine Hände bald von selbst.</p>
+<h2>Probier es aus: vier Züge</h2>
+<p>Nimm einen gelösten Würfel und mach langsam:</p>
+<p class="moves" translate="no"><code><b>R</b> <b>U</b> <b>R'</b> <b>U'</b></code></p>
+<p>Rechts hoch, oben nach links, rechts runter, oben nach rechts. Mach die vier Züge insgesamt <strong>sechsmal</strong>, und der Würfel ist wieder gelöst. Wenn nicht, ging ein Zug in die falsche Richtung. Löse ihn und versuch es noch mal.</p>
+<h2>Drei Fehler, die du vermeiden kannst</h2>
+<ul>
+  <li><strong>Den Würfel in der Hand drehen.</strong> Such dir eine Vorderseite aus und behalte sie bis zum Ende der Zugfolge.</li>
+  <li><strong>Strich und 2 verwechseln.</strong> Ein Strich ändert die Richtung. Eine 2 ist eine halbe Drehung, da ist die Richtung egal.</li>
+  <li><strong>Hetzen.</strong> Sag die Buchstaben am Anfang laut. Das Tempo kommt von allein.</li>
+</ul>
+<h2>Andere Buchstaben, die dir begegnen können</h2>
+<ul>
+  <li><code>x</code>, <code>y</code> und <code>z</code> drehen den <strong>ganzen Würfel</strong>. <code>y</code> dreht ihn in dieselbe Richtung wie <code>U</code>.</li>
+  <li><code>M</code> dreht die Scheibe zwischen links und rechts, in dieselbe Richtung wie <code>L</code>.</li>
+  <li>Kleine Buchstaben wie <code>r</code> oder auch <code>Rw</code> drehen zwei Ebenen auf einmal.</li>
+</ul>
+<p>Für deinen ersten gelösten Würfel brauchst du davon nichts. Bereit für die Praxis? Hier steht, <a href="/de/guides/how-to-solve-a-3x3-cube/">wie du einen 3×3-Würfel löst</a>.</p>
+      <aside class="cta">
+        <img src="/assets/cubi-solved.svg" alt="" width="640" height="560" loading="lazy" />
+        <div>
+          <h2>Lieber beim Drehen lernen?</h2>
+          <p>Cubi bringt dir diese Methode am 3D-Würfel bei, zwei Minuten am Stück, und macht falsche Züge rückgängig. Die erste Lektion ist gratis.</p>
+          <a class="button" href="/de/#download">Cubi laden</a>
+        </div>
+      </aside>
+      <h2 class="next">Weiterlesen</h2>
+      <div class="articles">
+          <article>
+            <img src="/assets/first-solve.svg" loading="lazy" alt="" width="360" height="180" />
+            <div>
+              <span class="tag">Hier anfangen</span>
+              <h3><a href="/de/guides/how-to-solve-a-3x3-cube/">So löst du zum ersten Mal einen 3×3-Würfel</a></h3>
+            </div>
+          </article>
+          <article>
+            <img src="/assets/cross.svg" loading="lazy" alt="" width="360" height="180" />
+            <div>
+              <span class="tag">Erste Ebene</span>
+              <h3><a href="/de/guides/white-cross/">Ein weißes Kreuz, das auf jeder Seite passt</a></h3>
+            </div>
+          </article>
+          <article>
+            <img src="/assets/practice.svg" loading="lazy" alt="" width="360" height="180" />
+            <div>
+              <span class="tag">Schneller werden</span>
+              <h3><a href="/de/guides/get-faster/">Drei Wege, nach dem ersten Mal schneller zu werden</a></h3>
+            </div>
+          </article>
+      </div>
+    </main>
+    <footer class="wrapper">
+      <a class="brand" href="/de/"><img class="icon" src="/assets/cubi_icon.png" width="38" height="38" alt="" />Cubi</a>
+      <a href="/de/pricing/">Preise</a>
+      <a href="/refunds/">Erstattungen</a>
+      <a href="/privacy/">Datenschutz</a>
+      <a href="/terms/">Nutzungsbedingungen</a>
+      <span>© 2026 Wiktor Baron</span>
+      <nav class="languages" aria-label="Sprachen"><a href="/guides/cube-notation/" hreflang="en" lang="en">English</a> <b lang="de">Deutsch</b> <a href="/es/guides/cube-notation/" hreflang="es" lang="es">Español</a> <a href="/fr/guides/cube-notation/" hreflang="fr" lang="fr">Français</a> <a href="/it/guides/cube-notation/" hreflang="it" lang="it">Italiano</a> <a href="/pt/guides/cube-notation/" hreflang="pt" lang="pt">Português</a> <a href="/pl/guides/cube-notation/" hreflang="pl" lang="pl">Polski</a> <a href="/ru/guides/cube-notation/" hreflang="ru" lang="ru">Русский</a> <a href="/tr/guides/cube-notation/" hreflang="tr" lang="tr">Türkçe</a> <a href="/ja/guides/cube-notation/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/guides/cube-notation/" hreflang="ko" lang="ko">한국어</a> <a href="/zh/guides/cube-notation/" hreflang="zh" lang="zh">简体中文</a></nav>
+      <small>Rubik’s Cube ist eine Marke des jeweiligen Inhabers. Cubi steht in keiner Verbindung dazu.</small>
+    </footer>
+  </body>
+</html>

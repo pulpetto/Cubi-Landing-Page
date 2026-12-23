@@ -1,0 +1,22 @@
+/* Letters of Polish, Turkish and Russian that the other font files don't have. */
+@font-face {
+  font-family: "Nunito Extended";
+  font-weight: 500 700;
+  font-display: swap;
+  src: url("assets/fonts/nunito-extended-semibold.woff2") format("woff2");
+  unicode-range: U+0100-024F, U+0400-04FF;
+}
+
+@font-face {
+  font-family: "Nunito Extended";
+  font-weight: 701 900;
+  font-display: swap;
+  src: url("assets/fonts/nunito-extended-extrabold.woff2") format("woff2");
+  unicode-range: U+0100-024F, U+0400-04FF;
+}
+
+/* Fredoka has none of these letters, so headings are in Nunito too. */
+:root { --heading: "Nunito Extended", Nunito, sans-serif; }
+body { font-family: "Nunito Extended", Nunito, system-ui, sans-serif; }
+h1, h2, h3, .button { font-weight: 850; letter-spacing: -.02em; }
+.brand { font-family: Fredoka, sans-serif; }

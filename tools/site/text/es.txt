@@ -1,0 +1,395 @@
+name: Español
+locale: es_ES
+title: Cubi: aprende a resolver un cubo 3×3 paso a paso
+description: Aprende a resolver por tu cuenta un cubo 3×3, como el cubo de Rubik, con lecciones de 2 minutos. La primera es gratis. Sin cuenta y sin anuncios.
+og_description: Deja de probar a ciegas y resuelve un cubo 3×3 por tu cuenta. La primera lección de 2 minutos de Cubi es gratis.
+og_alt: El camaleón Cubi con un cubo 3×3 resuelto junto a las palabras «Solve your first cube.»
+app_description: Aprende a resolver un cubo 3×3 por tu cuenta, con lecciones de 2 minutos. La primera lección de Cubi es gratis.
+nav_home: Inicio de Cubi
+nav_toggle: Mostrar u ocultar el menú
+nav_main: Principal
+nav_how: Cómo funciona
+nav_guides: Guías del cubo
+nav_faq: Preguntas
+dark: Modo oscuro
+get: Descargar Cubi
+hero: Resuelve tu <span>primer cubo.</span>
+hero_text: Deja de probar a ciegas y aprende a resolver un 3×3 por tu cuenta, de dos en dos minutos.
+apple: <small>Descárgalo en el</small>App Store
+google: <small>Disponible en</small>Google Play
+perk_free: Primera lección gratis
+perk_ads: Sin anuncios
+perk_account: Sin crear una cuenta
+mascot_alt: El camaleón Cubi celebra con un cubo 3×3 resuelto
+try_title: Te falta un solo giro.
+try_text: Venga, termínalo.
+try_done: Esa es la sensación.
+try_done_text: Ahora imagina llegar aquí desde cualquier mezcla, sin ayuda.
+try_more: Enséñame el resto
+try_turn: Hacer el último giro
+try_again: Otra vez
+try_alt: Un cubo 3×3 con la capa de arriba a un giro de estar resuelta
+try_alt_done: Un cubo 3×3 resuelto
+scene_title: «Espera, ¿sabes hacer eso?»
+scene_text: Alguien te da un cubo mezclado. Se lo devuelves resuelto.
+scene_alt: Una persona sonriente muestra un cubo 3×3 terminado mientras otra se lleva las manos a la cabeza sin poder creerlo.
+how_title: De mezclado a resuelto
+how_text: Unas dos semanas con 10 minutos al día, con el plan de Cubi.
+step1_alt: Cubo con una cruz blanca arriba
+step1: Sabes por dónde empezar
+step1_text: Todo lío tiene una entrada. Busca cuatro aristas blancas y haz una cruz.
+step2_alt: Cubo con toda la cara blanca resuelta
+step2: Terminas una cara entera
+step2_text: Tu primer gran logro, y sabes exactamente cómo llegaste.
+step3_alt: Cubo con las dos capas de abajo resueltas
+step3: Dejas de deshacer lo que ya tenías
+step3_text: Dos capas listas. Puedes mover una pieza y dejar el resto en su sitio.
+step4_alt: Cubo resuelto
+step4: Lo resuelves tú
+step4_text: De principio a fin, sin ningún vídeo que pausar. Mézclalo y hazlo otra vez.
+inside_title: ¿Ya te rendiste con un cubo? <br />Esta vez lo terminas.
+inside_label: Cómo es aprender con Cubi
+screen1: Siempre hay un próximo giro
+screen1_text: Si te atascas, pide una pista y Cubi te enseña el camino.
+screen1_alt: Una lección en la que Cubi explica cómo terminar la capa blanca.
+screen2: Con dos minutos ya avanzas
+screen2_text: Lo que tarda el autobús te da para una lección.
+screen2_alt: El camino de lecciones, a mitad de la etapa de las esquinas blancas.
+screen3: Mañana querrás volver
+screen3_text: Practica un poco cada día y mira cómo crece tu racha.
+screen3_alt: Una racha de 12 días en Cubi.
+guides_text: Lecturas cortas y gratis para cuando un cubo se te resiste.
+faq_title: Antes de empezar
+faq_more: ¿Tienes otra duda? <a href="mailto:developer@breadlabs.app">Escribe a Cubi</a>
+q_cube: ¿Necesito un cubo de verdad?
+a_cube: No. Puedes aprender todos los giros en el cubo 3D de la app. Si tienes un 3×3 en casa, también puedes seguir las lecciones con él.
+q_rubik: ¿Sirve para un cubo de Rubik?
+a_rubik: Sí. Cubi enseña un método para principiantes que funciona con cualquier 3×3 estándar, también con el cubo de Rubik. Cubi es una app independiente, sin relación con los fabricantes del Rubik’s Cube ni respaldo suyo.
+q_free: ¿Cubi es gratis?
+a_free: La primera lección es gratis. Cubi Pro desbloquea el curso completo y la práctica. Elige una suscripción anual o un único pago de por vida. <a href="{pricing}">Ver precios</a>
+q_saved: ¿Dónde se guarda mi progreso?
+a_saved: En tu dispositivo.
+a_saved_web: En tu dispositivo. Para usar Cubi en el móvil y en el ordenador, inicia sesión con Google o Apple en Ajustes, y tu progreso y Cubi Pro irán contigo. La cuenta es opcional.
+q_restore: ¿Cómo recupero Cubi Pro en un dispositivo nuevo?
+a_restore: Abre Cubi, toca el engranaje de la pestaña Progreso para abrir Ajustes, elige <strong>Pásate a Cubi Pro</strong> y toca <strong>Restaurar compras</strong>. Usa la misma cuenta de Apple o de Google con la que compraste Cubi Pro. Si guardaste Cubi Pro en una cuenta o lo compraste en la web, solo tienes que iniciar sesión.
+q_cancel: ¿Cómo cancelo la suscripción?
+a_cancel: Las suscripciones se gestionan en la tienda donde las compraste. En el iPhone, abre <a href="https://support.apple.com/118428">Ajustes → tu nombre → Suscripciones</a>. En Android, abre <a href="https://support.google.com/googleplay/answer/7018481">Google Play → Pagos y suscripciones → Suscripciones</a>. Si la compraste en la web, abre Ajustes en Cubi y elige <strong>Gestionar suscripción</strong>. Borrar la app no cancela la suscripción.
+q_refund: ¿Puedo pedir un reembolso?
+a_refund: Los pagos los gestionan Apple o Google, así que los reembolsos siguen sus normas. Puedes pedirlo en <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> o en la <a href="https://support.google.com/googleplay/answer/2479637">página de reembolsos de Google Play</a>. Para compras en la web, que gestiona Paddle, usa <a href="https://paddle.net">paddle.net</a> o escríbenos. Consulta nuestra <a href="/refunds/">política de reembolsos</a> (en inglés).
+end_title: Tu primer cubo resuelto empieza con un giro.
+end_text: Prueba la primera lección gratis. Solo necesitas el móvil.
+end_text_web: Prueba la primera lección gratis. Solo necesitas el móvil o <a href="https://app.trycubi.app">el ordenador</a>.
+web: ¿Estás en el ordenador? <a href="https://app.trycubi.app">Aprende en el navegador</a>
+qr_alt: Código QR para abrir trycubi.app en el móvil
+qr: Escanéalo con el móvil
+get_close: Cerrar las opciones de descarga
+get_text: Prueba la primera lección gratis.
+pricing: Precios
+refunds: Reembolsos
+privacy: Privacidad
+terms: Condiciones
+languages: Idiomas
+trademark: Rubik’s Cube es una marca de su propietario. Cubi no tiene relación con ella.
+back: ← Volver
+home: Inicio
+p_description: Cuánto cuesta Cubi Pro: un plan anual con 3 días de prueba gratis o un único pago de por vida.
+p_intro: La primera lección es gratis. Cubi Pro desbloquea todo lo demás, y tú eliges cómo pagar.
+p_yearly: Anual
+p_yearly_price: 38,99 € <small>al año</small>
+p_yearly_text: Empieza con 3 días de prueba gratis para nuevos suscriptores y se renueva cada año hasta que canceles.
+p_lifetime: De por vida
+p_lifetime_price: 77,99 € <small>una vez</small>
+p_lifetime_text: Un solo pago, sin suscripción. Nada que renovar ni cancelar.
+p_includes: Qué incluye Cubi Pro
+p_includes_text: Los dos planes incluyen lo mismo:
+p_item1: El curso completo, del primer giro al cubo resuelto
+p_item2: Todo el método para principiantes, capa a capa
+p_item3: Práctica en un cubo 3D, con pistas
+p_item4: Un plan personal a tu ritmo
+p_item5: Sin anuncios
+p_digital: Cubi Pro es digital y se desbloquea justo después de pagar o de empezar la prueba. No se envía nada, y no necesitas tener un cubo.
+p_countries: Precios en otros países
+p_countries_text: Los precios de arriba son para España. Otros países tienen sus propios precios, por ejemplo:
+p_country: País
+p_rows: México | 389 MXN | 779 MXN || Colombia | 61.900 COP | 123.900 COP || Estados Unidos | 49,99 USD | 99,99 USD
+p_countries_more: Siempre ves el precio exacto de tu país antes de pagar. Los precios pueden variar un poco entre el App Store, Google Play y la web, y a veces ofrecemos un descuento en la app.
+p_trial: Prueba, renovación y cancelación
+p_trial_text: La prueba gratis pide un método de pago. Si cancelas antes de que termine, no pagas nada; si no, se te cobra el primer año. Después, la suscripción se renueva cada año. Puedes cancelar cuando quieras y conservar Cubi Pro hasta el final del periodo pagado.
+p_web: <strong>Comprado en la web:</strong> en Cubi, abre Ajustes → Gestionar suscripción, o entra en <a href="https://paddle.net">paddle.net</a>.
+p_ios: <strong>Comprado en iPhone o iPad:</strong> abre Ajustes → tu nombre → Suscripciones.
+p_android: <strong>Comprado en Android:</strong> abre Google Play → Pagos y suscripciones → Suscripciones.
+p_24h: Apple y Google piden cancelar al menos 24 horas antes de que termine la prueba o el periodo.
+p_payments: Pagos y reembolsos
+p_payments_text: Los pedidos en la web los procesa nuestro revendedor en línea Paddle.com, el vendedor oficial (merchant of record). Las compras en las apps móviles las procesan Apple o Google. Consulta nuestra <a href="/refunds/">política de reembolsos</a> y las <a href="/terms/">condiciones de uso</a> (en inglés).
+p_questions: ¿Preguntas? Escribe a <a href="mailto:developer@breadlabs.app">developer@breadlabs.app</a>.
+g_updated: Actualizado
+g_next: Sigue leyendo
+g_cta: ¿Prefieres aprenderlo girando?
+g_cta_text: Cubi enseña este método en un cubo 3D, de dos en dos minutos, y deshace los giros equivocados. La primera lección es gratis.
+
+=== how-to-solve-a-3x3-cube
+tag: Empieza aquí
+card: Cómo resolver un cubo 3×3 por primera vez
+card_text: Todo el método para principiantes en un solo sitio, desde la primera arista blanca hasta el último giro.
+title: Cómo resolver el cubo de Rubik 3×3: guía para principiantes
+description: Resuelve el cubo de Rubik 3×3 en 7 pasos con el método para principiantes: cruz blanca, esquinas, capa del medio y cara amarilla. Con dibujos.
+
+# Cómo resolver un cubo 3×3 por primera vez
+
+> Un cubo 3×3 se resuelve capa a capa: haz una cruz blanca, coloca las esquinas blancas, completa la capa del medio y termina la cara amarilla. Son siete pasos y siete secuencias cortas de giros. Este método para principiantes sirve para cualquier 3×3 estándar, también para el cubo de Rubik.
+
+## Antes de empezar
+
+- Los **centros** tienen un color y nunca cambian de sitio entre ellos. El centro blanco marca la cara blanca; el verde, la cara verde.
+- Las **aristas** tienen dos colores y las **esquinas**, tres. Cada pieza tiene un único sitio.
+- Los giros se escriben con letras: `R` gira la cara derecha en el sentido del reloj, `R'` la devuelve y `U2` gira la de arriba dos veces. ¿No te suena? Lee antes [cómo funciona la notación](cube-notation).
+
+Sujeta el cubo con el **amarillo arriba** y el **verde delante** en los siete pasos. Los dibujos usan los colores estándar, con el blanco frente al amarillo. Si un paso te pide girar el cubo entero, deja el amarillo arriba.
+
+## Paso 1: haz la cruz blanca
+
+![Centro amarillo con cuatro aristas blancas alrededor, como una margarita](daisy)
+
+Primero pon las cuatro aristas blancas alrededor del centro amarillo, como los pétalos de una margarita. Luego ve pétalo a pétalo: gira la cara de arriba hasta que su color lateral quede sobre el centro del mismo color y gira esa cara dos veces. El pétalo baja y queda junto al centro blanco.
+
+Hazlo cuatro veces y tendrás una cruz blanca que coincide con todas las caras. ¿No te sale? Mira [la cruz blanca paso a paso](white-cross).
+
+## Paso 2: coloca las esquinas blancas
+
+![Esquina blanca en la capa de arriba, justo encima de su sitio](corner)
+
+Busca una esquina blanca en la capa de arriba. Gira arriba hasta que quede entre las dos caras de sus otros colores y sujétala **delante a la derecha**. Repite esto hasta que la esquina entre con el blanco hacia abajo:
+
+`R U R' U'`
+
+Hacen falta una, tres o cinco rondas. Si una esquina blanca está mal metida en la capa de abajo, ponla delante a la derecha y haz los giros una vez para sacarla.
+
+## Paso 3: completa la capa del medio
+
+![Arista en la capa de arriba alineada con el centro de delante](middle)
+
+Busca en la capa de arriba una arista **sin amarillo**. Gira arriba hasta que su color de delante coincida con el centro de debajo. Ahora mira el color que tiene arriba.
+
+Si ese color coincide con la cara **derecha**:
+
+`U R U' R' U' F' U F`
+
+Si coincide con la cara **izquierda**:
+
+`U' L' U L U F U' F'`
+
+Si una arista está al revés en la capa del medio, mete cualquier otra en su sitio. Así vuelve arriba.
+
+## Paso 4: haz la cruz amarilla
+
+![Línea amarilla arriba, de izquierda a derecha](line)
+
+Mira solo las aristas amarillas de arriba. Verás un punto, una L, una línea o la cruz ya hecha. Los giros son siempre los mismos:
+
+`F R U R' U' F'`
+
+- **Línea:** ponla de izquierda a derecha y haz los giros una vez.
+- **L:** ponla de forma que apunte hacia atrás y a la izquierda. Haz los giros dos veces.
+- **Punto:** haz los giros una vez para conseguir una L, ponla hacia atrás y a la izquierda y hazlos dos veces más.
+
+## Paso 5: alinea las aristas amarillas
+
+![Cruz amarilla con las aristas de atrás y de la derecha alineadas](edges)
+
+Gira arriba hasta que al menos dos aristas de la cruz coincidan con los centros de sus caras. Si coinciden las cuatro, ve al paso 6.
+
+Si las dos que coinciden están juntas, ponlas **atrás** y a la **derecha**:
+
+`R U R' U R U2 R' U`
+
+Si están una frente a la otra, haz los giros una vez desde cualquier cara. Luego vuelve a girar arriba y encontrarás dos vecinas.
+
+## Paso 6: lleva las esquinas amarillas a casa
+
+![Cruz amarilla con una esquina ya en su sitio, delante a la derecha](corners)
+
+Una esquina está en casa cuando sus tres colores coinciden con las tres caras que la rodean, aunque esté girada. Pon una esquina que esté en casa **delante a la derecha** y haz esto hasta que lo estén las cuatro:
+
+`U R U' L' U R' U' L`
+
+Hacen falta una o dos rondas. Si no hay ninguna en casa, haz los giros una vez desde cualquier cara y mira de nuevo.
+
+## Paso 7: gira las últimas esquinas
+
+![Cubo resuelto salvo dos esquinas amarillas giradas](twist)
+
+Pon una esquina girada **delante a la derecha**. Repite esto hasta que su amarillo quede arriba:
+
+`R' D' R D`
+
+Hacen falta dos o cuatro rondas. Luego gira **solo la cara de arriba** para traer la siguiente esquina girada delante a la derecha y haz lo mismo. Mientras tanto, las capas de abajo parecen rotas. Es normal: vuelven a su sitio con la última esquina. Gira arriba para alinearlo todo y tu cubo está resuelto.
+
+## Preguntas frecuentes
+
+### ¿Cuánto se tarda en aprender?
+
+Con el plan de Cubi, unas dos semanas con 10 minutos al día. Entender los pasos es rápido; lo que pide práctica es saberlos de memoria.
+
+### ¿Hay que memorizar mucho?
+
+No. Son siete secuencias, y la primera, `R U R' U'`, también forma parte de la de la cruz amarilla.
+
+### ¿Todos los cubos se pueden resolver?
+
+Todos los que se han mezclado girando. Si alguien sacó una pieza y la puso de otra forma, o giró una esquina a la fuerza, puede que te atasques en los últimos pasos. Desmonta el cubo y vuelve a montarlo resuelto.
+
+=== cube-notation
+tag: Lo básico
+card: Cómo leer la notación del cubo sin perderte
+title: Notación del cubo 3×3: qué significan R, U’ y F2
+description: ¿Qué significan R, U', F2 y las demás letras en un cubo 3×3? La notación explicada en cinco minutos, con dibujos y una tabla de giros.
+
+# Cómo leer la notación del cubo sin perderte
+
+> Cada letra es una cara del cubo: R derecha, L izquierda, U arriba, D abajo, F delante y B detrás. La letra sola gira esa cara un cuarto de vuelta en el sentido del reloj, un apóstrofo (R') la gira al revés y un 2 (R2) la gira dos veces.
+
+## Las seis letras
+
+El sentido del reloj siempre es **como si miraras esa cara de frente**. En las caras que ves es fácil:
+
+![La cara derecha gira hacia arriba](R)
+![La cara de arriba gira y su fila delantera va a la izquierda](U)
+![La cara delantera gira a la derecha como un volante](F)
+
+| Giro | Cara | Lo que ves | Con apóstrofo |
+| `R` | Derecha | su parte delantera sube | `R'` baja |
+| `L` | Izquierda | su parte delantera baja | `L'` sube |
+| `U` | Arriba | la fila delantera va a la izquierda | `U'` a la derecha |
+| `D` | Abajo | la fila delantera va a la derecha | `D'` a la izquierda |
+| `F` | Delante | gira a la derecha, como un volante | `F'` a la izquierda |
+| `B` | Detrás | su fila de arriba va a la izquierda | `B'` a la derecha |
+
+## Por qué L y D parecen ir al revés
+
+`R` sube, pero `L` baja. Las dos van en el sentido del reloj. Imagina que rodeas el cubo y miras la cara izquierda: desde allí, el sentido del reloj lleva su borde delantero hacia abajo. Pasa lo mismo con `D`, que tendrías que mirar desde abajo, y con `B`, desde detrás.
+
+No hace falta pensarlo cada vez. Aprende la tabla girando y tus manos lo recordarán pronto.
+
+## Pruébalo: cuatro giros
+
+Coge un cubo resuelto y haz esto despacio:
+
+`R U R' U'`
+
+Derecha sube, arriba a la izquierda, derecha baja, arriba a la derecha. Haz los cuatro giros **seis veces** en total y el cubo volverá a estar resuelto. Si no lo está, algún giro fue en la dirección contraria. Resuélvelo y prueba otra vez.
+
+## Tres errores que puedes evitar
+
+- **Girar el cubo en las manos.** Elige una cara delantera y mantenla hasta el final de la secuencia.
+- **Confundir el apóstrofo y el 2.** El apóstrofo cambia la dirección. El 2 es media vuelta, y ahí la dirección da igual.
+- **Ir con prisa.** Al principio, di las letras en voz alta. La velocidad llega sola.
+
+## Otras letras que puedes ver
+
+- `x`, `y` y `z` giran el **cubo entero**. `y` lo gira en la misma dirección que `U`.
+- `M` gira la rebanada entre la izquierda y la derecha, en la misma dirección que `L`.
+- Las letras minúsculas, como `r`, o `Rw`, giran dos capas a la vez.
+
+Para tu primer cubo no necesitas nada de esto. ¿Quieres usar ya las letras? Aquí tienes [cómo resolver un cubo 3×3](how-to-solve-a-3x3-cube).
+
+=== white-cross
+tag: Primera capa
+card: Cómo hacer una cruz blanca que coincida en todas las caras
+title: Cómo hacer la cruz blanca en un cubo 3×3
+description: Haz una cruz blanca que coincida con todas las caras del cubo 3×3: empieza por la margarita, alinea cada pétalo y bájalo. Con dibujos.
+
+# Cómo hacer una cruz blanca que coincida en todas las caras
+
+> Primero haz una margarita: cuatro aristas blancas alrededor del centro amarillo. Después gira arriba hasta que el color lateral de un pétalo coincida con el centro de debajo y gira esa cara dos veces. Hazlo con los cuatro pétalos y la cruz blanca coincidirá en todas las caras.
+
+## Cómo es una cruz terminada
+
+![Cruz blanca cuyas aristas coinciden con los centros de las caras](cross)
+
+Un signo más blanco no basta. Cada arista de la cruz tiene un segundo color, que debe coincidir con el centro de su cara. Si la arista verde y blanca está junto al centro rojo, la cruz aún no está resuelta y las capas siguientes no encajarán.
+
+## Paso 1: haz crecer la margarita
+
+![Centro amarillo con cuatro aristas blancas alrededor, como una margarita](daisy)
+
+Sujeta el cubo con el **amarillo arriba**. Busca una arista blanca y mira dónde está:
+
+- **En la capa del medio:** gira la cara que la sube con el blanco hacia arriba.
+- **Abajo, con el blanco hacia abajo:** gira su cara dos veces.
+- **En la capa de arriba o de abajo, con el blanco hacia un lado:** gira su cara una vez. Ahora está en la capa del medio, así que súbela desde ahí.
+
+¿Ya hay un pétalo en el sitio que vas a ocupar? Gira **arriba** hasta que ese sitio quede libre y sube entonces la arista. Esa única regla protege tus pétalos.
+
+## Paso 2: alinea un pétalo y bájalo
+
+![Pétalo delantero cuyo color lateral coincide con el centro de delante](petal)
+
+Mira el color lateral de un pétalo. Gira arriba hasta que ese color quede justo encima del centro del mismo color. Ahora gira esa cara dos veces, por ejemplo:
+
+`F2`
+
+El pétalo ya está en la cara blanca, directamente en su sitio. Gira arriba para alinear el siguiente y repite.
+
+## Paso 3: comprueba las cuatro caras
+
+Da la vuelta al cubo y mira la arista de abajo de cada cara. Su color debe coincidir con el centro que tiene encima, cuatro veces. Luego dale la vuelta: ahí está tu cruz blanca.
+
+## Si algo no coincide
+
+- **Una arista tiene el color equivocado:** gira su cara dos veces para subirla. Alinéala con su propio centro y gira esa cara dos veces.
+- **Dos aristas están cambiadas:** sube las dos y vuelve a bajarlas de una en una.
+- **Ha desaparecido un pétalo:** subiste otro a un sitio ocupado. Busca la arista perdida en la capa del medio y súbela otra vez.
+
+## ¿Siempre necesito la margarita?
+
+No. La margarita es la forma más fácil de aprender, porque alineas cada pétalo por separado. Más adelante puedes poner las aristas blancas directamente abajo, con menos giros. Es una de las [tres formas de ir más rápido](get-faster).
+
+¿Cruz lista? Ahora vienen las esquinas blancas, el paso 2 de [cómo resolver un cubo 3×3](how-to-solve-a-3x3-cube).
+
+=== get-faster
+tag: Más rápido
+card: Tres formas de ir más rápido tras tu primer cubo resuelto
+title: Cómo resolver un cubo 3×3 más rápido: 3 consejos
+description: ¿Ya has resuelto tu primer cubo 3×3? Ve más rápido sin algoritmos nuevos: gira más lento y mira por delante, usa los dedos y haz la cruz abajo.
+
+# Tres formas de ir más rápido tras tu primer cubo resuelto
+
+> La manera más directa de ir más rápido es dejar de parar: gira un poco más lento y busca la siguiente pieza mientras tus manos terminan la actual. Después usa los dedos en lugar de las muñecas y haz la cruz blanca directamente abajo. No necesitas ningún algoritmo nuevo.
+
+## 1. Gira más lento, pero sin parar
+
+Al principio, casi todo el tiempo se va en mirar, no en girar. Las manos se detienen mientras los ojos buscan la siguiente pieza.
+
+Prueba a girar con calma y a un ritmo constante. En cuanto te sepas de memoria el resto de una secuencia, deja de mirarla y busca la siguiente esquina blanca o la siguiente arista sin amarillo. Parece lento, pero las pausas desaparecen y el reloj lo nota.
+
+## 2. Usa los dedos
+
+![La cara de arriba gira y su fila delantera va a la izquierda](U)
+
+Si sueltas el cubo en cada giro, pierdes tiempo dos veces. Deja los pulgares delante y los demás dedos detrás, y empuja la cara de arriba con la punta de un dedo:
+
+- `U`: tira hacia ti de la esquina trasera derecha de arriba con el índice derecho.
+- `U'`: haz lo mismo con el índice izquierdo.
+- `R` y `R'`: gira la muñeca derecha sin soltar el cubo.
+
+Practica con los giros que más usas. Hazlos hasta que parezcan un solo movimiento:
+
+`R U R' U'`
+
+## 3. Sáltate la margarita
+
+![Cruz blanca cuyas aristas coinciden con los centros de las caras](cross)
+
+La margarita mueve cada arista blanca dos veces: arriba y abajo. Cuando ya te resulte fácil, pon las aristas directamente en la cara blanca. Sujeta el cubo con el **blanco abajo** y baja las aristas de una en una, en el orden correcto alrededor del centro.
+
+Antes de empezar, mira el cubo y planea las dos primeras aristas. Con el tiempo planearás las cuatro antes del primer giro.
+
+## Mide bien tu tiempo
+
+Un golpe de suerte no dice mucho. Cronometra cinco intentos, quita el mejor y el peor y calcula la media de los otros tres. Hazlo una vez por semana y apúntalo.
+
+Trabaja en una sola cosa cada vez. Si pruebas las tres a la vez, todo irá peor durante un tiempo.
+
+## ¿Y después?
+
+Cuando resuelvas sin pausas, el siguiente gran paso es meter una esquina blanca junto con su arista de la capa del medio. Se llama **F2L**, del inglés «first two layers», y sustituye los pasos 2 y 3 del [método para principiantes](how-to-solve-a-3x3-cube).

@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cubi – Impara a risolvere un cubo 3×3 passo dopo passo</title>
+    <meta name="description" content="Impara a risolvere da solo un cubo 3×3, come il cubo di Rubik, con lezioni di 2 minuti. La prima è gratis. Senza account e senza pubblicità." />
+    <link rel="canonical" href="https://trycubi.app/it/" />
+    <link rel="alternate" hreflang="en" href="https://trycubi.app/" />
+    <link rel="alternate" hreflang="de" href="https://trycubi.app/de/" />
+    <link rel="alternate" hreflang="es" href="https://trycubi.app/es/" />
+    <link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/" />
+    <link rel="alternate" hreflang="it" href="https://trycubi.app/it/" />
+    <link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/" />
+    <link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/" />
+    <link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/" />
+    <link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/" />
+    <link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/" />
+    <link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/" />
+    <link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/" />
+    <link rel="alternate" hreflang="x-default" href="https://trycubi.app/" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#e1f7ff" />
+    <meta name="application-name" content="Cubi" />
+    <meta name="apple-mobile-web-app-title" content="Cubi" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Cubi" />
+    <meta property="og:locale" content="it_IT" />
+    <meta property="og:url" content="https://trycubi.app/it/" />
+    <meta property="og:title" content="Cubi – Impara a risolvere un cubo 3×3 passo dopo passo" />
+    <meta property="og:description" content="Smetti di andare a caso e risolvi un cubo 3×3 senza aiuto. La prima lezione di 2 minuti di Cubi è gratis." />
+    <meta property="og:image" content="https://trycubi.app/assets/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Il camaleonte Cubi con un cubo 3×3 risolto accanto alle parole “Solve your first cube.”" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Cubi – Impara a risolvere un cubo 3×3 passo dopo passo" />
+    <meta name="twitter:description" content="Smetti di andare a caso e risolvi un cubo 3×3 senza aiuto. La prima lezione di 2 minuti di Cubi è gratis." />
+    <meta name="twitter:image" content="https://trycubi.app/assets/og-image.jpg" />
+
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <link rel="preload" as="image" href="/assets/cubi-solved.svg" fetchpriority="high" />
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://trycubi.app/#organization",
+      "name": "WIKTOR BARON LABS",
+      "url": "https://trycubi.app/",
+      "logo": "https://trycubi.app/assets/cubi_icon.png",
+      "email": "developer@breadlabs.app",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ul. Jana Heweliusza 11/811",
+        "postalCode": "80-890",
+        "addressLocality": "Gdańsk",
+        "addressCountry": "PL"
+      },
+      "sameAs": [
+        "https://apps.apple.com/app/id6828014930",
+        "https://play.google.com/store/apps/details?id=app.trycubi"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://trycubi.app/#website",
+      "url": "https://trycubi.app/",
+      "name": "Cubi",
+      "inLanguage": [
+        "en",
+        "de",
+        "es",
+        "fr",
+        "it",
+        "pt",
+        "pl",
+        "ru",
+        "tr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "publisher": {
+        "@id": "https://trycubi.app/#organization"
+      }
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://trycubi.app/#app",
+      "name": "Cubi",
+      "description": "Impara a risolvere un cubo 3×3 senza aiuto, con lezioni di 2 minuti. La prima lezione di Cubi è gratis.",
+      "url": "https://trycubi.app/it/",
+      "image": "https://trycubi.app/assets/cubi_icon.png",
+      "downloadUrl": [
+        "https://apps.apple.com/app/id6828014930",
+        "https://play.google.com/store/apps/details?id=app.trycubi"
+      ],
+      "operatingSystem": "iOS, Android",
+      "applicationCategory": "EducationalApplication",
+      "inLanguage": [
+        "en",
+        "de",
+        "es",
+        "fr",
+        "it",
+        "pt",
+        "pl",
+        "ru",
+        "tr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "isAccessibleForFree": true,
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Prima lezione gratis",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Cubi Pro: Annuale",
+          "price": "49.99",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Cubi Pro: A vita",
+          "price": "99.99",
+          "priceCurrency": "USD"
+        }
+      ],
+      "publisher": {
+        "@id": "https://trycubi.app/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://trycubi.app/it/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Mi serve un cubo vero?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Puoi imparare ogni mossa sul cubo 3D dell’app. Se hai un 3×3 a casa, puoi seguire le lezioni anche con quello."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Funziona con il cubo di Rubik?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sì. Cubi insegna un metodo per principianti che funziona con ogni 3×3 standard, compreso il cubo di Rubik. Cubi è un’app indipendente, non collegata ai produttori del Rubik’s Cube né approvata da loro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Cubi è gratis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La prima lezione è gratis. Cubi Pro sblocca tutto il corso e gli esercizi. Scegli un abbonamento annuale o un acquisto unico a vita. Vedi i prezzi"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dove vengono salvati i miei progressi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sul tuo dispositivo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Come ritrovo Cubi Pro su un nuovo dispositivo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Apri Cubi, tocca l’ingranaggio nella scheda Progressi per aprire le Impostazioni, scegli Passa a Cubi Pro e tocca Ripristina acquisti. Usa lo stesso account Apple o Google con cui hai comprato Cubi Pro. Se hai salvato Cubi Pro su un account o lo hai comprato sul web, basta accedere."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Come annullo l’abbonamento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gli abbonamenti si gestiscono nel negozio in cui li hai comprati. Su iPhone apri Impostazioni → il tuo nome → Abbonamenti. Su Android apri Google Play → Pagamenti e abbonamenti → Abbonamenti. Se lo hai comprato sul web, apri le Impostazioni in Cubi e scegli Gestisci abbonamento. Eliminare l’app non annulla l’abbonamento."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso avere un rimborso?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "I pagamenti sono gestiti da Apple o Google, quindi i rimborsi seguono le loro regole. Puoi chiederlo su reportaproblem.apple.com o nella pagina dei rimborsi di Google Play. Per gli acquisti sul web, gestiti da Paddle, vai su paddle.net o scrivici. Leggi la nostra politica sui rimborsi (in inglese)."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+
+    <link rel="preload" href="/assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/landing.css" />
+    <link id="dark-theme" rel="stylesheet" href="/dark.css" media="(prefers-color-scheme: dark)" />
+    <script src="/theme.js"></script>
+    <script defer src="/cube.js"></script>
+    <script defer src="/landing.js"></script>
+  </head>
+  <body id="top">
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="apple" viewBox="0 0 32 38">
+        <path fill="currentColor" d="M25.3 20.1c0-3.1 1.4-5.4 4.3-7.1a9 9 0 0 0-7.3-3.9c-2.9-.3-6 1.8-7 1.8-1.1 0-3.7-1.7-5.9-1.7C4.8 9.3.8 13.2.8 20c0 3.7 1.3 7.6 3.2 10.7C5.7 33.6 7.5 36 10 36c2.4 0 3.4-1.5 6.4-1.5s3.7 1.5 6.3 1.5c2.7 0 4.6-2.9 6.1-5.2a26 26 0 0 0 2.3-4.8 7.8 7.8 0 0 1-5.8-5.9ZM22.8.6a8.6 8.6 0 0 0-5.6 3c-1.3 1.4-2.1 3.6-1.9 5.5 2 .2 4.1-.9 5.4-2.5a8.2 8.2 0 0 0 2.1-6Z"/>
+      </symbol>
+      <symbol id="play" viewBox="0 0 34 38">
+        <path fill="#4285f4" d="M1.5 1.5A3 3 0 0 0 .6 4v30c0 1 .3 1.8 1 2.5L20 19Z"/>
+        <path fill="#34a853" d="M1.5 1.5A3.5 3.5 0 0 1 5.6 1l20.2 11.6-6.4 6.6Z"/>
+        <path fill="#ea4335" d="M1.5 36.5a3.5 3.5 0 0 0 4.1.5l20.2-11.6-6.4-6.6Z"/>
+        <path fill="#fbbc04" d="m19.2 19 6.5-6.5 6.4 3.7q3.7 2.8 0 5.6l-6.4 3.7Z"/>
+      </symbol>
+      <symbol id="check" viewBox="0 0 20 20">
+        <circle cx="10" cy="10" r="10" fill="#40bb32"/>
+        <path d="m5.5 10 3 3 6-6" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+    </svg>
+
+    <header class="wrapper">
+      <a class="brand" href="#top" aria-label="Home di Cubi">
+        <img class="icon" src="/assets/cubi_icon.png" alt="" width="52" height="52" />Cubi
+      </a>
+      <button class="menu" aria-label="Mostra o nascondi il menu" aria-expanded="false" aria-controls="navigation" hidden>
+        <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg>
+      </button>
+      <nav id="navigation" aria-label="Principale">
+        <a href="#how">Come funziona</a>
+        <a href="#guides">Guide al cubo</a>
+        <a href="#faq">Domande</a>
+      </nav>
+      <div class="actions">
+        <button class="theme-toggle" aria-label="Modalità scura" aria-pressed="false" hidden>
+          <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M11 2.4A9.9 9.9 0 1 0 21.6 13 8.3 8.3 0 0 1 11 2.4Z"/>
+            <path d="M18 1.5Q18.6 5 22 6q-3.4.8-4 4.5Q17.3 6.8 14 6q3.3-1 4-4.5Z"/>
+          </svg>
+          <svg class="sun" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <circle cx="12" cy="12" r="5.6"/>
+            <path d="M12 1.5V4m0 16v2.5M1.5 12H4m16 0h2.5M4.6 4.6l1.8 1.8m11.2 11.2 1.8 1.8m0-14.8-1.8 1.8M6.4 17.6l-1.8 1.8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <a class="button" data-get href="#download">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v2q0 3 3 3h10q3 0 3-3v-2"/></svg>
+          Scarica Cubi
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero sky" aria-labelledby="headline">
+        <div class="clouds" aria-hidden="true"></div>
+        <div class="wrapper">
+          <div class="intro">
+            <h1 id="headline">Risolvi il tuo <span>primo cubo.</span></h1>
+            <p>Smetti di andare a caso e impara a risolvere un 3×3 senza aiuto, due minuti alla volta.</p>
+            <div class="stores">
+              <a href="https://apps.apple.com/app/id6828014930">
+                <svg aria-hidden="true"><use href="#apple"/></svg>
+                <span><small>Scarica su</small>App Store</span>
+              </a>
+              <a href="https://play.google.com/store/apps/details?id=app.trycubi">
+                <svg aria-hidden="true"><use href="#play"/></svg>
+                <span><small>Disponibile su</small>Google Play</span>
+              </a>
+            </div>
+            <ul class="perks">
+              <li><svg aria-hidden="true"><use href="#check"/></svg>Prima lezione gratis</li>
+              <li><svg aria-hidden="true"><use href="#check"/></svg>Senza pubblicità</li>
+              <li><svg aria-hidden="true"><use href="#check"/></svg>Non serve un account</li>
+            </ul>
+          </div>
+          <img class="mascot" src="/assets/cubi-solved.svg" width="640" height="560" fetchpriority="high" alt="Il camaleonte Cubi festeggia con un cubo 3×3 risolto" />
+        </div>
+      </section>
+
+      <section class="wrapper try" aria-labelledby="try-title">
+        <div class="panel">
+          <div class="copy">
+            <div aria-live="polite">
+              <div class="before">
+                <h2 id="try-title">Ti manca una sola mossa.</h2>
+                <p>Dai, finiscilo.</p>
+              </div>
+              <div class="after" hidden>
+                <h2>È proprio questa la sensazione.</h2>
+                <p>Ora immagina di arrivarci da qualsiasi cubo mescolato, senza aiuto.</p>
+              </div>
+            </div>
+            <div class="choices">
+              <a class="button after" data-get href="#download" hidden>Insegnami il resto</a>
+              <button class="button turn" data-again="Rifallo">Fai l’ultima mossa</button>
+            </div>
+          </div>
+          <div class="stage"><svg viewBox="-125 -140 250 280" role="img" data-solved="Un cubo 3×3 risolto" aria-label="Un cubo 3×3 con lo strato in alto a una mossa dalla soluzione"></svg></div>
+        </div>
+      </section>
+
+      <section class="scene" aria-labelledby="scene-title">
+        <div class="wrapper">
+          <h2 id="scene-title">“Aspetta, lo sai fare?”</h2>
+          <p>Ti danno un cubo mescolato. Lo restituisci risolto.</p>
+        </div>
+        <img src="/assets/scene.svg" loading="lazy" width="2160" height="640" alt="Una persona sorridente mostra un cubo 3×3 finito mentre un’altra si mette le mani nei capelli, incredula." />
+      </section>
+
+      <section class="wrapper journey" id="how" aria-labelledby="how-title">
+        <div class="heading">
+          <h2 id="how-title">Da mescolato a risolto</h2>
+          <p>Circa due settimane con 10 minuti al giorno, con il piano di Cubi.</p>
+        </div>
+        <ol class="steps">
+          <li>
+            <img src="/assets/step-cross.svg" loading="lazy" alt="Cubo con una croce bianca in alto" width="228" height="256" />
+            <div>
+              <h3>Sai da dove iniziare</h3>
+              <p>Ogni caos ha un punto d’ingresso. Trova quattro spigoli bianchi e fai una croce.</p>
+            </div>
+          </li>
+          <li>
+            <img src="/assets/step-side.svg" loading="lazy" alt="Cubo con tutta la faccia bianca risolta" width="228" height="256" />
+            <div>
+              <h3>Finisci una faccia intera</h3>
+              <p>La tua prima grande vittoria, e sai esattamente come ci sei arrivato.</p>
+            </div>
+          </li>
+          <li>
+            <img src="/assets/step-layers.svg" loading="lazy" alt="Cubo con i due strati in basso risolti" width="228" height="256" />
+            <div>
+              <h3>Smetti di disfare il tuo lavoro</h3>
+              <p>Due strati fatti. Sai muovere un pezzo e lasciare gli altri al loro posto.</p>
+            </div>
+          </li>
+          <li>
+            <img src="/assets/step-solved.svg" loading="lazy" alt="Cubo risolto" width="228" height="256" />
+            <div>
+              <h3>Lo risolvi tu</h3>
+              <p>Dall’inizio alla fine, senza video da mettere in pausa. Mescolalo e rifallo.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="inside" aria-labelledby="inside-title">
+        <div class="wrapper">
+          <h2 id="inside-title">Hai già mollato un cubo? <br />Stavolta lo finisci.</h2>
+          <ul class="screens" tabindex="0" aria-label="Com’è imparare con Cubi">
+            <li>
+              <h3>C’è sempre una prossima mossa</h3>
+              <p>Se ti blocchi, chiedi un suggerimento e Cubi ti mostra la strada.</p>
+              <img src="/assets/preview/it/lesson_hint.webp" loading="lazy" width="640" height="1291" alt="Una lezione in cui Cubi spiega come finire lo strato bianco." />
+            </li>
+            <li>
+              <h3>In due minuti fai un passo avanti</h3>
+              <p>Mentre aspetti l’autobus c’è tempo per una lezione.</p>
+              <img src="/assets/preview/it/path.webp" loading="lazy" width="640" height="1291" alt="Il percorso delle lezioni, a metà della tappa sugli angoli bianchi." />
+            </li>
+            <li>
+              <h3>Domani vorrai tornare</h3>
+              <p>Esercitati un po’ ogni giorno e guarda crescere la tua serie.</p>
+              <img src="/assets/preview/it/streak.webp" loading="lazy" width="640" height="1291" alt="Una serie di 12 giorni in Cubi." />
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="guides" class="wrapper" aria-labelledby="guides-title">
+        <div class="heading">
+          <h2 id="guides-title">Guide al cubo</h2>
+          <p>Letture brevi e gratuite per quando un cubo ti mette in crisi.</p>
+        </div>
+        <div class="articles">
+          <article class="featured">
+            <img src="/assets/first-solve.svg" loading="lazy" alt="" width="720" height="420" />
+            <div>
+              <span class="tag">Inizia da qui</span>
+              <h3><a href="/it/guides/how-to-solve-a-3x3-cube/">Come risolvere un cubo 3×3 per la prima volta</a></h3>
+              <p>Tutto il metodo per principianti in un solo posto, dal primo spigolo bianco all’ultima torsione.</p>
+            </div>
+          </article>
+          <article>
+            <img src="/assets/notation.svg" loading="lazy" alt="" width="360" height="180" />
+            <div>
+              <span class="tag">Le basi</span>
+              <h3><a href="/it/guides/cube-notation/">Come leggere la notazione del cubo senza perdersi</a></h3>
+            </div>
+          </article>
+          <article>
+            <img src="/assets/cross.svg" loading="lazy" alt="" width="360" height="180" />
+            <div>
+              <span class="tag">Primo strato</span>
+              <h3><a href="/it/guides/white-cross/">Come fare una croce bianca che combacia su ogni faccia</a></h3>
+            </div>
+          </article>
+          <article>
+            <img src="/assets/practice.svg" loading="lazy" alt="" width="360" height="180" />
+            <div>
+              <span class="tag">Più veloce</span>
+              <h3><a href="/it/guides/get-faster/">Tre modi per andare più veloce dopo il tuo primo cubo</a></h3>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="faq" aria-labelledby="faq-title" class="wrapper">
+        <div class="heading">
+          <h2 id="faq-title">Prima di iniziare</h2>
+          <p id="support">Hai un’altra domanda? <a href="mailto:developer@breadlabs.app">Scrivi a Cubi</a></p>
+        </div>
+        <div>
+        <details>
+          <summary>Mi serve un cubo vero?</summary>
+          <p>No. Puoi imparare ogni mossa sul cubo 3D dell’app. Se hai un 3×3 a casa, puoi seguire le lezioni anche con quello.</p>
+        </details>
+        <details>
+          <summary>Funziona con il cubo di Rubik?</summary>
+          <p>Sì. Cubi insegna un metodo per principianti che funziona con ogni 3×3 standard, compreso il cubo di Rubik. Cubi è un’app indipendente, non collegata ai produttori del Rubik’s Cube né approvata da loro.</p>
+        </details>
+        <details>
+          <summary>Cubi è gratis?</summary>
+          <p>La prima lezione è gratis. Cubi Pro sblocca tutto il corso e gli esercizi. Scegli un abbonamento annuale o un acquisto unico a vita. <a href="/it/pricing/">Vedi i prezzi</a></p>
+        </details>
+        <details>
+          <summary>Dove vengono salvati i miei progressi?</summary>
+          <p>Sul tuo dispositivo.</p>
+        </details>
+        <details>
+          <summary>Come ritrovo Cubi Pro su un nuovo dispositivo?</summary>
+          <p>Apri Cubi, tocca l’ingranaggio nella scheda Progressi per aprire le Impostazioni, scegli <strong>Passa a Cubi Pro</strong> e tocca <strong>Ripristina acquisti</strong>. Usa lo stesso account Apple o Google con cui hai comprato Cubi Pro. Se hai salvato Cubi Pro su un account o lo hai comprato sul web, basta accedere.</p>
+        </details>
+        <details>
+          <summary>Come annullo l’abbonamento?</summary>
+          <p>Gli abbonamenti si gestiscono nel negozio in cui li hai comprati. Su iPhone apri <a href="https://support.apple.com/118428">Impostazioni → il tuo nome → Abbonamenti</a>. Su Android apri <a href="https://support.google.com/googleplay/answer/7018481">Google Play → Pagamenti e abbonamenti → Abbonamenti</a>. Se lo hai comprato sul web, apri le Impostazioni in Cubi e scegli <strong>Gestisci abbonamento</strong>. Eliminare l’app non annulla l’abbonamento.</p>
+        </details>
+        <details>
+          <summary>Posso avere un rimborso?</summary>
+          <p>I pagamenti sono gestiti da Apple o Google, quindi i rimborsi seguono le loro regole. Puoi chiederlo su <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> o nella <a href="https://support.google.com/googleplay/answer/2479637">pagina dei rimborsi di Google Play</a>. Per gli acquisti sul web, gestiti da Paddle, vai su <a href="https://paddle.net">paddle.net</a> o scrivici. Leggi la nostra <a href="/refunds/">politica sui rimborsi</a> (in inglese).</p>
+        </details>
+        </div>
+      </section>
+
+      <section id="download" class="sky" aria-labelledby="download-title">
+        <div class="wrapper">
+          <div>
+            <h2 id="download-title">Il tuo primo cubo risolto inizia con una mossa.</h2>
+            <p>Prova gratis la prima lezione. Ti basta il telefono.</p>
+            <div class="stores">
+              <a href="https://apps.apple.com/app/id6828014930">
+                <svg aria-hidden="true"><use href="#apple"/></svg>
+                <span><small>Scarica su</small>App Store</span>
+              </a>
+              <a href="https://play.google.com/store/apps/details?id=app.trycubi">
+                <svg aria-hidden="true"><use href="#play"/></svg>
+                <span><small>Disponibile su</small>Google Play</span>
+              </a>
+            </div>
+          </div>
+          <figure>
+            <img src="/assets/download.svg" width="165" height="165" alt="Codice QR per aprire trycubi.app sul telefono" />
+            <figcaption>Inquadralo con il telefono</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+    <dialog id="get-app" aria-labelledby="get-app-title">
+      <form method="dialog">
+        <button class="round close" aria-label="Chiudi le opzioni di download" autofocus>
+          <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+      </form>
+      <h2 id="get-app-title">Scarica Cubi</h2>
+      <p>Prova gratis la prima lezione.</p>
+    </dialog>
+    <a class="button sticky" data-get href="#download">Scarica Cubi</a>
+    <footer class="wrapper">
+      <a class="brand" href="/it/"><img class="icon" src="/assets/cubi_icon.png" width="38" height="38" alt="" />Cubi</a>
+      <a href="/it/pricing/">Prezzi</a>
+      <a href="/refunds/">Rimborsi</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Condizioni d’uso</a>
+      <span>© 2026 Wiktor Baron</span>
+      <nav class="languages" aria-label="Lingue"><a href="/" hreflang="en" lang="en">English</a> <a href="/de/" hreflang="de" lang="de">Deutsch</a> <a href="/es/" hreflang="es" lang="es">Español</a> <a href="/fr/" hreflang="fr" lang="fr">Français</a> <b lang="it">Italiano</b> <a href="/pt/" hreflang="pt" lang="pt">Português</a> <a href="/pl/" hreflang="pl" lang="pl">Polski</a> <a href="/ru/" hreflang="ru" lang="ru">Русский</a> <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a> <a href="/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/zh/" hreflang="zh" lang="zh">简体中文</a></nav>
+      <small>Rubik’s Cube è un marchio del suo proprietario. Cubi non è collegata a esso.</small>
+    </footer>
+  </body>
+</html>

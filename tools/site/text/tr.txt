@@ -1,0 +1,395 @@
+name: Türkçe
+locale: tr_TR
+title: Cubi – 3×3 küp çözmeyi adım adım öğren
+description: Rubik küpü gibi 3×3 bir küpü 2 dakikalık derslerle kendi başına çözmeyi öğren. İlk ders ücretsiz. Hesap gerekmez, reklam yok.
+og_description: Rastgele çevirmeyi bırak, 3×3 küpü kendi başına çöz. Cubi'nin 2 dakikalık ilk dersi ücretsiz.
+og_alt: Bukalemun Cubi, çözülmüş bir 3×3 küple “Solve your first cube.” yazısının yanında
+app_description: 3×3 küpü 2 dakikalık derslerle kendi başına çözmeyi öğren. Cubi'nin ilk dersi ücretsiz.
+nav_home: Cubi ana sayfası
+nav_toggle: Menüyü göster veya gizle
+nav_main: Ana menü
+nav_how: Nasıl çalışır
+nav_guides: Küp rehberleri
+nav_faq: Sorular
+dark: Koyu mod
+get: Cubi'yi indir
+hero: İlk küpünü <span>kendin çöz.</span>
+hero_text: Rastgele çevirmeyi bırak, 3×3 küpü ikişer dakikalık derslerle kendi başına çözmeyi öğren.
+apple: <small>İndir:</small>App Store
+google: <small>Hemen edin:</small>Google Play
+perk_free: İlk ders ücretsiz
+perk_ads: Reklam yok
+perk_account: Hesap gerekmez
+mascot_alt: Bukalemun Cubi, çözülmüş 3×3 küple kutlama yapıyor
+try_title: Sadece bir hamle kaldı.
+try_text: Hadi, bunu bitir.
+try_done: İşte o his bu.
+try_done_text: Şimdi buraya her karışık küpten, yardım almadan geldiğini düşün.
+try_more: Gerisini de öğret
+try_turn: Son hamleyi yap
+try_again: Bir daha yap
+try_alt: Üst katmanı çözülmeye bir hamle kalmış 3×3 küp
+try_alt_done: Çözülmüş 3×3 küp
+scene_title: “Dur, bunu yapabiliyor musun?”
+scene_text: Biri sana karışık bir küp uzatır. Sen çözülmüş geri verirsin.
+scene_alt: Gülümseyen biri bitmiş 3×3 küpü gösterirken bir başkası şaşkınlıkla başını tutuyor.
+how_title: Karışıktan çözülmüşe
+how_text: Cubi'nin planıyla günde 10 dakika, yaklaşık iki hafta.
+step1_alt: Üstünde beyaz artı olan küp
+step1: Nereden başlayacağını bilirsin
+step1_text: Her karmaşanın bir girişi var. Dört beyaz kenarı bul ve artı yap.
+step2_alt: Beyaz yüzü tamamen çözülmüş küp
+step2: Bütün bir yüzü bitirirsin
+step2_text: İlk büyük başarın, üstelik nasıl olduğunu tam olarak biliyorsun.
+step3_alt: Alttaki iki katmanı çözülmüş küp
+step3: Yaptığını artık bozmazsın
+step3_text: İki katman tamam. Bir parçayı oynatırken kalanı yerinde tutabilirsin.
+step4_alt: Çözülmüş küp
+step4: Küpü kendin çözersin
+step4_text: Baştan sona, durdurulacak bir video olmadan. Karıştır ve yeniden çöz.
+inside_title: Daha önce küpü bıraktın mı? <br />Bu kez bitireceksin.
+inside_label: Cubi ile öğrenmek nasıl bir şey
+screen1: Her zaman bir sonraki hamlen var
+screen1_text: Takıldığında ipucu iste, Cubi sana yolu göstersin.
+screen1_alt: Cubi'nin beyaz katmanın nasıl bitirileceğini anlattığı bir ders.
+screen2: İki dakika seni ileri taşır
+screen2_text: Otobüs beklerken bir derse yetecek vaktin var.
+screen2_alt: Beyaz köşeler bölümünün ortasındaki ders yolu.
+screen3: Yarın geri dönmek isteyeceksin
+screen3_text: Her gün biraz çalış ve serinin büyümesini izle.
+screen3_alt: Cubi'de 12 günlük seri.
+guides_text: Küp seni zorladığında okuyabileceğin kısa ve ücretsiz yazılar.
+faq_title: Başlamadan önce
+faq_more: Başka bir sorun mu var? <a href="mailto:developer@breadlabs.app">Cubi'ye yaz</a>
+q_cube: Gerçek bir küpe ihtiyacım var mı?
+a_cube: Hayır. Bütün hamleleri uygulamadaki 3D küpte öğrenebilirsin. Evde bir 3×3 küpün varsa dersleri onunla da takip edebilirsin.
+q_rubik: Rubik küpüyle çalışır mı?
+a_rubik: Evet. Cubi, Rubik küpü dahil her standart 3×3 küpte işe yarayan bir başlangıç yöntemi öğretir. Cubi bağımsız bir uygulamadır. Rubik’s Cube üreticileriyle bağlantısı yoktur ve onlar tarafından onaylanmamıştır.
+q_free: Cubi ücretsiz mi?
+a_free: İlk ders ücretsiz. Cubi Pro bütün kursu ve alıştırmaları açar. Yıllık abonelik ya da tek seferlik ömür boyu satın alma seçebilirsin. <a href="{pricing}">Fiyatları gör</a>
+q_saved: İlerlemem nerede kaydediliyor?
+a_saved: Cihazında.
+a_saved_web: Cihazında. Cubi'yi hem telefonunda hem bilgisayarında kullanmak için Ayarlar'da Google veya Apple ile giriş yap; ilerlemen ve Cubi Pro seninle gelir. Hesap isteğe bağlıdır.
+q_restore: Yeni cihazda Cubi Pro'yu nasıl geri alırım?
+a_restore: Cubi'yi aç, Ayarlar'ı açmak için İlerleme sekmesindeki dişliye dokun, <strong>Cubi Pro'ya geç</strong> seçeneğini seç ve <strong>Satın alımları geri yükle</strong> düğmesine dokun. Cubi Pro'yu satın aldığın Apple veya Google hesabını kullan. Cubi Pro'yu bir hesaba kaydettiysen ya da web'den aldıysan giriş yapman yeterli.
+q_cancel: Aboneliğimi nasıl iptal ederim?
+a_cancel: Abonelikler satın alındıkları mağazadan yönetilir. iPhone'da <a href="https://support.apple.com/118428">Ayarlar → adın → Abonelikler</a> bölümünü aç. Android'de <a href="https://support.google.com/googleplay/answer/7018481">Google Play → Ödemeler ve abonelikler → Abonelikler</a> bölümünü aç. Web'den aldıysan Cubi'de Ayarlar'ı aç ve <strong>Aboneliği yönet</strong> seçeneğini seç. Uygulamayı silmek aboneliği iptal etmez.
+q_refund: Para iadesi alabilir miyim?
+a_refund: Ödemeleri Apple veya Google yürütür, bu yüzden iadeler onların kurallarına bağlıdır. İadeyi <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> adresinden veya <a href="https://support.google.com/googleplay/answer/2479637">Google Play iade sayfasından</a> isteyebilirsin. Paddle'ın yürüttüğü web alışverişleri için <a href="https://paddle.net">paddle.net</a> adresini kullan ya da bize yaz. <a href="/refunds/">İade politikamıza</a> bak (İngilizce).
+end_title: İlk çözümün tek bir hamleyle başlar.
+end_text: İlk dersi ücretsiz dene. Telefonun yeterli.
+end_text_web: İlk dersi ücretsiz dene. Telefonun ya da <a href="https://app.trycubi.app">bilgisayarın</a> yeterli.
+web: Bilgisayarda mısın? <a href="https://app.trycubi.app">Tarayıcında öğren</a>
+qr_alt: Telefonda trycubi.app adresini açan QR kodu
+qr: Telefonunla tara
+get_close: İndirme seçeneklerini kapat
+get_text: İlk dersi ücretsiz dene.
+pricing: Fiyatlar
+refunds: İadeler
+privacy: Gizlilik
+terms: Kullanım koşulları
+languages: Diller
+trademark: Rubik’s Cube, sahibinin ticari markasıdır. Cubi'nin onunla bağlantısı yoktur.
+back: ← Geri
+home: Ana sayfa
+p_description: Cubi Pro ne kadar: 3 gün ücretsiz denemeli yıllık plan ya da tek seferlik ömür boyu satın alma.
+p_intro: İlk ders ücretsiz. Kalan her şeyi Cubi Pro açar, nasıl ödeyeceğini sen seçersin.
+p_yearly: Yıllık
+p_yearly_price: ₺1.399,99 <small>yılda</small>
+p_yearly_text: Yeni aboneler için 3 gün ücretsiz denemeyle başlar, sonra iptal edene kadar her yıl yenilenir.
+p_lifetime: Ömür boyu
+p_lifetime_price: ₺2.799,99 <small>bir kez</small>
+p_lifetime_text: Tek ödeme, abonelik yok. Yenilenecek ya da iptal edilecek bir şey yok.
+p_includes: Cubi Pro'da neler var
+p_includes_text: İki seçenek de aynı şeyleri içerir:
+p_item1: İlk hamleden çözülmüş küpe kadar bütün kurs
+p_item2: Katman katman bütün başlangıç yöntemi
+p_item3: 3D küpte ipuçlu alıştırma
+p_item4: Kendi hızında kişisel plan
+p_item5: Reklamsız
+p_digital: Cubi Pro dijitaldir; ödeme yaptığında veya denemeyi başlattığında hemen açılır. Hiçbir şey gönderilmez ve kendi küpün olması gerekmez.
+p_countries: Diğer ülkelerdeki fiyatlar
+p_countries_text: Yukarıdaki fiyatlar Türkiye içindir. Diğer ülkelerin kendi fiyatları vardır, örneğin:
+p_country: Ülke
+p_rows: Almanya | 54,99 € | 99,99 € || Birleşik Krallık | £49,99 | £99,99 || ABD | $49,99 | $99,99
+p_countries_more: Ülken için geçerli fiyatı ödemeden önce her zaman görürsün. Fiyatlar App Store, Google Play ve web arasında biraz değişebilir, bazen uygulamada indirim de sunarız.
+p_trial: Deneme, yenileme ve iptal
+p_trial_text: Ücretsiz deneme için bir ödeme yöntemi gerekir. Bitmeden iptal edersen hiçbir şey ödemezsin, etmezsen ilk yılın ücreti alınır. Sonra abonelik her yıl yenilenir. İstediğin zaman iptal edebilir, ödediğin sürenin sonuna kadar Cubi Pro'yu kullanabilirsin.
+p_web: <strong>Web'den aldıysan:</strong> Cubi'de Ayarlar → Aboneliği yönet bölümünü aç ya da <a href="https://paddle.net">paddle.net</a> adresine git.
+p_ios: <strong>iPhone veya iPad'den aldıysan:</strong> Ayarlar → adın → Abonelikler bölümünü aç.
+p_android: <strong>Android'den aldıysan:</strong> Google Play → Ödemeler ve abonelikler → Abonelikler bölümünü aç.
+p_24h: Apple ve Google, deneme veya dönem bitmeden en az 24 saat önce iptal etmeni ister.
+p_payments: Ödemeler ve iadeler
+p_payments_text: Web siparişlerini çevrimiçi satıcımız Paddle.com (merchant of record) yürütür. Mobil uygulamalardaki alışverişleri Apple veya Google yürütür. <a href="/refunds/">İade politikamıza</a> ve <a href="/terms/">kullanım koşullarına</a> bak (İngilizce).
+p_questions: Soruların mı var? <a href="mailto:developer@breadlabs.app">developer@breadlabs.app</a> adresine yaz.
+g_updated: Güncelleme
+g_next: Sıradaki yazılar
+g_cta: Çevirerek öğrenmek ister misin?
+g_cta_text: Cubi bu yöntemi 3D küpte ikişer dakikalık derslerle öğretir ve yanlış hamlelerini geri alır. İlk ders ücretsiz.
+
+=== how-to-solve-a-3x3-cube
+tag: Buradan başla
+card: 3×3 küp ilk kez nasıl çözülür
+card_text: İlk beyaz kenardan son dönüşe kadar bütün başlangıç yöntemi tek yerde.
+title: Rubik küpü nasıl çözülür: yeni başlayanlar için 3×3 rehberi
+description: 3×3 Rubik küpünü 7 adımda çöz: beyaz artı, köşeler, orta katman ve sarı yüz. Yeni başlayanlar için bütün hamleler, resimlerle.
+
+# 3×3 küp ilk kez nasıl çözülür
+
+> 3×3 küp katman katman çözülür: beyaz artıyı yap, beyaz köşeleri yerleştir, orta katmanı tamamla ve sarı yüzü bitir. Hepsi yedi adım ve yedi kısa hamle dizisi. Bu başlangıç yöntemi, Rubik küpü dahil her standart 3×3 küpte işe yarar.
+
+## Başlamadan önce
+
+- **Merkezler** tek renklidir ve birbirleriyle hiç yer değiştirmez. Beyaz merkez beyaz yüzü, yeşil merkez yeşil yüzü gösterir.
+- **Kenarların** iki, **köşelerin** üç rengi vardır. Her parçanın tek bir yeri vardır.
+- Hamleler harflerle yazılır: `R` sağ yüzü saat yönünde çevirir, `R'` geri çevirir, `U2` üstü iki kez çevirir. İlk kez mi görüyorsun? Önce [küp notasyonu nasıl okunur](cube-notation) yazısına bak.
+
+Yedi adım boyunca küpü **sarı üstte** ve **yeşil önde** tut. Resimlerde standart renkler var, beyaz sarının karşısında. Bir adım küpün tamamını çevirmeni isterse sarı üstte kalsın.
+
+## 1. adım: beyaz artıyı yap
+
+![Sarı merkez ve çevresinde papatya gibi dört beyaz kenar](daisy)
+
+Önce dört beyaz kenarı bir papatyanın yaprakları gibi sarı merkezin çevresine koy. Sonra yaprakları tek tek ele al: yan rengi aynı renkteki merkezin üstüne gelene kadar üstü çevir, sonra o yüzü iki kez çevir. Yaprak aşağıya, beyaz merkezin yanına iner.
+
+Bunu dört kez yapınca her yüzle eşleşen bir beyaz artın olur. Takıldın mı? İşte [adım adım beyaz artı](white-cross).
+
+## 2. adım: beyaz köşeleri yerleştir
+
+![Üst katmanda, tam yerinin üstündeki beyaz köşe](corner)
+
+Üst katmanda beyaz bir köşe bul. Köşe diğer iki renginin yüzleri arasına gelene kadar üstü çevir ve onu **sağ önde** tut. Köşe, beyazı aşağı bakacak şekilde yerine girene kadar bunu tekrarla:
+
+`R U R' U'`
+
+Bir, üç ya da beş tur gerekir. Beyaz bir köşe alt katmanda yanlış duruyorsa onu sağ önde tut ve çıkarmak için hamleleri bir kez yap.
+
+## 3. adım: orta katmanı tamamla
+
+![Üst katmanda ön merkezle eşleşen kenar](middle)
+
+Üst katmanda **sarısı olmayan** bir kenar bul. Ön rengi altındaki merkezle eşleşene kadar üstü çevir. Şimdi kenarın üstteki rengine bak.
+
+Bu renk **sağ** yüzle eşleşiyorsa:
+
+`U R U' R' U' F' U F`
+
+**Sol** yüzle eşleşiyorsa:
+
+`U' L' U L U F U' F'`
+
+Bir kenar orta katmanda ters duruyorsa yerine başka herhangi bir kenarı koy. Böylece yukarı geri gelir.
+
+## 4. adım: sarı artıyı yap
+
+![Üstte soldan sağa uzanan sarı çizgi](line)
+
+Yalnızca üstteki sarı kenarlara bak. Bir nokta, bir L, bir çizgi ya da hazır artıyı görürsün. Hamleler hep aynı:
+
+`F R U R' U' F'`
+
+- **Çizgi:** soldan sağa uzanacak şekilde tut ve hamleleri bir kez yap.
+- **L:** arkayı ve solu gösterecek şekilde tut. Hamleleri iki kez yap.
+- **Nokta:** L elde etmek için hamleleri bir kez yap, L'yi arkaya ve sola getir, sonra iki kez daha yap.
+
+## 5. adım: sarı kenarları eşleştir
+
+![Arka ve sağ kenarı yüzleriyle eşleşen sarı artı](edges)
+
+Artının en az iki kenarı kendi yüzlerinin merkezleriyle eşleşene kadar üstü çevir. Dördü de eşleşiyorsa 6. adıma geç.
+
+Eşleşen iki kenar yan yanaysa onları **arkada** ve **sağda** tut:
+
+`R U R' U R U2 R' U`
+
+Karşı karşıyalarsa hamleleri herhangi bir yüzden bir kez yap. Sonra üstü yeniden çevir, yan yana iki kenar bulacaksın.
+
+## 6. adım: sarı köşeleri evine götür
+
+![Bir köşesi sağ önde yerinde duran sarı artı](corners)
+
+Bir köşenin üç rengi çevresindeki üç yüzle eşleşiyorsa, dönük olsa bile evindedir. Evinde olan bir köşeyi **sağ önde** tut ve dördü de evine gelene kadar bunu yap:
+
+`U R U' L' U R' U' L`
+
+Bir ya da iki tur gerekir. Hiçbir köşe evinde değilse hamleleri herhangi bir yüzden bir kez yap ve yeniden bak.
+
+## 7. adım: son köşeleri döndür
+
+![İki dönük sarı köşe dışında çözülmüş küp](twist)
+
+Dönük bir köşeyi **sağ önde** tut. Sarısı üste gelene kadar bunu tekrarla:
+
+`R' D' R D`
+
+İki ya da dört tur gerekir. Sonra sıradaki dönük köşeyi sağ öne getirmek için **yalnızca üstü** çevir ve aynısını yap. Bu sırada alt katmanlar bozulmuş görünür. Bu normal: son köşeyle birlikte geri gelirler. Her şeyi hizalamak için üstü çevir, küpün çözüldü.
+
+## Sık sorulanlar
+
+### Öğrenmek ne kadar sürer?
+
+Cubi'nin planıyla günde 10 dakikadan yaklaşık iki hafta. Adımları anlamak hızlıdır, ezbere bilmek için pratik gerekir.
+
+### Çok şey ezberlemem gerekir mi?
+
+Hayır. Yedi dizi var ve ilki olan `R U R' U'`, sarı artı dizisinin de bir parçası.
+
+### Her küp çözülebilir mi?
+
+Çevirerek karıştırılmış her küp çözülebilir. Bir parça çıkarılıp farklı takıldıysa ya da bir köşe zorla döndürüldüyse son adımlarda takılabilirsin. O zaman küpü söküp çözülmüş hâlde yeniden tak.
+
+=== cube-notation
+tag: Temeller
+card: Küp notasyonu kafan karışmadan nasıl okunur
+title: Küp notasyonu: R, U’ ve F2 ne demek?
+description: 3×3 küpte R, U', F2 ve diğer harfler ne demek? Küp notasyonu beş dakikada, resimlerle ve bütün hamlelerin tablosuyla.
+
+# Küp notasyonu kafan karışmadan nasıl okunur
+
+> Her harf küpün bir yüzüdür: R sağ, L sol, U üst, D alt, F ön, B arka. Harf tek başına o yüzü saat yönünde çeyrek tur çevirir, kesme işareti (R') ters yöne çevirir, 2 (R2) ise iki kez çevirir.
+
+## Altı harf
+
+Saat yönü her zaman **o yüze tam karşıdan bakıyormuşsun gibi** demektir. Gördüğün yüzlerde bu kolaydır:
+
+![Sağ yüz yukarı dönüyor](R)
+![Üst dönüyor, ön sırası sola gidiyor](U)
+![Ön yüz direksiyon gibi sağa dönüyor](F)
+
+| Hamle | Yüz | Gördüğün şey | Kesme işaretiyle |
+| `R` | Sağ | ön kenarı yukarı gider | `R'` aşağı |
+| `L` | Sol | ön kenarı aşağı gider | `L'` yukarı |
+| `U` | Üst | ön sıra sola gider | `U'` sağa |
+| `D` | Alt | ön sıra sağa gider | `D'` sola |
+| `F` | Ön | direksiyon gibi sağa döner | `F'` sola |
+| `B` | Arka | üst sırası sola gider | `B'` sağa |
+
+## L ve D neden ters geliyor
+
+`R` yukarı gider ama `L` aşağı. İkisi de saat yönündedir. Küpün çevresinden dolaşıp sol yüze baktığını düşün: oradan saat yönü, ön kenarı aşağı götürür. Alttan bakman gereken `D` ve arkadan bakılan `B` için de aynısı geçerli.
+
+Bunu her seferinde düşünmen gerekmez. Tabloyu çevirerek öğren, ellerin kısa sürede hatırlar.
+
+## Dene: dört hamle
+
+Çözülmüş bir küp al ve bunu yavaşça yap:
+
+`R U R' U'`
+
+Sağ yukarı, üst sola, sağ aşağı, üst sağa. Bu dört hamleyi toplam **altı kez** yap, küp yeniden çözülür. Çözülmediyse bir hamle yanlış yöne gitmiştir. Küpü çöz ve bir daha dene.
+
+## Kaçınman gereken üç hata
+
+- **Küpü elinde döndürmek.** Bir ön yüz seç ve dizi bitene kadar onu koru.
+- **Kesme işareti ile 2'yi karıştırmak.** Kesme işareti yönü değiştirir. 2 yarım turdur ve orada yön fark etmez.
+- **Acele etmek.** Başlangıçta harfleri yüksek sesle söyle. Hız kendiliğinden gelir.
+
+## Karşılaşabileceğin diğer harfler
+
+- `x`, `y` ve `z` **küpün tamamını** çevirir. `y` onu `U` ile aynı yönde çevirir.
+- `M` sol ile sağ arasındaki dilimi `L` ile aynı yönde çevirir.
+- `r` gibi küçük harfler ya da `Rw` iki katmanı birden çevirir.
+
+İlk çözümün için bunların hiçbirine ihtiyacın yok. Harfleri kullanmaya hazır mısın? İşte [3×3 küp nasıl çözülür](how-to-solve-a-3x3-cube).
+
+=== white-cross
+tag: İlk katman
+card: Her yüzle eşleşen beyaz artı nasıl yapılır
+title: 3×3 küpte beyaz artı nasıl yapılır
+description: 3×3 küpünün her yüzüyle eşleşen bir beyaz artı yap: papatyayla başla, her yaprağı eşleştir ve aşağı indir. Resimlerle.
+
+# Her yüzle eşleşen beyaz artı nasıl yapılır
+
+> Önce papatya yap: sarı merkezin çevresinde dört beyaz kenar. Sonra bir yaprağın yan rengi altındaki merkezle eşleşene kadar üstü çevir ve o yüzü iki kez çevir. Bunu dört yaprakla da yap, beyaz artı her yüzle eşleşir.
+
+## Bitmiş artı nasıl görünür
+
+![Kenarları yüzlerin merkezleriyle eşleşen beyaz artı](cross)
+
+Yalnızca beyaz bir artı işareti yetmez. Artının her kenarının ikinci bir rengi vardır ve bu renk kendi yüzünün merkeziyle eşleşmelidir. Yeşil beyaz kenar kırmızı merkezin yanındaysa artı henüz çözülmemiştir ve sonraki katmanlar oturmaz.
+
+## 1. adım: papatyayı oluştur
+
+![Sarı merkez ve çevresinde papatya gibi dört beyaz kenar](daisy)
+
+Küpü **sarı üstte** tut. Beyaz bir kenar bul ve nerede olduğuna bak:
+
+- **Orta katmanda:** onu beyazı yukarı bakacak şekilde kaldıran yüzü çevir.
+- **Altta, beyazı aşağı bakıyor:** bulunduğu yüzü iki kez çevir.
+- **Üst ya da alt katmanda, beyazı yana bakıyor:** bulunduğu yüzü bir kez çevir. Artık orta katmanda, oradan kaldır.
+
+Dolduracağın yerde zaten bir yaprak mı var? O yer boşalana kadar **üstü** çevir, sonra kenarı kaldır. Yapraklarını koruyan tek kural bu.
+
+## 2. adım: bir yaprağı eşleştir ve aşağı indir
+
+![Yan rengi ön merkezle eşleşen öndeki yaprak](petal)
+
+Bir yaprağın yan rengine bak. Bu renk aynı renkteki merkezin tam üstüne gelene kadar üstü çevir. Şimdi o yüzü iki kez çevir, örneğin:
+
+`F2`
+
+Yaprak artık beyaz yüzde, hem de doğru yerinde. Sıradakini eşleştirmek için üstü çevir ve tekrarla.
+
+## 3. adım: dört yüzü de kontrol et
+
+Küpün çevresini dolaş ve her yüzün alt kenarına bak. Rengi üstündeki merkezle eşleşmeli, dört kez. Sonra küpü ters çevir: işte beyaz artın.
+
+## Bir şey eşleşmiyorsa
+
+- **Bir kenarın rengi yanlış:** yukarı çıkarmak için yüzünü iki kez çevir. Kendi merkeziyle eşleştir ve o yüzü iki kez çevir.
+- **İki kenar yer değiştirmiş:** ikisini de yukarı çıkar, sonra tek tek indir.
+- **Bir yaprak kayboldu:** dolu bir yere yeni bir kenar kaldırdın. Kaybolan kenarı orta katmanda ara ve yeniden kaldır.
+
+## Papatya her zaman gerekli mi?
+
+Hayır. Papatya öğrenmenin en kolay yolu, çünkü her yaprağı ayrı ayrı eşleştirirsin. İleride beyaz kenarları doğrudan alta koyabilirsin, bu daha az hamle ister. Bu, [hızlanmanın üç yolundan](get-faster) biri.
+
+Artı tamam mı? Sırada beyaz köşeler var: [3×3 küp nasıl çözülür](how-to-solve-a-3x3-cube) yazısının 2. adımı.
+
+=== get-faster
+tag: Hızlan
+card: İlk çözümünden sonra hızlanmanın üç yolu
+title: 3×3 küp daha hızlı nasıl çözülür: 3 ipucu
+description: İlk 3×3 küpünü çözdün mü? Yeni algoritma öğrenmeden hızlan: yavaş çevirip ileriye bak, parmaklarını kullan ve artıyı altta yap.
+
+# İlk çözümünden sonra hızlanmanın üç yolu
+
+> Hızlanmanın en kısa yolu duraksamayı bırakmaktır: biraz daha yavaş çevir ve ellerin eldeki parçayı bitirirken sıradakini ara. Sonra bileklerin yerine parmaklarını kullan ve beyaz artıyı doğrudan altta yap. Bunların hiçbiri için yeni algoritma gerekmez.
+
+## 1. Daha yavaş çevir ama durma
+
+Başlangıçta zamanın çoğu çevirmeye değil, bakmaya gider. Gözler sıradaki parçayı ararken eller durur.
+
+Bunun yerine sakin ve eşit bir hızda çevir. Bir dizinin kalanını ezbere bildiğin anda gözünü ondan al ve sıradaki beyaz köşeyi ya da sarısı olmayan kenarı ara. Yavaş gibi gelir ama duraklamalar kaybolur ve kronometre bunu gösterir.
+
+## 2. Parmaklarını kullan
+
+![Üst dönüyor, ön sırası sola gidiyor](U)
+
+Her hamlede küpü bırakırsan iki kez zaman kaybedersin. Başparmaklarını önde, diğer parmaklarını arkada tut ve üstü parmak ucunla it:
+
+- `U`: üstün sağ arka köşesini sağ işaret parmağınla kendine doğru çek.
+- `U'`: aynısını sol işaret parmağınla yap.
+- `R` ve `R'`: küpü bırakmadan sağ bileğini çevir.
+
+En çok kullandığın hamlelerle çalış. Tek bir hareket gibi gelene kadar yap:
+
+`R U R' U'`
+
+## 3. Papatyayı atla
+
+![Kenarları yüzlerin merkezleriyle eşleşen beyaz artı](cross)
+
+Papatya her beyaz kenarı iki kez oynatır: yukarı, sonra aşağı. Artık kolay geliyorsa kenarları doğrudan beyaz yüze koy. Küpü **beyaz altta** tut ve kenarları merkezin çevresinde doğru sırayla tek tek indir.
+
+Başlamadan önce küpe bak ve ilk iki kenarı planla. Zamanla dördünü de ilk hamleden önce planlarsın.
+
+## Süreni doğru ölç
+
+Tek bir şanslı çözüm pek bir şey söylemez. Beş çözüm ölç, en iyisini ve en kötüsünü çıkar, kalan üçünün ortalamasını al. Bunu haftada bir yap ve not et.
+
+Her seferinde tek bir şey üzerinde çalış. Üçünü birden denersen bir süre her şey daha kötü gelir.
+
+## Peki sonra?
+
+Duraksamadan çözdüğünde sıradaki büyük adım, beyaz bir köşeyi orta katman kenarıyla birlikte yerleştirmektir. Buna İngilizce “first two layers” sözünden **F2L** denir ve [başlangıç yönteminin](how-to-solve-a-3x3-cube) 2. ve 3. adımlarının yerini alır.

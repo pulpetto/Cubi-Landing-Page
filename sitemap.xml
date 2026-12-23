@@ -1,8 +1,1156 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://trycubi.app/</loc>
     <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/de/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/es/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/fr/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/it/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/pt/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/pl/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/ru/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/tr/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/ja/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/ko/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/zh/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/pricing/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/pricing/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/de/pricing/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/pricing/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/es/pricing/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/pricing/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/fr/pricing/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/pricing/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/it/pricing/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/pricing/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/pt/pricing/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/pricing/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/pl/pricing/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/pricing/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/ru/pricing/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/pricing/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/tr/pricing/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/pricing/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/ja/pricing/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/pricing/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/ko/pricing/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/pricing/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/zh/pricing/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/pricing/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/guides/how-to-solve-a-3x3-cube/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/how-to-solve-a-3x3-cube/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/de/guides/how-to-solve-a-3x3-cube/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/how-to-solve-a-3x3-cube/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/es/guides/how-to-solve-a-3x3-cube/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/how-to-solve-a-3x3-cube/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/fr/guides/how-to-solve-a-3x3-cube/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/how-to-solve-a-3x3-cube/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/it/guides/how-to-solve-a-3x3-cube/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/how-to-solve-a-3x3-cube/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/pt/guides/how-to-solve-a-3x3-cube/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/how-to-solve-a-3x3-cube/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/pl/guides/how-to-solve-a-3x3-cube/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/how-to-solve-a-3x3-cube/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/ru/guides/how-to-solve-a-3x3-cube/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/how-to-solve-a-3x3-cube/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/tr/guides/how-to-solve-a-3x3-cube/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/how-to-solve-a-3x3-cube/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/ja/guides/how-to-solve-a-3x3-cube/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/how-to-solve-a-3x3-cube/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/ko/guides/how-to-solve-a-3x3-cube/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/how-to-solve-a-3x3-cube/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/zh/guides/how-to-solve-a-3x3-cube/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/how-to-solve-a-3x3-cube/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/how-to-solve-a-3x3-cube/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/guides/cube-notation/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/cube-notation/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/de/guides/cube-notation/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/cube-notation/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/es/guides/cube-notation/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/cube-notation/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/fr/guides/cube-notation/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/cube-notation/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/it/guides/cube-notation/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/cube-notation/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/pt/guides/cube-notation/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/cube-notation/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/pl/guides/cube-notation/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/cube-notation/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/ru/guides/cube-notation/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/cube-notation/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/tr/guides/cube-notation/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/cube-notation/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/ja/guides/cube-notation/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/cube-notation/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/ko/guides/cube-notation/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/cube-notation/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/zh/guides/cube-notation/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/cube-notation/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/cube-notation/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/guides/white-cross/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/white-cross/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/de/guides/white-cross/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/white-cross/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/es/guides/white-cross/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/white-cross/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/fr/guides/white-cross/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/white-cross/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/it/guides/white-cross/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/white-cross/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/pt/guides/white-cross/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/white-cross/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/pl/guides/white-cross/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/white-cross/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/ru/guides/white-cross/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/white-cross/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/tr/guides/white-cross/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/white-cross/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/ja/guides/white-cross/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/white-cross/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/ko/guides/white-cross/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/white-cross/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/zh/guides/white-cross/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/white-cross/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/white-cross/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/guides/get-faster/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/get-faster/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/de/guides/get-faster/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/get-faster/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/es/guides/get-faster/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/get-faster/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/fr/guides/get-faster/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/get-faster/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/it/guides/get-faster/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/get-faster/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/pt/guides/get-faster/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/get-faster/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/pl/guides/get-faster/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/get-faster/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/ru/guides/get-faster/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/get-faster/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/tr/guides/get-faster/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/get-faster/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/ja/guides/get-faster/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/get-faster/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/ko/guides/get-faster/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/get-faster/"/>
+  </url>
+  <url>
+    <loc>https://trycubi.app/zh/guides/get-faster/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trycubi.app/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/get-faster/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/get-faster/"/>
   </url>
   <url>
     <loc>https://trycubi.app/privacy/</loc>
@@ -10,10 +1158,6 @@
   </url>
   <url>
     <loc>https://trycubi.app/terms/</loc>
-    <lastmod>2026-12-23</lastmod>
-  </url>
-  <url>
-    <loc>https://trycubi.app/pricing/</loc>
     <lastmod>2026-12-23</lastmod>
   </url>
   <url>

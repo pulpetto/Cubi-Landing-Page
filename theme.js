@@ -14,7 +14,7 @@
     bar.content = dark ? "#0e1c3b" : lightColor;
     if (toggle) {
       toggle.setAttribute("aria-pressed", String(dark));
-      toggle.title = dark ? "Switch to light mode" : "Switch to dark mode";
+      toggle.title = toggle.getAttribute("aria-label");
     }
   }
 

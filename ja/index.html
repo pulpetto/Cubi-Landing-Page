@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cubi – 3×3キューブのそろえ方を一歩ずつ学ぼう</title>
+    <meta name="description" content="ルービックキューブのような3×3キューブを、2分のレッスンで自力でそろえられるように。最初のレッスンは無料。アカウント不要、広告なし。" />
+    <link rel="canonical" href="https://trycubi.app/ja/" />
+    <link rel="alternate" hreflang="en" href="https://trycubi.app/" />
+    <link rel="alternate" hreflang="de" href="https://trycubi.app/de/" />
+    <link rel="alternate" hreflang="es" href="https://trycubi.app/es/" />
+    <link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/" />
+    <link rel="alternate" hreflang="it" href="https://trycubi.app/it/" />
+    <link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/" />
+    <link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/" />
+    <link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/" />
+    <link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/" />
+    <link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/" />
+    <link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/" />
+    <link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/" />
+    <link rel="alternate" hreflang="x-default" href="https://trycubi.app/" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#e1f7ff" />
+    <meta name="application-name" content="Cubi" />
+    <meta name="apple-mobile-web-app-title" content="Cubi" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Cubi" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta property="og:url" content="https://trycubi.app/ja/" />
+    <meta property="og:title" content="Cubi – 3×3キューブのそろえ方を一歩ずつ学ぼう" />
+    <meta property="og:description" content="当てずっぽうは卒業。3×3キューブを自分の力でそろえよう。Cubiの最初の2分レッスンは無料です。" />
+    <meta property="og:image" content="https://trycubi.app/assets/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="そろった3×3キューブを持つカメレオンのCubiと「Solve your first cube.」の文字" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Cubi – 3×3キューブのそろえ方を一歩ずつ学ぼう" />
+    <meta name="twitter:description" content="当てずっぽうは卒業。3×3キューブを自分の力でそろえよう。Cubiの最初の2分レッスンは無料です。" />
+    <meta name="twitter:image" content="https://trycubi.app/assets/og-image.jpg" />
+
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <link rel="preload" as="image" href="/assets/cubi-solved.svg" fetchpriority="high" />
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://trycubi.app/#organization",
+      "name": "WIKTOR BARON LABS",
+      "url": "https://trycubi.app/",
+      "logo": "https://trycubi.app/assets/cubi_icon.png",
+      "email": "developer@breadlabs.app",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ul. Jana Heweliusza 11/811",
+        "postalCode": "80-890",
+        "addressLocality": "Gdańsk",
+        "addressCountry": "PL"
+      },
+      "sameAs": [
+        "https://apps.apple.com/app/id6828014930",
+        "https://play.google.com/store/apps/details?id=app.trycubi"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://trycubi.app/#website",
+      "url": "https://trycubi.app/",
+      "name": "Cubi",
+      "inLanguage": [
+        "en",
+        "de",
+        "es",
+        "fr",
+        "it",
+        "pt",
+        "pl",
+        "ru",
+        "tr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "publisher": {
+        "@id": "https://trycubi.app/#organization"
+      }
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://trycubi.app/#app",
+      "name": "Cubi",
+      "description": "2分のレッスンで、3×3キューブを自力でそろえられるように。Cubiの最初のレッスンは無料です。",
+      "url": "https://trycubi.app/ja/",
+      "image": "https://trycubi.app/assets/cubi_icon.png",
+      "downloadUrl": [
+        "https://apps.apple.com/app/id6828014930",
+        "https://play.google.com/store/apps/details?id=app.trycubi"
+      ],
+      "operatingSystem": "iOS, Android",
+      "applicationCategory": "EducationalApplication",
+      "inLanguage": [
+        "en",
+        "de",
+        "es",
+        "fr",
+        "it",
+        "pt",
+        "pl",
+        "ru",
+        "tr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "isAccessibleForFree": true,
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "最初のレッスンは無料",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Cubi Pro: 年額",
+          "price": "49.99",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Cubi Pro: 買い切り",
+          "price": "99.99",
+          "priceCurrency": "USD"
+        }
+      ],
+      "publisher": {
+        "@id": "https://trycubi.app/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://trycubi.app/ja/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "本物のキューブは必要？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。アプリの3Dキューブですべての手を学べます。家に3×3があれば、それを使いながら進めることもできます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ルービックキューブでも使える？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。Cubiが教えるのは初心者向けの解き方で、ルービックキューブを含む標準的な3×3ならどれでも使えます。Cubiは独立したアプリで、Rubik’s Cubeのメーカーとは提携しておらず、公認も受けていません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Cubiは無料？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "最初のレッスンは無料です。Cubi Proにすると、コース全体と練習が使えます。年額プランか、1回払いの買い切りを選べます。料金を見る"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "進み具合はどこに保存される？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "お使いの端末に保存されます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "新しい端末でCubi Proを復元するには？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cubiを開き、「記録」タブの歯車から設定を開いて、Cubi Proにアップグレードを選び、購入を復元をタップします。Cubi Proを購入したときと同じAppleまたはGoogleのアカウントを使ってください。Cubi Proをアカウントに保存した場合やウェブで購入した場合は、サインインするだけです。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "サブスクリプションの解約方法は？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "解約は購入したストアで行います。iPhoneでは設定 → 自分の名前 → サブスクリプションを開きます。AndroidではGoogle Play → お支払いと定期購入 → 定期購入を開きます。ウェブで購入した場合は、Cubiの設定でサブスクリプションを管理を選んでください。アプリを削除しても解約にはなりません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "返金してもらえる？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "お支払いはAppleかGoogleが処理するため、返金もそれぞれの規定に従います。reportaproblem.apple.comまたはGoogle Playの返金ページから申請できます。Paddleが処理するウェブでの購入は、paddle.netかメールでご連絡ください。くわしくは返金ポリシー（英語）へ。"
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+
+    <link rel="preload" href="/assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/landing.css" />
+    <link id="dark-theme" rel="stylesheet" href="/dark.css" media="(prefers-color-scheme: dark)" />
+    <script src="/theme.js"></script>
+    <script defer src="/cube.js"></script>
+    <script defer src="/landing.js"></script>
+  </head>
+  <body id="top">
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="apple" viewBox="0 0 32 38">
+        <path fill="currentColor" d="M25.3 20.1c0-3.1 1.4-5.4 4.3-7.1a9 9 0 0 0-7.3-3.9c-2.9-.3-6 1.8-7 1.8-1.1 0-3.7-1.7-5.9-1.7C4.8 9.3.8 13.2.8 20c0 3.7 1.3 7.6 3.2 10.7C5.7 33.6 7.5 36 10 36c2.4 0 3.4-1.5 6.4-1.5s3.7 1.5 6.3 1.5c2.7 0 4.6-2.9 6.1-5.2a26 26 0 0 0 2.3-4.8 7.8 7.8 0 0 1-5.8-5.9ZM22.8.6a8.6 8.6 0 0 0-5.6 3c-1.3 1.4-2.1 3.6-1.9 5.5 2 .2 4.1-.9 5.4-2.5a8.2 8.2 0 0 0 2.1-6Z"/>
+      </symbol>
+      <symbol id="play" viewBox="0 0 34 38">
+        <path fill="#4285f4" d="M1.5 1.5A3 3 0 0 0 .6 4v30c0 1 .3 1.8 1 2.5L20 19Z"/>
+        <path fill="#34a853" d="M1.5 1.5A3.5 3.5 0 0 1 5.6 1l20.2 11.6-6.4 6.6Z"/>
+        <path fill="#ea4335" d="M1.5 36.5a3.5 3.5 0 0 0 4.1.5l20.2-11.6-6.4-6.6Z"/>
+        <path fill="#fbbc04" d="m19.2 19 6.5-6.5 6.4 3.7q3.7 2.8 0 5.6l-6.4 3.7Z"/>
+      </symbol>
+      <symbol id="check" viewBox="0 0 20 20">
+        <circle cx="10" cy="10" r="10" fill="#40bb32"/>
+        <path d="m5.5 10 3 3 6-6" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+    </svg>
+
+    <header class="wrapper">
+      <a class="brand" href="#top" aria-label="Cubiのホーム">
+        <img class="icon" src="/assets/cubi_icon.png" alt="" width="52" height="52" />Cubi
+      </a>
+      <button class="menu" aria-label="メニューの表示を切り替える" aria-expanded="false" aria-controls="navigation" hidden>
+        <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg>
+      </button>
+      <nav id="navigation" aria-label="メインメニュー">
+        <a href="#how">学び方</a>
+        <a href="#guides">キューブガイド</a>
+        <a href="#faq">よくある質問</a>
+      </nav>
+      <div class="actions">
+        <button class="theme-toggle" aria-label="ダークモード" aria-pressed="false" hidden>
+          <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M11 2.4A9.9 9.9 0 1 0 21.6 13 8.3 8.3 0 0 1 11 2.4Z"/>
+            <path d="M18 1.5Q18.6 5 22 6q-3.4.8-4 4.5Q17.3 6.8 14 6q3.3-1 4-4.5Z"/>
+          </svg>
+          <svg class="sun" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <circle cx="12" cy="12" r="5.6"/>
+            <path d="M12 1.5V4m0 16v2.5M1.5 12H4m16 0h2.5M4.6 4.6l1.8 1.8m11.2 11.2 1.8 1.8m0-14.8-1.8 1.8M6.4 17.6l-1.8 1.8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <a class="button" data-get href="#download">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v2q0 3 3 3h10q3 0 3-3v-2"/></svg>
+          Cubiを入手
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero sky" aria-labelledby="headline">
+        <div class="clouds" aria-hidden="true"></div>
+        <div class="wrapper">
+          <div class="intro">
+            <h1 id="headline">はじめての一個を、<span>自分の手でそろえよう。</span></h1>
+            <p>当てずっぽうに回すのは終わり。1回2分で、3×3を自力でそろえられるようになろう。</p>
+            <div class="stores">
+              <a href="https://apps.apple.com/app/id6828014930">
+                <svg aria-hidden="true"><use href="#apple"/></svg>
+                <span><small>ダウンロードはこちら</small>App Store</span>
+              </a>
+              <a href="https://play.google.com/store/apps/details?id=app.trycubi">
+                <svg aria-hidden="true"><use href="#play"/></svg>
+                <span><small>ダウンロードはこちら</small>Google Play</span>
+              </a>
+            </div>
+            <ul class="perks">
+              <li><svg aria-hidden="true"><use href="#check"/></svg>最初のレッスンは無料</li>
+              <li><svg aria-hidden="true"><use href="#check"/></svg>広告なし</li>
+              <li><svg aria-hidden="true"><use href="#check"/></svg>アカウント不要</li>
+            </ul>
+          </div>
+          <img class="mascot" src="/assets/cubi-solved.svg" width="640" height="560" fetchpriority="high" alt="そろった3×3キューブを持って喜ぶカメレオンのCubi" />
+        </div>
+      </section>
+
+      <section class="wrapper try" aria-labelledby="try-title">
+        <div class="panel">
+          <div class="copy">
+            <div aria-live="polite">
+              <div class="before">
+                <h2 id="try-title">あと1手でそろうよ。</h2>
+                <p>さあ、仕上げてみて。</p>
+              </div>
+              <div class="after" hidden>
+                <h2>その気持ちよさだよ。</h2>
+                <p>どんなにバラバラでも、自分の力でここまで来られたら最高だよね。</p>
+              </div>
+            </div>
+            <div class="choices">
+              <a class="button after" data-get href="#download" hidden>続きも教えて</a>
+              <button class="button turn" data-again="もう一回">最後の1手を回す</button>
+            </div>
+          </div>
+          <div class="stage"><svg viewBox="-125 -140 250 280" role="img" data-solved="そろった3×3キューブ" aria-label="上の層があと1手でそろう3×3キューブ"></svg></div>
+        </div>
+      </section>
+
+      <section class="scene" aria-labelledby="scene-title">
+        <div class="wrapper">
+          <h2 id="scene-title">「え、それできるの？」</h2>
+          <p>バラバラのキューブを渡されて、そろえて返す。</p>
+        </div>
+        <img src="/assets/scene.svg" loading="lazy" width="2160" height="640" alt="笑顔の人が完成した3×3を見せ、友だちが信じられないと頭を抱えている。" />
+      </section>
+
+      <section class="wrapper journey" id="how" aria-labelledby="how-title">
+        <div class="heading">
+          <h2 id="how-title">バラバラから完成まで</h2>
+          <p>Cubiのプランなら、1日10分で約2週間。</p>
+        </div>
+        <ol class="steps">
+          <li>
+            <img src="/assets/step-cross.svg" loading="lazy" alt="上に白い十字ができたキューブ" width="228" height="256" />
+            <div>
+              <h3>どこから始めるかわかる</h3>
+              <p>どんなにバラバラでも入り口はある。白いエッジを4つ見つけて十字を作ろう。</p>
+            </div>
+          </li>
+          <li>
+            <img src="/assets/step-side.svg" loading="lazy" alt="白い面が全部そろったキューブ" width="228" height="256" />
+            <div>
+              <h3>1面を丸ごとそろえる</h3>
+              <p>最初の大きな達成。どうやってできたかも、ちゃんとわかっている。</p>
+            </div>
+          </li>
+          <li>
+            <img src="/assets/step-layers.svg" loading="lazy" alt="下の2層がそろったキューブ" width="228" height="256" />
+            <div>
+              <h3>できたところを崩さない</h3>
+              <p>2層完成。ほかを動かさずに、1つのピースだけ入れられるようになる。</p>
+            </div>
+          </li>
+          <li>
+            <img src="/assets/step-solved.svg" loading="lazy" alt="そろったキューブ" width="228" height="256" />
+            <div>
+              <h3>自分の力でそろえる</h3>
+              <p>動画を止めながらじゃなく、最初から最後まで。混ぜて、もう一回。</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="inside" aria-labelledby="inside-title">
+        <div class="wrapper">
+          <h2 id="inside-title">前にあきらめたことがある？<br />今度は最後までできるよ。</h2>
+          <ul class="screens" tabindex="0" aria-label="Cubiで学ぶとこんな感じ">
+            <li>
+              <h3>次の1手がいつもわかる</h3>
+              <p>行きづまったらヒントを見よう。Cubiが道を教えてくれるよ。</p>
+              <img src="/assets/preview/ja/lesson_hint.webp" loading="lazy" width="640" height="1291" alt="白い層の仕上げ方をCubiが説明しているレッスン。" />
+            </li>
+            <li>
+              <h3>2分あれば前に進める</h3>
+              <p>バスを待つ間に、レッスンが1つ終わるよ。</p>
+              <img src="/assets/preview/ja/path.webp" loading="lazy" width="640" height="1291" alt="白いコーナーのステージの途中にあるレッスンの道のり。" />
+            </li>
+            <li>
+              <h3>明日もまた開きたくなる</h3>
+              <p>毎日少しずつ練習して、連続記録をのばそう。</p>
+              <img src="/assets/preview/ja/streak.webp" loading="lazy" width="640" height="1291" alt="Cubiの12日連続記録。" />
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="guides" class="wrapper" aria-labelledby="guides-title">
+        <div class="heading">
+          <h2 id="guides-title">キューブガイド</h2>
+          <p>キューブで行きづまったときに読める、短くて無料の記事。</p>
+        </div>
+        <div class="articles">
+          <article class="featured">
+            <img src="/assets/first-solve.svg" loading="lazy" alt="" width="720" height="420" />
+            <div>
+              <span class="tag">まずはここから</span>
+              <h3><a href="/ja/guides/how-to-solve-a-3x3-cube/">はじめての3×3キューブのそろえ方</a></h3>
+              <p>最初の白いエッジから最後のひとひねりまで、初心者向けの解き方をまとめて紹介。</p>
+            </div>
+          </article>
+          <article>
+            <img src="/assets/notation.svg" loading="lazy" alt="" width="360" height="180" />
+            <div>
+              <span class="tag">基本</span>
+              <h3><a href="/ja/guides/cube-notation/">迷わない、回転記号の読み方</a></h3>
+            </div>
+          </article>
+          <article>
+            <img src="/assets/cross.svg" loading="lazy" alt="" width="360" height="180" />
+            <div>
+              <span class="tag">1層目</span>
+              <h3><a href="/ja/guides/white-cross/">どの面とも合う、白い十字の作り方</a></h3>
+            </div>
+          </article>
+          <article>
+            <img src="/assets/practice.svg" loading="lazy" alt="" width="360" height="180" />
+            <div>
+              <span class="tag">もっと速く</span>
+              <h3><a href="/ja/guides/get-faster/">はじめてそろえたあと、速くなる3つの方法</a></h3>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="faq" aria-labelledby="faq-title" class="wrapper">
+        <div class="heading">
+          <h2 id="faq-title">始める前に</h2>
+          <p id="support">ほかに気になることは？ <a href="mailto:developer@breadlabs.app">Cubiにメールする</a></p>
+        </div>
+        <div>
+        <details>
+          <summary>本物のキューブは必要？</summary>
+          <p>いいえ。アプリの3Dキューブですべての手を学べます。家に3×3があれば、それを使いながら進めることもできます。</p>
+        </details>
+        <details>
+          <summary>ルービックキューブでも使える？</summary>
+          <p>はい。Cubiが教えるのは初心者向けの解き方で、ルービックキューブを含む標準的な3×3ならどれでも使えます。Cubiは独立したアプリで、Rubik’s Cubeのメーカーとは提携しておらず、公認も受けていません。</p>
+        </details>
+        <details>
+          <summary>Cubiは無料？</summary>
+          <p>最初のレッスンは無料です。Cubi Proにすると、コース全体と練習が使えます。年額プランか、1回払いの買い切りを選べます。<a href="/ja/pricing/">料金を見る</a></p>
+        </details>
+        <details>
+          <summary>進み具合はどこに保存される？</summary>
+          <p>お使いの端末に保存されます。</p>
+        </details>
+        <details>
+          <summary>新しい端末でCubi Proを復元するには？</summary>
+          <p>Cubiを開き、「記録」タブの歯車から設定を開いて、<strong>Cubi Proにアップグレード</strong>を選び、<strong>購入を復元</strong>をタップします。Cubi Proを購入したときと同じAppleまたはGoogleのアカウントを使ってください。Cubi Proをアカウントに保存した場合やウェブで購入した場合は、サインインするだけです。</p>
+        </details>
+        <details>
+          <summary>サブスクリプションの解約方法は？</summary>
+          <p>解約は購入したストアで行います。iPhoneでは<a href="https://support.apple.com/118428">設定 → 自分の名前 → サブスクリプション</a>を開きます。Androidでは<a href="https://support.google.com/googleplay/answer/7018481">Google Play → お支払いと定期購入 → 定期購入</a>を開きます。ウェブで購入した場合は、Cubiの設定で<strong>サブスクリプションを管理</strong>を選んでください。アプリを削除しても解約にはなりません。</p>
+        </details>
+        <details>
+          <summary>返金してもらえる？</summary>
+          <p>お支払いはAppleかGoogleが処理するため、返金もそれぞれの規定に従います。<a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>または<a href="https://support.google.com/googleplay/answer/2479637">Google Playの返金ページ</a>から申請できます。Paddleが処理するウェブでの購入は、<a href="https://paddle.net">paddle.net</a>かメールでご連絡ください。くわしくは<a href="/refunds/">返金ポリシー</a>（英語）へ。</p>
+        </details>
+        </div>
+      </section>
+
+      <section id="download" class="sky" aria-labelledby="download-title">
+        <div class="wrapper">
+          <div>
+            <h2 id="download-title">はじめての完成は、1手から始まる。</h2>
+            <p>最初のレッスンを無料で試そう。スマホがあれば十分。</p>
+            <div class="stores">
+              <a href="https://apps.apple.com/app/id6828014930">
+                <svg aria-hidden="true"><use href="#apple"/></svg>
+                <span><small>ダウンロードはこちら</small>App Store</span>
+              </a>
+              <a href="https://play.google.com/store/apps/details?id=app.trycubi">
+                <svg aria-hidden="true"><use href="#play"/></svg>
+                <span><small>ダウンロードはこちら</small>Google Play</span>
+              </a>
+            </div>
+          </div>
+          <figure>
+            <img src="/assets/download.svg" width="165" height="165" alt="スマホでtrycubi.appを開くQRコード" />
+            <figcaption>スマホで読み取る</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+    <dialog id="get-app" aria-labelledby="get-app-title">
+      <form method="dialog">
+        <button class="round close" aria-label="ダウンロード画面を閉じる" autofocus>
+          <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+      </form>
+      <h2 id="get-app-title">Cubiを入手</h2>
+      <p>最初のレッスンを無料で試そう。</p>
+    </dialog>
+    <a class="button sticky" data-get href="#download">Cubiを入手</a>
+    <footer class="wrapper">
+      <a class="brand" href="/ja/"><img class="icon" src="/assets/cubi_icon.png" width="38" height="38" alt="" />Cubi</a>
+      <a href="/ja/pricing/">料金</a>
+      <a href="/refunds/">返金ポリシー</a>
+      <a href="/privacy/">プライバシー</a>
+      <a href="/terms/">利用規約</a>
+      <span>© 2026 Wiktor Baron</span>
+      <nav class="languages" aria-label="言語"><a href="/" hreflang="en" lang="en">English</a> <a href="/de/" hreflang="de" lang="de">Deutsch</a> <a href="/es/" hreflang="es" lang="es">Español</a> <a href="/fr/" hreflang="fr" lang="fr">Français</a> <a href="/it/" hreflang="it" lang="it">Italiano</a> <a href="/pt/" hreflang="pt" lang="pt">Português</a> <a href="/pl/" hreflang="pl" lang="pl">Polski</a> <a href="/ru/" hreflang="ru" lang="ru">Русский</a> <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a> <b lang="ja">日本語</b> <a href="/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/zh/" hreflang="zh" lang="zh">简体中文</a></nav>
+      <small>ルービックキューブ（Rubik’s Cube）は権利者の商標です。Cubiは提携関係にありません。</small>
+    </footer>
+  </body>
+</html>

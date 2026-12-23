@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>루빅스 큐브 맞추는 법: 초보자를 위한 3×3 공식</title>
+    <meta name="description" content="3×3 루빅스 큐브를 7단계로 맞추는 초보자용 방법. 흰색 십자, 코너, 가운데 층, 노란색 면까지 모든 회전을 그림과 함께 알려 드려요." />
+    <link rel="canonical" href="https://trycubi.app/ko/guides/how-to-solve-a-3x3-cube/" />
+    <link rel="alternate" hreflang="en" href="https://trycubi.app/guides/how-to-solve-a-3x3-cube/" />
+    <link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/how-to-solve-a-3x3-cube/" />
+    <link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/how-to-solve-a-3x3-cube/" />
+    <link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/how-to-solve-a-3x3-cube/" />
+    <link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/how-to-solve-a-3x3-cube/" />
+    <link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/how-to-solve-a-3x3-cube/" />
+    <link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/how-to-solve-a-3x3-cube/" />
+    <link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/how-to-solve-a-3x3-cube/" />
+    <link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/how-to-solve-a-3x3-cube/" />
+    <link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/how-to-solve-a-3x3-cube/" />
+    <link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/how-to-solve-a-3x3-cube/" />
+    <link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/how-to-solve-a-3x3-cube/" />
+    <link rel="alternate" hreflang="x-default" href="https://trycubi.app/guides/how-to-solve-a-3x3-cube/" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Cubi" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:url" content="https://trycubi.app/ko/guides/how-to-solve-a-3x3-cube/" />
+    <meta property="og:title" content="루빅스 큐브 맞추는 법: 초보자를 위한 3×3 공식" />
+    <meta property="og:description" content="3×3 루빅스 큐브를 7단계로 맞추는 초보자용 방법. 흰색 십자, 코너, 가운데 층, 노란색 면까지 모든 회전을 그림과 함께 알려 드려요." />
+    <meta property="og:image" content="https://trycubi.app/assets/og-image.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://trycubi.app/ko/guides/how-to-solve-a-3x3-cube/#article",
+      "headline": "3×3 큐브 처음 맞추는 법",
+      "description": "3×3 루빅스 큐브를 7단계로 맞추는 초보자용 방법. 흰색 십자, 코너, 가운데 층, 노란색 면까지 모든 회전을 그림과 함께 알려 드려요.",
+      "url": "https://trycubi.app/ko/guides/how-to-solve-a-3x3-cube/",
+      "mainEntityOfPage": "https://trycubi.app/ko/guides/how-to-solve-a-3x3-cube/",
+      "image": "https://trycubi.app/assets/og-image.jpg",
+      "inLanguage": "ko",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "author": {
+        "@id": "https://trycubi.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://trycubi.app/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Cubi",
+          "item": "https://trycubi.app/ko/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "3×3 큐브 처음 맞추는 법",
+          "item": "https://trycubi.app/ko/guides/how-to-solve-a-3x3-cube/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://trycubi.app/#organization",
+      "name": "WIKTOR BARON LABS",
+      "url": "https://trycubi.app/",
+      "logo": "https://trycubi.app/assets/cubi_icon.png",
+      "email": "developer@breadlabs.app",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ul. Jana Heweliusza 11/811",
+        "postalCode": "80-890",
+        "addressLocality": "Gdańsk",
+        "addressCountry": "PL"
+      },
+      "sameAs": [
+        "https://apps.apple.com/app/id6828014930",
+        "https://play.google.com/store/apps/details?id=app.trycubi"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://trycubi.app/ko/guides/how-to-solve-a-3x3-cube/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "배우는 데 얼마나 걸리나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cubi 플랜으로 하루 10분씩, 약 2주예요. 단계를 이해하는 건 금방이고, 안 보고 하려면 연습이 필요해요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "외울 게 많나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 공식은 일곱 개이고, 첫 번째 공식 R U R' U'는 노란색 십자 공식에도 들어 있어요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "모든 큐브를 맞출 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "돌려서 섞은 큐브라면 모두 맞출 수 있어요. 조각을 빼서 다르게 끼웠거나 코너를 억지로 비틀었다면 마지막 단계에서 막힐 수 있어요. 그럴 땐 큐브를 분해해서 맞춘 상태로 다시 조립하세요."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <link rel="preload" href="/assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/landing.css" />
+    <link rel="stylesheet" href="/guide.css" />
+    <link id="dark-theme" rel="stylesheet" href="/dark.css" media="(prefers-color-scheme: dark)" />
+    <script src="/theme.js"></script>
+  </head>
+  <body>
+    <header class="wrapper">
+      <a class="brand" href="/ko/" aria-label="Cubi 홈">
+        <img class="icon" src="/assets/cubi_icon.png" alt="" width="52" height="52" />Cubi
+      </a>
+      <div class="actions">
+        <button class="theme-toggle" aria-label="다크 모드" aria-pressed="false" hidden>
+          <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M11 2.4A9.9 9.9 0 1 0 21.6 13 8.3 8.3 0 0 1 11 2.4Z"/>
+            <path d="M18 1.5Q18.6 5 22 6q-3.4.8-4 4.5Q17.3 6.8 14 6q3.3-1 4-4.5Z"/>
+          </svg>
+          <svg class="sun" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <circle cx="12" cy="12" r="5.6"/>
+            <path d="M12 1.5V4m0 16v2.5M1.5 12H4m16 0h2.5M4.6 4.6l1.8 1.8m11.2 11.2 1.8 1.8m0-14.8-1.8 1.8M6.4 17.6l-1.8 1.8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <a class="button" href="/ko/#download">Cubi 받기</a>
+      </div>
+    </header>
+
+    <main class="wrapper guide">
+      <a class="tag" href="/ko/#guides">큐브 가이드</a>
+<h1>3×3 큐브 처음 맞추는 법</h1>
+<p class="updated">업데이트: <time datetime="2026-12-23">2026-12-23</time></p>
+<p class="answer">3×3 큐브는 한 층씩 맞춰요. 흰색 십자를 만들고, 흰색 코너를 넣고, 가운데 층을 채운 다음 노란색 면을 마무리해요. 일곱 단계이고, 짧은 공식도 일곱 개예요. 이 초보자용 방법은 루빅스 큐브를 포함한 모든 표준 3×3 큐브에 통해요.</p>
+<h2>시작하기 전에</h2>
+<ul>
+  <li><strong>센터</strong>는 색이 하나이고 서로 자리를 바꾸지 않아요. 흰색 센터가 있는 면이 흰색 면, 초록색 센터가 있는 면이 초록색 면이에요.</li>
+  <li><strong>엣지</strong>는 색이 두 개, <strong>코너</strong>는 세 개예요. 조각마다 제자리는 딱 하나예요.</li>
+  <li>회전은 글자로 써요. <code>R</code>은 오른쪽 면을 시계 방향으로, <code>R'</code>은 반대로, <code>U2</code>는 윗면을 두 번 돌려요. 처음 본다면 먼저 <a href="/ko/guides/cube-notation/">큐브 기호 읽는 법</a>을 읽어 보세요.</li>
+</ul>
+<p>일곱 단계 내내 <strong>노란색을 위로</strong>, <strong>초록색을 앞으로</strong> 잡으세요. 그림은 흰색 반대편이 노란색인 표준 배색이에요. 큐브 전체를 돌릴 때도 노란색은 위에 둬요.</p>
+<h2>1단계: 흰색 십자 만들기</h2>
+<img src="/assets/guides/daisy.svg" alt="노란색 센터를 흰색 엣지 네 개가 데이지처럼 둘러싼 모양" width="250" height="260" />
+<p>먼저 흰색 엣지 네 개를 노란색 센터 둘레에 데이지 꽃잎처럼 놓아요. 그다음 꽃잎을 하나씩 골라, 옆면 색이 같은 색 센터 위에 올 때까지 윗면을 돌리고 그 면을 두 번 돌려요. 꽃잎이 아래로 내려가 흰색 센터 옆에 들어가요.</p>
+<p>이렇게 네 번 하면 모든 면과 색이 맞는 흰색 십자가 돼요. 잘 안 되나요? <a href="/ko/guides/white-cross/">흰색 십자 만드는 법</a>을 보세요.</p>
+<h2>2단계: 흰색 코너 넣기</h2>
+<img src="/assets/guides/corner.svg" alt="윗층에서 제자리 바로 위에 온 흰색 코너" width="250" height="260" />
+<p>윗층에서 흰색 코너를 찾아요. 나머지 두 색의 면 사이에 올 때까지 윗면을 돌리고, 코너를 <strong>오른쪽 앞</strong>에 두세요. 흰색이 아래를 향해 들어갈 때까지 이걸 반복해요.</p>
+<p class="moves" translate="no"><code><b>R</b> <b>U</b> <b>R'</b> <b>U'</b></code></p>
+<p>한 번, 세 번 또는 다섯 번이면 돼요. 흰색 코너가 아래층에 잘못 들어가 있다면 오른쪽 앞에 두고 공식을 한 번 돌려 빼내세요.</p>
+<h2>3단계: 가운데 층 채우기</h2>
+<img src="/assets/guides/middle.svg" alt="앞면 센터와 색이 맞은 윗층 엣지" width="250" height="260" />
+<p>윗층에서 <strong>노란색이 없는</strong> 엣지를 찾아요. 앞쪽 색이 아래 센터와 맞을 때까지 윗면을 돌려요. 이제 그 엣지의 윗면 색을 보세요.</p>
+<p>그 색이 <strong>오른쪽</strong> 면과 맞으면:</p>
+<p class="moves" translate="no"><code><b>U</b> <b>R</b> <b>U'</b> <b>R'</b> <b>U'</b> <b>F'</b> <b>U</b> <b>F</b></code></p>
+<p><strong>왼쪽</strong> 면과 맞으면:</p>
+<p class="moves" translate="no"><code><b>U'</b> <b>L'</b> <b>U</b> <b>L</b> <b>U</b> <b>F</b> <b>U'</b> <b>F'</b></code></p>
+<p>엣지가 가운데 층에 뒤집혀 들어가 있다면 그 자리에 다른 엣지를 아무거나 넣으세요. 그러면 다시 위로 올라와요.</p>
+<h2>4단계: 노란색 십자 만들기</h2>
+<img src="/assets/guides/line.svg" alt="윗면에 왼쪽에서 오른쪽으로 놓인 노란색 선" width="250" height="260" />
+<p>윗면의 노란색 엣지만 보세요. 점, L, 선 또는 완성된 십자 중 하나가 보여요. 공식은 항상 같아요.</p>
+<p class="moves" translate="no"><code><b>F</b> <b>R</b> <b>U</b> <b>R'</b> <b>U'</b> <b>F'</b></code></p>
+<ul>
+  <li><strong>선:</strong> 가로로 놓고 공식을 한 번 돌려요.</li>
+  <li><strong>L:</strong> 뒤쪽과 왼쪽을 가리키게 놓고 공식을 두 번 돌려요.</li>
+  <li><strong>점:</strong> 공식을 한 번 돌리면 L이 돼요. L을 뒤쪽과 왼쪽으로 놓고 두 번 더 돌려요.</li>
+</ul>
+<h2>5단계: 노란색 엣지 맞추기</h2>
+<img src="/assets/guides/edges.svg" alt="뒤쪽과 오른쪽 엣지가 면과 맞은 노란색 십자" width="250" height="260" />
+<p>십자의 엣지가 적어도 두 개는 각 면의 센터와 맞을 때까지 윗면을 돌려요. 네 개가 모두 맞으면 6단계로 가세요.</p>
+<p>맞은 엣지 두 개가 이웃해 있으면 <strong>뒤쪽</strong>과 <strong>오른쪽</strong>에 두세요.</p>
+<p class="moves" translate="no"><code><b>R</b> <b>U</b> <b>R'</b> <b>U</b> <b>R</b> <b>U2</b> <b>R'</b> <b>U</b></code></p>
+<p>서로 마주 보고 있으면 아무 면에서나 공식을 한 번 돌려요. 그다음 윗면을 다시 돌리면 이웃한 두 개를 찾을 수 있어요.</p>
+<h2>6단계: 노란색 코너를 제자리로</h2>
+<img src="/assets/guides/corners.svg" alt="오른쪽 앞 코너가 이미 제자리에 있는 노란색 십자" width="250" height="260" />
+<p>세 가지 색이 둘레의 세 면과 맞으면 비틀려 있어도 그 코너는 제자리에 있는 거예요. 제자리에 있는 코너를 <strong>오른쪽 앞</strong>에 두고, 네 개가 모두 제자리에 올 때까지 이걸 돌려요.</p>
+<p class="moves" translate="no"><code><b>U</b> <b>R</b> <b>U'</b> <b>L'</b> <b>U</b> <b>R'</b> <b>U'</b> <b>L</b></code></p>
+<p>한 번이나 두 번이면 돼요. 제자리에 있는 코너가 없다면 아무 면에서나 공식을 한 번 돌리고 다시 살펴보세요.</p>
+<h2>7단계: 마지막 코너 비틀기</h2>
+<img src="/assets/guides/twist.svg" alt="비틀린 노란색 코너 두 개만 빼고 다 맞춘 큐브" width="250" height="260" />
+<p>비틀린 코너를 <strong>오른쪽 앞</strong>에 두세요. 노란색이 위로 올 때까지 이걸 반복해요.</p>
+<p class="moves" translate="no"><code><b>R'</b> <b>D'</b> <b>R</b> <b>D</b></code></p>
+<p>두 번이나 네 번이면 돼요. 그다음 <strong>윗면만</strong> 돌려 다음 비틀린 코너를 오른쪽 앞으로 가져와 똑같이 해요. 그동안 아래층이 흐트러져 보이지만 괜찮아요. 마지막 코너까지 끝내면 돌아와요. 윗면을 돌려 줄을 맞추면 큐브 완성이에요.</p>
+<h2>자주 묻는 질문</h2>
+<h3>배우는 데 얼마나 걸리나요?</h3>
+<p>Cubi 플랜으로 하루 10분씩, 약 2주예요. 단계를 이해하는 건 금방이고, 안 보고 하려면 연습이 필요해요.</p>
+<h3>외울 게 많나요?</h3>
+<p>아니요. 공식은 일곱 개이고, 첫 번째 공식 <code>R U R' U'</code>는 노란색 십자 공식에도 들어 있어요.</p>
+<h3>모든 큐브를 맞출 수 있나요?</h3>
+<p>돌려서 섞은 큐브라면 모두 맞출 수 있어요. 조각을 빼서 다르게 끼웠거나 코너를 억지로 비틀었다면 마지막 단계에서 막힐 수 있어요. 그럴 땐 큐브를 분해해서 맞춘 상태로 다시 조립하세요.</p>
+      <aside class="cta">
+        <img src="/assets/cubi-solved.svg" alt="" width="640" height="560" loading="lazy" />
+        <div>
+          <h2>직접 돌리면서 배우고 싶나요?</h2>
+          <p>Cubi는 이 방법을 3D 큐브로 한 번에 2분씩 가르쳐 주고, 잘못 돌리면 되돌려 줘요. 첫 레슨은 무료예요.</p>
+          <a class="button" href="/ko/#download">Cubi 받기</a>
+        </div>
+      </aside>
+      <h2 class="next">이어서 읽기</h2>
+      <div class="articles">
+          <article>
+            <img src="/assets/notation.svg" loading="lazy" alt="" width="360" height="180" />
+            <div>
+              <span class="tag">기초</span>
+              <h3><a href="/ko/guides/cube-notation/">헷갈리지 않고 큐브 기호 읽는 법</a></h3>
+            </div>
+          </article>
+          <article>
+            <img src="/assets/cross.svg" loading="lazy" alt="" width="360" height="180" />
+            <div>
+              <span class="tag">첫 번째 층</span>
+              <h3><a href="/ko/guides/white-cross/">모든 면과 맞는 흰색 십자 만드는 법</a></h3>
+            </div>
+          </article>
+          <article>
+            <img src="/assets/practice.svg" loading="lazy" alt="" width="360" height="180" />
+            <div>
+              <span class="tag">더 빠르게</span>
+              <h3><a href="/ko/guides/get-faster/">처음 맞춘 뒤 더 빨라지는 세 가지 방법</a></h3>
+            </div>
+          </article>
+      </div>
+    </main>
+    <footer class="wrapper">
+      <a class="brand" href="/ko/"><img class="icon" src="/assets/cubi_icon.png" width="38" height="38" alt="" />Cubi</a>
+      <a href="/ko/pricing/">가격</a>
+      <a href="/refunds/">환불 정책</a>
+      <a href="/privacy/">개인정보</a>
+      <a href="/terms/">이용 약관</a>
+      <span>© 2026 Wiktor Baron</span>
+      <nav class="languages" aria-label="언어"><a href="/guides/how-to-solve-a-3x3-cube/" hreflang="en" lang="en">English</a> <a href="/de/guides/how-to-solve-a-3x3-cube/" hreflang="de" lang="de">Deutsch</a> <a href="/es/guides/how-to-solve-a-3x3-cube/" hreflang="es" lang="es">Español</a> <a href="/fr/guides/how-to-solve-a-3x3-cube/" hreflang="fr" lang="fr">Français</a> <a href="/it/guides/how-to-solve-a-3x3-cube/" hreflang="it" lang="it">Italiano</a> <a href="/pt/guides/how-to-solve-a-3x3-cube/" hreflang="pt" lang="pt">Português</a> <a href="/pl/guides/how-to-solve-a-3x3-cube/" hreflang="pl" lang="pl">Polski</a> <a href="/ru/guides/how-to-solve-a-3x3-cube/" hreflang="ru" lang="ru">Русский</a> <a href="/tr/guides/how-to-solve-a-3x3-cube/" hreflang="tr" lang="tr">Türkçe</a> <a href="/ja/guides/how-to-solve-a-3x3-cube/" hreflang="ja" lang="ja">日本語</a> <b lang="ko">한국어</b> <a href="/zh/guides/how-to-solve-a-3x3-cube/" hreflang="zh" lang="zh">简体中文</a></nav>
+      <small>루빅스 큐브(Rubik’s Cube)는 해당 소유자의 상표예요. Cubi는 이와 제휴 관계가 없어요.</small>
+    </footer>
+  </body>
+</html>

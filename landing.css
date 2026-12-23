@@ -83,9 +83,9 @@ header {
   letter-spacing: -.013em;
 }
 .brand img { width: 1.25em; }
-nav { display: flex; margin-left: auto; gap: clamp(1.5rem, 3vw, 2.75rem); }
-nav a, footer a { font-weight: 850; }
-nav a:hover, footer a:not(.brand):hover { color: var(--link); }
+header nav { display: flex; margin-left: auto; gap: clamp(1.5rem, 3vw, 2.75rem); }
+header nav a, footer a { font-weight: 850; }
+header nav a:hover, footer a:not(.brand):hover { color: var(--link); }
 .button {
   display: inline-flex;
   justify-content: center;
@@ -300,7 +300,7 @@ h1 span::after {
 .journey { position: relative; padding-top: clamp(4rem, 7vw, 6.5rem); }
 .heading p { margin-top: .9rem; font-size: 1.25rem; }
 .journey .heading { position: absolute; width: 48%; }
-.steps { display: grid; grid-template-columns: repeat(4, 1fr); align-items: end; gap: 1rem; padding-top: 1.5rem; }
+.steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: end; gap: 1rem; padding-top: 1.5rem; }
 .steps li { display: flex; flex-direction: column; align-items: center; color: #122e4b; }
 .steps img { position: relative; width: 58%; margin-bottom: -2.6rem; }
 .steps div {
@@ -452,10 +452,14 @@ footer {
   font-size: 1rem;
 }
 footer .brand { margin-right: auto; color: var(--ink); font-size: 2rem; }
+footer { flex-wrap: wrap; row-gap: 1rem; }
+footer .languages { flex: 1 0 100%; display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 1.25rem; margin: 0; }
+footer .languages a { padding: 0; font-size: 1rem; }
+footer small { flex: 1 0 100%; text-align: center; }
 
 @media (max-width: 1020px) {
   :root { --width: 89%; }
-  nav a { font-size: 1rem; }
+  header nav a { font-size: 1rem; }
   .hero .wrapper { grid-template-columns: 49% 51%; }
   .mascot { width: 110%; }
   .intro p { max-width: 19.5em; }
@@ -485,7 +489,7 @@ footer .brand { margin-right: auto; color: var(--ink); font-size: 2rem; }
   header .button { font-size: 1rem; padding: .62em 1em; border-radius: .8rem; box-shadow: 0 4px #37a400; }
   .menu { display: grid; order: 1; width: 2.75rem; height: 2.75rem; margin-inline: -.5rem; place-items: center; }
   .menu svg { width: 1.5rem; height: 1.5rem; }
-  nav {
+  header nav {
     position: absolute;
     top: calc(100% - .25rem);
     right: 0;
@@ -497,8 +501,8 @@ footer .brand { margin-right: auto; color: var(--ink); font-size: 2rem; }
     border-radius: 1rem;
     box-shadow: 0 6px 24px #18496529;
   }
-  nav a { padding: .8rem 1rem; }
-  nav:not(.open) { display: none; }
+  header nav a { padding: .8rem 1rem; }
+  header nav:not(.open) { display: none; }
   .hero .wrapper {
     display: flex;
     flex-direction: column;
@@ -610,3 +614,23 @@ footer .brand { margin-right: auto; color: var(--ink); font-size: 2rem; }
 @media (scripting: none) {
   .try { display: none; }
 }
+
+/* Other languages */
+header nav a, header .button { white-space: nowrap; }
+/* The first line of the title may wrap, so the line goes under the start of the last one. */
+html:not([lang="en"]) h1 span::after { left: 2%; right: auto; }
+html:is([lang="ja"], [lang="ko"], [lang="zh"]) {
+  --heading: Nunito, system-ui, sans-serif;
+  line-break: strict;
+}
+html:is([lang="ja"], [lang="ko"], [lang="zh"]) :is(h1, h2, h3) { font-weight: 850; line-height: 1.25; }
+html:is([lang="ja"], [lang="zh"]) .intro h1 { font-size: clamp(2.5rem, 4.9vw, 4.25rem); }
+html[lang="ja"] :is(h1, h2, h3) { word-break: auto-phrase; }
+html[lang="ko"] { word-break: keep-all; }
+
+@media (max-width: 760px) {
+  html:not([lang="en"]) h1 span::after { left: 24.5%; }
+}
+
+/* The app's icon beside the name */
+.brand .icon { width: 1.2em; height: 1.2em; border-radius: 22.5%; }

@@ -1,0 +1,395 @@
+name: Deutsch
+locale: de_DE
+title: Cubi – 3×3-Würfel lösen lernen, Schritt für Schritt
+description: Lerne, einen 3×3-Würfel wie den Rubik’s Cube (Zauberwürfel) selbst zu lösen, in Lektionen von 2 Minuten. Die erste ist gratis. Ohne Konto, ohne Werbung.
+og_description: Vom Raten zum Lösen: Schaffe den 3×3-Würfel ganz allein. Die erste 2-Minuten-Lektion mit Cubi ist gratis.
+og_alt: Das Chamäleon Cubi mit einem gelösten 3×3-Würfel neben den Worten „Solve your first cube.“
+app_description: Lerne, einen 3×3-Würfel selbst zu lösen, in Lektionen von 2 Minuten. Die erste Lektion mit Cubi ist gratis.
+nav_home: Cubi-Startseite
+nav_toggle: Menü ein- oder ausblenden
+nav_main: Hauptmenü
+nav_how: So geht’s
+nav_guides: Anleitungen
+nav_faq: Fragen
+dark: Dunkles Design
+get: Cubi laden
+hero: Löse deinen <span>ersten Würfel.</span>
+hero_text: Vom Raten zum Können: Lerne, einen 3×3 allein zu lösen, zwei Minuten am Stück.
+apple: <small>Laden im</small>App Store
+google: <small>Jetzt bei</small>Google Play
+perk_free: Erste Lektion gratis
+perk_ads: Keine Werbung
+perk_account: Kein Konto nötig
+mascot_alt: Das Chamäleon Cubi jubelt mit einem gelösten 3×3-Würfel
+try_title: Dir fehlt nur ein Zug.
+try_text: Na los, mach ihn fertig.
+try_done: Genau dieses Gefühl.
+try_done_text: Und jetzt stell dir vor, du schaffst das aus jeder Mischung, ganz allein.
+try_more: Zeig mir den Rest
+try_turn: Letzten Zug machen
+try_again: Noch einmal
+try_alt: Ein 3×3-Würfel, dessen oberer Ebene ein Zug bis zur Lösung fehlt
+try_alt_done: Ein gelöster 3×3-Würfel
+scene_title: „Moment, du kannst das?“
+scene_text: Jemand gibt dir einen verdrehten Würfel. Du gibst ihn gelöst zurück.
+scene_alt: Eine lächelnde Person zeigt einen fertigen 3×3-Würfel, während eine andere sich ungläubig an den Kopf fasst.
+how_title: Vom Chaos zur Lösung
+how_text: Etwa zwei Wochen mit 10 Minuten am Tag, nach dem Plan von Cubi.
+step1_alt: Würfel mit weißem Kreuz oben
+step1: Du weißt, wo du anfängst
+step1_text: In jedes Chaos führt ein Weg. Finde vier weiße Kanten und mach ein Kreuz.
+step2_alt: Würfel mit fertiger weißer Seite
+step2: Du schaffst eine ganze Seite
+step2_text: Dein erster großer Erfolg, und du weißt genau, wie er zustande kam.
+step3_alt: Würfel mit zwei gelösten unteren Ebenen
+step3: Du machst nichts mehr kaputt
+step3_text: Zwei Ebenen sind fertig. Du bewegst einen Stein, und der Rest bleibt, wo er ist.
+step4_alt: Gelöster Würfel
+step4: Du löst ihn selbst
+step4_text: Von Anfang bis Ende, ohne ein Video anzuhalten. Verdreh ihn und mach es noch mal.
+inside_title: Schon mal am Würfel gescheitert? <br />Diesmal schaffst du es.
+inside_label: So fühlt sich Lernen mit Cubi an
+screen1: Es gibt immer einen nächsten Zug
+screen1_text: Wenn du feststeckst, frag nach einem Tipp, und Cubi zeigt dir den Weg.
+screen1_alt: Eine Lektion, in der Cubi erklärt, wie man die weiße Ebene fertig macht.
+screen2: Zwei Minuten bringen dich weiter
+screen2_text: Beim Warten auf den Bus ist Zeit für eine Lektion.
+screen2_alt: Der Lernpfad, mitten im Abschnitt mit den weißen Ecken.
+screen3: Morgen willst du weitermachen
+screen3_text: Übe jeden Tag ein bisschen und sieh zu, wie deine Serie wächst.
+screen3_alt: Eine Serie von 12 Tagen in Cubi.
+guides_text: Kurz und kostenlos, für den Moment, in dem du am Würfel verzweifelst.
+faq_title: Bevor du anfängst
+faq_more: Noch eine Frage? <a href="mailto:developer@breadlabs.app">Schreib an Cubi</a>
+q_cube: Brauche ich einen echten Würfel?
+a_cube: Nein. Du lernst jeden Zug am 3D-Würfel in der App. Wenn du einen 3×3 zu Hause hast, kannst du damit auch mitmachen.
+q_rubik: Funktioniert das mit dem Rubik’s Cube?
+a_rubik: Ja. Cubi bringt dir eine Anfängermethode bei, die mit jedem normalen 3×3-Würfel funktioniert, auch mit dem Rubik’s Cube (Zauberwürfel). Cubi ist eine unabhängige App und steht in keiner Verbindung zum Hersteller des Rubik’s Cube.
+q_free: Ist Cubi kostenlos?
+a_free: Deine erste Lektion ist gratis. Cubi Pro schaltet den ganzen Kurs und die Übungen frei. Wähle ein Jahresabo oder einen einmaligen Kauf auf Lebenszeit. <a href="{pricing}">Preise ansehen</a>
+q_saved: Wo wird mein Fortschritt gespeichert?
+a_saved: Auf deinem Gerät.
+a_saved_web: Auf deinem Gerät. Wenn du Cubi auf dem Handy und am Computer nutzen willst, melde dich in den Einstellungen mit Google oder Apple an. Dann hast du deinen Fortschritt und Cubi Pro überall. Ein Konto ist freiwillig.
+q_restore: Wie bekomme ich Cubi Pro auf ein neues Gerät?
+a_restore: Öffne Cubi, tippe im Tab „Fortschritt“ auf das Zahnrad, um die Einstellungen zu öffnen, wähle <strong>Upgrade auf Cubi Pro</strong> und tippe auf <strong>Käufe wiederherstellen</strong>. Nutze denselben Apple Account oder dasselbe Google-Konto wie beim Kauf. Wenn du Cubi Pro in einem Konto gespeichert oder im Web gekauft hast, melde dich einfach an.
+q_cancel: Wie kündige ich mein Abo?
+a_cancel: Abos verwaltest du dort, wo du sie gekauft hast. Öffne auf dem iPhone <a href="https://support.apple.com/118428">Einstellungen → dein Name → Abonnements</a>. Öffne auf Android <a href="https://support.google.com/googleplay/answer/7018481">Google Play → Zahlungen und Abos → Abos</a>. Wenn du im Web gekauft hast, öffne die Einstellungen in Cubi und wähle <strong>Abo verwalten</strong>. Wenn du nur die App löschst, läuft das Abo weiter.
+q_refund: Kann ich mein Geld zurückbekommen?
+a_refund: Zahlungen laufen über Apple oder Google, deshalb gelten für Erstattungen deren Regeln. Du kannst sie auf <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> oder auf der <a href="https://support.google.com/googleplay/answer/2479637">Erstattungsseite von Google Play</a> beantragen. Käufe im Web wickelt Paddle ab: Geh auf <a href="https://paddle.net">paddle.net</a> oder schreib uns. Mehr dazu in unseren <a href="/refunds/">Erstattungsregeln</a> (auf Englisch).
+end_title: Dein erster gelöster Würfel beginnt mit einem Zug.
+end_text: Probier die erste Lektion gratis aus. Du brauchst nur dein Handy.
+end_text_web: Probier die erste Lektion gratis aus. Du brauchst nur dein Handy oder <a href="https://app.trycubi.app">deinen Computer</a>.
+web: Am Computer? <a href="https://app.trycubi.app">Lerne im Browser</a>
+qr_alt: QR-Code, der trycubi.app auf dem Handy öffnet
+qr: Mit dem Handy scannen
+get_close: Download-Auswahl schließen
+get_text: Probier die erste Lektion gratis aus.
+pricing: Preise
+refunds: Erstattungen
+privacy: Datenschutz
+terms: Nutzungsbedingungen
+languages: Sprachen
+trademark: Rubik’s Cube ist eine Marke des jeweiligen Inhabers. Cubi steht in keiner Verbindung dazu.
+back: ← Zurück
+home: Startseite
+p_description: Was Cubi Pro kostet: ein Jahresabo mit 3 Tagen gratis oder ein einmaliger Kauf auf Lebenszeit.
+p_intro: Deine erste Lektion ist gratis. Cubi Pro schaltet alles andere frei, und du entscheidest, wie du zahlst.
+p_yearly: Jährlich
+p_yearly_price: 54,99 € <small>pro Jahr</small>
+p_yearly_text: Neue Abonnenten testen 3 Tage gratis. Danach verlängert sich das Abo jedes Jahr, bis du kündigst.
+p_lifetime: Lebenslang
+p_lifetime_price: 99,99 € <small>einmalig</small>
+p_lifetime_text: Eine Zahlung, kein Abo. Nichts verlängert sich, nichts muss gekündigt werden.
+p_includes: Was in Cubi Pro steckt
+p_includes_text: Beide Angebote enthalten dasselbe:
+p_item1: Den ganzen Kurs, vom ersten Zug bis zum gelösten Würfel
+p_item2: Die komplette Anfängermethode, Ebene für Ebene
+p_item3: Übungen am 3D-Würfel, mit Tipps
+p_item4: Einen persönlichen Plan in deinem Tempo
+p_item5: Keine Werbung
+p_digital: Cubi Pro ist digital und wird sofort nach der Zahlung oder dem Start der Testphase freigeschaltet. Es wird nichts verschickt, und du brauchst keinen eigenen Würfel.
+p_countries: Preise in anderen Ländern
+p_countries_text: Die Preise oben gelten für Deutschland. Andere Länder haben eigene Preise, zum Beispiel:
+p_country: Land
+p_rows: Österreich | 54,99 € | 99,99 € || Schweiz | CHF 49 | CHF 99 || USA | 49,99 $ | 99,99 $
+p_countries_more: Den genauen Preis für dein Land siehst du immer, bevor du zahlst. Die Preise im App Store, bei Google Play und im Web können leicht voneinander abweichen, und manchmal gibt es in der App einen Rabatt.
+p_trial: Testphase, Verlängerung und Kündigung
+p_trial_text: Für die kostenlose Testphase brauchst du eine Zahlungsmethode. Kündigst du vor ihrem Ende, zahlst du nichts. Sonst wird das erste Jahr berechnet, und danach verlängert sich das Abo jedes Jahr. Du kannst jederzeit kündigen und Cubi Pro bis zum Ende des bezahlten Zeitraums nutzen.
+p_web: <strong>Im Web gekauft:</strong> Öffne in Cubi Einstellungen → Abo verwalten oder geh auf <a href="https://paddle.net">paddle.net</a>.
+p_ios: <strong>Auf iPhone oder iPad gekauft:</strong> Öffne Einstellungen → dein Name → Abonnements.
+p_android: <strong>Auf Android gekauft:</strong> Öffne Google Play → Zahlungen und Abos → Abos.
+p_24h: Apple und Google bitten dich, mindestens 24 Stunden vor Ende der Testphase oder des Zeitraums zu kündigen.
+p_payments: Zahlungen und Erstattungen
+p_payments_text: Bestellungen im Web wickelt unser Online-Händler Paddle.com ab (Merchant of Record). Käufe in den Apps laufen über Apple oder Google. Mehr dazu in unseren <a href="/refunds/">Erstattungsregeln</a> und <a href="/terms/">Nutzungsbedingungen</a> (auf Englisch).
+p_questions: Fragen? Schreib an <a href="mailto:developer@breadlabs.app">developer@breadlabs.app</a>.
+g_updated: Aktualisiert
+g_next: Weiterlesen
+g_cta: Lieber beim Drehen lernen?
+g_cta_text: Cubi bringt dir diese Methode am 3D-Würfel bei, zwei Minuten am Stück, und macht falsche Züge rückgängig. Die erste Lektion ist gratis.
+
+=== how-to-solve-a-3x3-cube
+tag: Hier anfangen
+card: So löst du zum ersten Mal einen 3×3-Würfel
+card_text: Die ganze Anfängermethode an einem Ort, von der ersten weißen Kante bis zum letzten Dreh.
+title: Zauberwürfel lösen: 3×3-Anleitung für Anfänger
+description: Löse den 3×3-Zauberwürfel (Rubik’s Cube) in 7 Schritten: weißes Kreuz, Ecken, mittlere Ebene und gelbe Seite. Alle Züge mit Bildern.
+
+# So löst du zum ersten Mal einen 3×3-Würfel
+
+> Einen 3×3-Würfel löst du Ebene für Ebene: Mach ein weißes Kreuz, setz die weißen Ecken ein, füll die mittlere Ebene und mach dann die gelbe Seite fertig. Das sind sieben Schritte und sieben kurze Zugfolgen. Diese Anfängermethode funktioniert mit jedem normalen 3×3-Würfel, auch mit dem Rubik’s Cube.
+
+## Bevor du anfängst
+
+- **Mitten** haben eine Farbe und tauschen nie die Plätze. Die weiße Mitte steht für die weiße Seite, die grüne für die grüne Seite.
+- **Kanten** haben zwei Farben und **Ecken** drei. Jeder Stein hat genau einen richtigen Platz.
+- Züge schreibt man mit Buchstaben: `R` dreht die rechte Seite im Uhrzeigersinn, `R'` dreht sie zurück und `U2` dreht oben zweimal. Neu für dich? Lies zuerst, [wie die Notation funktioniert](cube-notation).
+
+Halte den Würfel in allen sieben Schritten mit **Gelb oben** und **Grün vorne**. Die Bilder zeigen die üblichen Farben, mit Weiß gegenüber von Gelb. Wenn du den ganzen Würfel drehen sollst, bleibt Gelb oben.
+
+## Schritt 1: Das weiße Kreuz
+
+![Gelbe Mitte mit vier weißen Kanten drumherum, wie ein Gänseblümchen](daisy)
+
+Setz zuerst die vier weißen Kanten um die gelbe Mitte, wie die Blütenblätter eines Gänseblümchens. Dann nimmst du ein Blatt nach dem anderen: Dreh oben, bis seine Seitenfarbe über der Mitte mit derselben Farbe steht, und dreh diese Seite zweimal. Das Blatt landet unten neben der weißen Mitte.
+
+Mach das viermal, und du hast ein weißes Kreuz, das zu jeder Seite passt. Klappt es nicht? Hier ist [das weiße Kreuz Schritt für Schritt](white-cross).
+
+## Schritt 2: Die weißen Ecken
+
+![Weiße Ecke in der oberen Ebene, direkt über ihrem Platz](corner)
+
+Finde eine weiße Ecke in der oberen Ebene. Dreh oben, bis sie zwischen den beiden Seiten mit ihren anderen Farben steht, und halte sie **vorne rechts**. Wiederhole das, bis die Ecke mit Weiß nach unten sitzt:
+
+`R U R' U'`
+
+Du brauchst eine, drei oder fünf Runden. Steckt eine weiße Ecke falsch in der unteren Ebene, halte sie vorne rechts und mach die Züge einmal, um sie herauszuholen.
+
+## Schritt 3: Die mittlere Ebene
+
+![Kante in der oberen Ebene, passend zur vorderen Mitte](middle)
+
+Finde in der oberen Ebene eine Kante **ohne Gelb**. Dreh oben, bis ihre vordere Farbe zur Mitte darunter passt. Schau dir jetzt ihre Farbe auf der Oberseite an.
+
+Passt diese Farbe zur **rechten** Seite:
+
+`U R U' R' U' F' U F`
+
+Passt sie zur **linken** Seite:
+
+`U' L' U L U F U' F'`
+
+Sitzt eine Kante falsch herum in der mittleren Ebene, setz irgendeine andere an ihren Platz. So kommt sie wieder nach oben.
+
+## Schritt 4: Das gelbe Kreuz
+
+![Gelbe Linie auf der Oberseite, von links nach rechts](line)
+
+Schau nur auf die gelben Kanten oben. Du siehst einen Punkt, ein L, eine Linie oder schon das Kreuz. Die Züge sind immer dieselben:
+
+`F R U R' U' F'`
+
+- **Linie:** Halte sie von links nach rechts und mach die Züge einmal.
+- **L:** Halte es so, dass es nach hinten und links zeigt. Mach die Züge zweimal.
+- **Punkt:** Mach die Züge einmal, dann hast du ein L. Halte es nach hinten und links und mach sie noch zweimal.
+
+## Schritt 5: Die gelben Kanten anpassen
+
+![Gelbes Kreuz, bei dem die hintere und die rechte Kante passen](edges)
+
+Dreh oben, bis mindestens zwei Kanten des Kreuzes zu den Mitten ihrer Seiten passen. Passen alle vier, geh zu Schritt 6.
+
+Liegen die zwei passenden Kanten nebeneinander, halte sie **hinten** und **rechts**:
+
+`R U R' U R U2 R' U`
+
+Liegen sie sich gegenüber, mach die Züge einmal von einer beliebigen Seite. Dreh dann wieder oben, und du findest zwei Nachbarn.
+
+## Schritt 6: Die gelben Ecken an ihren Platz
+
+![Gelbes Kreuz mit einer Ecke, die vorne rechts schon am richtigen Platz ist](corners)
+
+Eine Ecke ist am richtigen Platz, wenn ihre drei Farben zu den drei Seiten passen, auch wenn sie verdreht ist. Halte eine solche Ecke **vorne rechts** und mach das, bis alle vier richtig sind:
+
+`U R U' L' U R' U' L`
+
+Du brauchst eine oder zwei Runden. Ist keine Ecke richtig, mach die Züge einmal von einer beliebigen Seite und schau noch mal.
+
+## Schritt 7: Die letzten Ecken drehen
+
+![Gelöster Würfel bis auf zwei verdrehte gelbe Ecken](twist)
+
+Halte eine verdrehte Ecke **vorne rechts**. Wiederhole das, bis ihr Gelb oben ist:
+
+`R' D' R D`
+
+Du brauchst zwei oder vier Runden. Dreh dann **nur oben**, um die nächste verdrehte Ecke nach vorne rechts zu holen, und mach dasselbe. Die unteren Ebenen sehen zwischendurch kaputt aus. Das ist normal: Mit der letzten Ecke sind sie wieder da. Dreh oben noch passend, und dein Würfel ist gelöst.
+
+## Häufige Fragen
+
+### Wie lange dauert es, das zu lernen?
+
+Mit dem Plan von Cubi etwa zwei Wochen mit 10 Minuten am Tag. Verstehen geht schnell, das Auswendigkönnen braucht Übung.
+
+### Muss ich viel auswendig lernen?
+
+Nein. Es sind sieben Zugfolgen, und die erste, `R U R' U'`, steckt auch in der für das gelbe Kreuz.
+
+### Lässt sich jeder Würfel lösen?
+
+Jeder, der nur durch Drehen gemischt wurde. Wenn ein Stein herausgenommen und falsch eingesetzt oder eine Ecke mit Gewalt verdreht wurde, bleibst du vielleicht in den letzten Schritten hängen. Dann nimm den Würfel auseinander und setz ihn gelöst wieder zusammen.
+
+=== cube-notation
+tag: Grundlagen
+card: Würfel-Notation lesen, ohne den Faden zu verlieren
+title: Würfel-Notation erklärt: Was R, U’ und F2 bedeuten
+description: Was bedeuten R, U', F2 und die anderen Buchstaben beim 3×3-Würfel? Die Notation in fünf Minuten erklärt, mit Bildern und Tabelle.
+
+# Würfel-Notation lesen, ohne den Faden zu verlieren
+
+> Jeder Buchstabe steht für eine Seite: R rechts, L links, U oben, D unten, F vorne, B hinten. Der Buchstabe allein dreht diese Seite eine Vierteldrehung im Uhrzeigersinn, ein Strich (R') dreht sie andersherum und eine 2 (R2) dreht sie zweimal.
+
+## Die sechs Buchstaben
+
+Im Uhrzeigersinn heißt immer: **so, als würdest du direkt auf diese Seite schauen**. Bei den Seiten, die du siehst, ist das leicht:
+
+![Die rechte Seite dreht sich nach oben](R)
+![Die Oberseite dreht sich, ihre vordere Reihe wandert nach links](U)
+![Die Vorderseite dreht sich wie ein Lenkrad nach rechts](F)
+
+| Zug | Seite | Was du siehst | Mit Strich |
+| `R` | Rechts | ihre Vorderkante geht nach oben | `R'` nach unten |
+| `L` | Links | ihre Vorderkante geht nach unten | `L'` nach oben |
+| `U` | Oben | die vordere Reihe geht nach links | `U'` nach rechts |
+| `D` | Unten | die vordere Reihe geht nach rechts | `D'` nach links |
+| `F` | Vorne | dreht nach rechts, wie ein Lenkrad | `F'` nach links |
+| `B` | Hinten | die obere Reihe geht nach links | `B'` nach rechts |
+
+## Warum L und D verkehrt wirken
+
+`R` geht nach oben, aber `L` nach unten. Beides ist im Uhrzeigersinn. Stell dir vor, du gehst um den Würfel herum und schaust auf die linke Seite: Von dort wandert ihre Vorderkante im Uhrzeigersinn nach unten. Genauso ist es bei `D`, das du von unten ansehen müsstest, und bei `B`, von hinten.
+
+Das musst du nicht jedes Mal durchdenken. Lerne die Tabelle beim Drehen, dann merken es sich deine Hände bald von selbst.
+
+## Probier es aus: vier Züge
+
+Nimm einen gelösten Würfel und mach langsam:
+
+`R U R' U'`
+
+Rechts hoch, oben nach links, rechts runter, oben nach rechts. Mach die vier Züge insgesamt **sechsmal**, und der Würfel ist wieder gelöst. Wenn nicht, ging ein Zug in die falsche Richtung. Löse ihn und versuch es noch mal.
+
+## Drei Fehler, die du vermeiden kannst
+
+- **Den Würfel in der Hand drehen.** Such dir eine Vorderseite aus und behalte sie bis zum Ende der Zugfolge.
+- **Strich und 2 verwechseln.** Ein Strich ändert die Richtung. Eine 2 ist eine halbe Drehung, da ist die Richtung egal.
+- **Hetzen.** Sag die Buchstaben am Anfang laut. Das Tempo kommt von allein.
+
+## Andere Buchstaben, die dir begegnen können
+
+- `x`, `y` und `z` drehen den **ganzen Würfel**. `y` dreht ihn in dieselbe Richtung wie `U`.
+- `M` dreht die Scheibe zwischen links und rechts, in dieselbe Richtung wie `L`.
+- Kleine Buchstaben wie `r` oder auch `Rw` drehen zwei Ebenen auf einmal.
+
+Für deinen ersten gelösten Würfel brauchst du davon nichts. Bereit für die Praxis? Hier steht, [wie du einen 3×3-Würfel löst](how-to-solve-a-3x3-cube).
+
+=== white-cross
+tag: Erste Ebene
+card: Ein weißes Kreuz, das auf jeder Seite passt
+title: Weißes Kreuz am 3×3-Würfel: So geht’s
+description: Mach ein weißes Kreuz, das zu jeder Seite deines 3×3-Würfels passt: Gänseblümchen bauen, Blätter anpassen, nach unten drehen. Mit Bildern.
+
+# Ein weißes Kreuz, das auf jeder Seite passt
+
+> Bau zuerst ein Gänseblümchen: vier weiße Kanten um die gelbe Mitte. Dann dreh oben, bis die Seitenfarbe eines Blatts zur Mitte darunter passt, und dreh diese Seite zweimal. Mach das mit allen vier Blättern, und das weiße Kreuz passt auf jeder Seite.
+
+## So sieht ein fertiges Kreuz aus
+
+![Weißes Kreuz, dessen Kanten zu den Mitten der Seiten passen](cross)
+
+Ein weißes Plus reicht nicht. Jede Kante des Kreuzes hat eine zweite Farbe, und die muss zur Mitte ihrer Seite passen. Liegt die grün-weiße Kante an der roten Mitte, ist das Kreuz noch nicht gelöst, und die nächsten Ebenen passen nicht.
+
+## Schritt 1: Das Gänseblümchen
+
+![Gelbe Mitte mit vier weißen Kanten drumherum, wie ein Gänseblümchen](daisy)
+
+Halte den Würfel mit **Gelb oben**. Finde eine weiße Kante und schau, wo sie ist:
+
+- **In der mittleren Ebene:** Dreh die Seite, die sie mit Weiß nach oben hebt.
+- **Unten, Weiß nach unten:** Dreh ihre Seite zweimal.
+- **In der oberen oder unteren Ebene, Weiß zur Seite:** Dreh ihre Seite einmal. Jetzt ist sie in der mittleren Ebene, und du hebst sie von dort nach oben.
+
+Ist an der Stelle schon ein Blatt? Dreh **oben**, bis sie leer ist, und heb erst dann die Kante. Diese eine Regel schützt deine Blätter.
+
+## Schritt 2: Ein Blatt anpassen und nach unten drehen
+
+![Blatt vorne, dessen Seitenfarbe zur vorderen Mitte passt](petal)
+
+Schau auf die Seitenfarbe eines Blatts. Dreh oben, bis diese Farbe direkt über der Mitte mit derselben Farbe ist. Dreh jetzt diese Seite zweimal, zum Beispiel:
+
+`F2`
+
+Das Blatt ist nun auf der weißen Seite, gleich am richtigen Platz. Dreh oben, um das nächste anzupassen, und wiederhole es.
+
+## Schritt 3: Alle vier Seiten prüfen
+
+Geh einmal um den Würfel und schau auf jeder Seite die untere Kante an. Ihre Farbe sollte zur Mitte darüber passen, viermal. Dann dreh den Würfel um: Da ist dein weißes Kreuz.
+
+## Wenn etwas nicht passt
+
+- **Eine Kante hat die falsche Farbe:** Dreh ihre Seite zweimal, um sie nach oben zu holen. Bring sie über ihre eigene Mitte und dreh dort zweimal.
+- **Zwei Kanten sind vertauscht:** Hol beide nach oben und setz sie nacheinander wieder ein.
+- **Ein Blatt ist weg:** Du hast eine neue Kante an einen vollen Platz gehoben. Such die verlorene in der mittleren Ebene und heb sie noch mal.
+
+## Brauche ich das Gänseblümchen immer?
+
+Nein. Zum Lernen ist es der leichteste Weg, weil du jedes Blatt einzeln anpasst. Später kannst du die weißen Kanten direkt unten einsetzen, das braucht weniger Züge. Es ist einer der [drei Wege, schneller zu werden](get-faster).
+
+Kreuz fertig? Weiter geht es mit den weißen Ecken, Schritt 2 von [so löst du einen 3×3-Würfel](how-to-solve-a-3x3-cube).
+
+=== get-faster
+tag: Schneller werden
+card: Drei Wege, nach dem ersten Mal schneller zu werden
+title: 3×3-Würfel schneller lösen: 3 Tipps für Anfänger
+description: Deinen ersten 3×3-Würfel gelöst? Werde schneller ohne neue Algorithmen: langsamer drehen und vorausschauen, Finger nutzen, Kreuz unten bauen.
+
+# Drei Wege, nach dem ersten Mal schneller zu werden
+
+> Am schnellsten wirst du schneller, wenn du keine Pausen mehr machst: Dreh etwas langsamer und such schon den nächsten Stein, während deine Hände den aktuellen fertig machen. Nutze dann die Finger statt der Handgelenke und bau das weiße Kreuz direkt unten. Neue Algorithmen brauchst du dafür nicht.
+
+## 1. Dreh langsamer, aber ohne Pause
+
+Am Anfang geht die meiste Zeit fürs Schauen drauf, nicht fürs Drehen. Die Hände stehen still, während die Augen den nächsten Stein suchen.
+
+Dreh stattdessen ruhig und gleichmäßig. Sobald du den Rest einer Zugfolge auswendig kannst, schau weg und such die nächste weiße Ecke oder die nächste Kante ohne Gelb. Es fühlt sich langsam an, aber die Pausen verschwinden, und das siehst du auf der Uhr.
+
+## 2. Nutze deine Finger
+
+![Die Oberseite dreht sich, ihre vordere Reihe wandert nach links](U)
+
+Wenn du den Würfel für jeden Zug loslässt, verlierst du doppelt Zeit. Lass die Daumen vorne und die anderen Finger hinten und schieb die Oberseite mit der Fingerspitze:
+
+- `U`: Zieh die hintere rechte Ecke der Oberseite mit dem rechten Zeigefinger zu dir.
+- `U'`: Mach dasselbe mit dem linken Zeigefinger.
+- `R` und `R'`: Dreh das rechte Handgelenk, ohne loszulassen.
+
+Übe mit den Zügen, die du am häufigsten brauchst. Mach sie, bis sie sich wie eine einzige Bewegung anfühlen:
+
+`R U R' U'`
+
+## 3. Lass das Gänseblümchen weg
+
+![Weißes Kreuz, dessen Kanten zu den Mitten der Seiten passen](cross)
+
+Beim Gänseblümchen bewegst du jede weiße Kante zweimal: hoch und wieder runter. Wenn dir das leichtfällt, setz die Kanten direkt auf die weiße Seite. Halte **Weiß unten** und bring die Kanten nacheinander nach unten, in der richtigen Reihenfolge um die Mitte.
+
+Schau dir den Würfel vorher an und plane die ersten zwei Kanten. Mit der Zeit planst du alle vier vor dem ersten Zug.
+
+## Miss deine Zeit richtig
+
+Ein Glückstreffer sagt wenig aus. Stopp fünf Versuche, streich den besten und den schlechtesten und nimm den Durchschnitt der anderen drei. Mach das einmal pro Woche und schreib es auf.
+
+Arbeite immer nur an einer Sache. Wenn du alle drei zugleich probierst, fühlt sich eine Weile alles schlechter an.
+
+## Und danach?
+
+Wenn du ohne Pausen löst, ist der nächste große Schritt, eine weiße Ecke zusammen mit ihrer Kante der mittleren Ebene einzusetzen. Das heißt **F2L**, kurz für „first two layers“, und ersetzt die Schritte 2 und 3 der [Anfängermethode](how-to-solve-a-3x3-cube).

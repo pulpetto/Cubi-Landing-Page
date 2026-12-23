@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notazione del cubo 3×3: cosa vogliono dire R, U’ e F2</title>
+    <meta name="description" content="Cosa vogliono dire R, U', F2 e le altre lettere su un cubo 3×3? La notazione spiegata in cinque minuti, con disegni e una tabella." />
+    <link rel="canonical" href="https://trycubi.app/it/guides/cube-notation/" />
+    <link rel="alternate" hreflang="en" href="https://trycubi.app/guides/cube-notation/" />
+    <link rel="alternate" hreflang="de" href="https://trycubi.app/de/guides/cube-notation/" />
+    <link rel="alternate" hreflang="es" href="https://trycubi.app/es/guides/cube-notation/" />
+    <link rel="alternate" hreflang="fr" href="https://trycubi.app/fr/guides/cube-notation/" />
+    <link rel="alternate" hreflang="it" href="https://trycubi.app/it/guides/cube-notation/" />
+    <link rel="alternate" hreflang="pt" href="https://trycubi.app/pt/guides/cube-notation/" />
+    <link rel="alternate" hreflang="pl" href="https://trycubi.app/pl/guides/cube-notation/" />
+    <link rel="alternate" hreflang="ru" href="https://trycubi.app/ru/guides/cube-notation/" />
+    <link rel="alternate" hreflang="tr" href="https://trycubi.app/tr/guides/cube-notation/" />
+    <link rel="alternate" hreflang="ja" href="https://trycubi.app/ja/guides/cube-notation/" />
+    <link rel="alternate" hreflang="ko" href="https://trycubi.app/ko/guides/cube-notation/" />
+    <link rel="alternate" hreflang="zh" href="https://trycubi.app/zh/guides/cube-notation/" />
+    <link rel="alternate" hreflang="x-default" href="https://trycubi.app/guides/cube-notation/" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Cubi" />
+    <meta property="og:locale" content="it_IT" />
+    <meta property="og:url" content="https://trycubi.app/it/guides/cube-notation/" />
+    <meta property="og:title" content="Notazione del cubo 3×3: cosa vogliono dire R, U’ e F2" />
+    <meta property="og:description" content="Cosa vogliono dire R, U', F2 e le altre lettere su un cubo 3×3? La notazione spiegata in cinque minuti, con disegni e una tabella." />
+    <meta property="og:image" content="https://trycubi.app/assets/og-image.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://trycubi.app/it/guides/cube-notation/#article",
+      "headline": "Come leggere la notazione del cubo senza perdersi",
+      "description": "Cosa vogliono dire R, U', F2 e le altre lettere su un cubo 3×3? La notazione spiegata in cinque minuti, con disegni e una tabella.",
+      "url": "https://trycubi.app/it/guides/cube-notation/",
+      "mainEntityOfPage": "https://trycubi.app/it/guides/cube-notation/",
+      "image": "https://trycubi.app/assets/og-image.jpg",
+      "inLanguage": "it",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "author": {
+        "@id": "https://trycubi.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://trycubi.app/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Cubi",
+          "item": "https://trycubi.app/it/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Come leggere la notazione del cubo senza perdersi",
+          "item": "https://trycubi.app/it/guides/cube-notation/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://trycubi.app/#organization",
+      "name": "WIKTOR BARON LABS",
+      "url": "https://trycubi.app/",
+      "logo": "https://trycubi.app/assets/cubi_icon.png",
+      "email": "developer@breadlabs.app",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ul. Jana Heweliusza 11/811",
+        "postalCode": "80-890",
+        "addressLocality": "Gdańsk",
+        "addressCountry": "PL"
+      },
+      "sameAs": [
+        "https://apps.apple.com/app/id6828014930",
+        "https://play.google.com/store/apps/details?id=app.trycubi"
+      ]
+    }
+  ]
+}
+    </script>
+    <link rel="preload" href="/assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/landing.css" />
+    <link rel="stylesheet" href="/guide.css" />
+    <link id="dark-theme" rel="stylesheet" href="/dark.css" media="(prefers-color-scheme: dark)" />
+    <script src="/theme.js"></script>
+  </head>
+  <body>
+    <header class="wrapper">
+      <a class="brand" href="/it/" aria-label="Home di Cubi">
+        <img class="icon" src="/assets/cubi_icon.png" alt="" width="52" height="52" />Cubi
+      </a>
+      <div class="actions">
+        <button class="theme-toggle" aria-label="Modalità scura" aria-pressed="false" hidden>
+          <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M11 2.4A9.9 9.9 0 1 0 21.6 13 8.3 8.3 0 0 1 11 2.4Z"/>
+            <path d="M18 1.5Q18.6 5 22 6q-3.4.8-4 4.5Q17.3 6.8 14 6q3.3-1 4-4.5Z"/>
+          </svg>
+          <svg class="sun" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <circle cx="12" cy="12" r="5.6"/>
+            <path d="M12 1.5V4m0 16v2.5M1.5 12H4m16 0h2.5M4.6 4.6l1.8 1.8m11.2 11.2 1.8 1.8m0-14.8-1.8 1.8M6.4 17.6l-1.8 1.8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <a class="button" href="/it/#download">Scarica Cubi</a>
+      </div>
+    </header>
+
+    <main class="wrapper guide">
+      <a class="tag" href="/it/#guides">Guide al cubo</a>
+<h1>Come leggere la notazione del cubo senza perdersi</h1>
+<p class="updated">Aggiornato: <time datetime="2026-12-23">2026-12-23</time></p>
+<p class="answer">Ogni lettera indica una faccia del cubo: R destra, L sinistra, U in alto, D in basso, F davanti e B dietro. La lettera da sola gira quella faccia di un quarto di giro in senso orario, un apostrofo (R') la gira al contrario e un 2 (R2) la gira due volte.</p>
+<h2>Le sei lettere</h2>
+<p>Il senso orario è sempre <strong>come se guardassi quella faccia di fronte</strong>. Per le facce che vedi è facile:</p>
+<div class="pictures"><img src="/assets/guides/R.svg" alt="La faccia destra gira verso l’alto" width="250" height="260" /><img src="/assets/guides/U.svg" alt="La faccia in alto gira, la sua fila davanti va a sinistra" width="250" height="260" /><img src="/assets/guides/F.svg" alt="La faccia davanti gira a destra come un volante" width="250" height="260" /></div>
+<div class="table"><table>
+<thead><tr><th scope="col">Mossa</th><th scope="col">Faccia</th><th scope="col">Cosa vedi</th><th scope="col">Con l’apostrofo</th></tr></thead>
+<tbody>
+  <tr><th scope="row"><code>R</code></th><td>Destra</td><td>la sua parte davanti sale</td><td><code>R'</code> scende</td></tr>
+  <tr><th scope="row"><code>L</code></th><td>Sinistra</td><td>la sua parte davanti scende</td><td><code>L'</code> sale</td></tr>
+  <tr><th scope="row"><code>U</code></th><td>In alto</td><td>la fila davanti va a sinistra</td><td><code>U'</code> a destra</td></tr>
+  <tr><th scope="row"><code>D</code></th><td>In basso</td><td>la fila davanti va a destra</td><td><code>D'</code> a sinistra</td></tr>
+  <tr><th scope="row"><code>F</code></th><td>Davanti</td><td>gira a destra, come un volante</td><td><code>F'</code> a sinistra</td></tr>
+  <tr><th scope="row"><code>B</code></th><td>Dietro</td><td>la sua fila in alto va a sinistra</td><td><code>B'</code> a destra</td></tr>
+</tbody>
+</table></div>
+<h2>Perché L e D sembrano al contrario</h2>
+<p><code>R</code> sale, ma <code>L</code> scende. Entrambe vanno in senso orario. Immagina di girare intorno al cubo e guardare la faccia sinistra: da lì, il senso orario porta giù il suo bordo davanti. Vale lo stesso per <code>D</code>, che dovresti guardare da sotto, e per <code>B</code>, da dietro.</p>
+<p>Non serve pensarci ogni volta. Impara la tabella girando, e le mani se la ricorderanno presto.</p>
+<h2>Prova: quattro mosse</h2>
+<p>Prendi un cubo risolto e fai questo lentamente:</p>
+<p class="moves" translate="no"><code><b>R</b> <b>U</b> <b>R'</b> <b>U'</b></code></p>
+<p>Destra su, in alto a sinistra, destra giù, in alto a destra. Fai le quattro mosse <strong>sei volte</strong> in tutto e il cubo è di nuovo risolto. Se non lo è, una mossa è andata nella direzione sbagliata. Risolvilo e riprova.</p>
+<h2>Tre errori da evitare</h2>
+<ul>
+  <li><strong>Girare il cubo tra le mani.</strong> Scegli una faccia davanti e tienila fino alla fine della sequenza.</li>
+  <li><strong>Confondere l’apostrofo e il 2.</strong> L’apostrofo cambia la direzione. Il 2 è mezzo giro, e lì la direzione non conta.</li>
+  <li><strong>Avere fretta.</strong> All’inizio di’ le lettere ad alta voce. La velocità arriva da sola.</li>
+</ul>
+<h2>Altre lettere che puoi trovare</h2>
+<ul>
+  <li><code>x</code>, <code>y</code> e <code>z</code> girano il <strong>cubo intero</strong>. <code>y</code> lo gira nella stessa direzione di <code>U</code>.</li>
+  <li><code>M</code> gira la fetta tra sinistra e destra, nella stessa direzione di <code>L</code>.</li>
+  <li>Le lettere minuscole, come <code>r</code>, oppure <code>Rw</code>, girano due strati insieme.</li>
+</ul>
+<p>Per il tuo primo cubo non ti serve niente di tutto questo. Vuoi usare le lettere? Ecco <a href="/it/guides/how-to-solve-a-3x3-cube/">come risolvere un cubo 3×3</a>.</p>
+      <aside class="cta">
+        <img src="/assets/cubi-solved.svg" alt="" width="640" height="560" loading="lazy" />
+        <div>
+          <h2>Preferisci imparare girando?</h2>
+          <p>Cubi insegna questo metodo su un cubo 3D, due minuti alla volta, e annulla le mosse sbagliate. La prima lezione è gratis.</p>
+          <a class="button" href="/it/#download">Scarica Cubi</a>
+        </div>
+      </aside>
+      <h2 class="next">Continua a leggere</h2>
+      <div class="articles">
+          <article>
+            <img src="/assets/first-solve.svg" loading="lazy" alt="" width="360" height="180" />
+            <div>
+              <span class="tag">Inizia da qui</span>
+              <h3><a href="/it/guides/how-to-solve-a-3x3-cube/">Come risolvere un cubo 3×3 per la prima volta</a></h3>
+            </div>
+          </article>
+          <article>
+            <img src="/assets/cross.svg" loading="lazy" alt="" width="360" height="180" />
+            <div>
+              <span class="tag">Primo strato</span>
+              <h3><a href="/it/guides/white-cross/">Come fare una croce bianca che combacia su ogni faccia</a></h3>
+            </div>
+          </article>
+          <article>
+            <img src="/assets/practice.svg" loading="lazy" alt="" width="360" height="180" />
+            <div>
+              <span class="tag">Più veloce</span>
+              <h3><a href="/it/guides/get-faster/">Tre modi per andare più veloce dopo il tuo primo cubo</a></h3>
+            </div>
+          </article>
+      </div>
+    </main>
+    <footer class="wrapper">
+      <a class="brand" href="/it/"><img class="icon" src="/assets/cubi_icon.png" width="38" height="38" alt="" />Cubi</a>
+      <a href="/it/pricing/">Prezzi</a>
+      <a href="/refunds/">Rimborsi</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Condizioni d’uso</a>
+      <span>© 2026 Wiktor Baron</span>
+      <nav class="languages" aria-label="Lingue"><a href="/guides/cube-notation/" hreflang="en" lang="en">English</a> <a href="/de/guides/cube-notation/" hreflang="de" lang="de">Deutsch</a> <a href="/es/guides/cube-notation/" hreflang="es" lang="es">Español</a> <a href="/fr/guides/cube-notation/" hreflang="fr" lang="fr">Français</a> <b lang="it">Italiano</b> <a href="/pt/guides/cube-notation/" hreflang="pt" lang="pt">Português</a> <a href="/pl/guides/cube-notation/" hreflang="pl" lang="pl">Polski</a> <a href="/ru/guides/cube-notation/" hreflang="ru" lang="ru">Русский</a> <a href="/tr/guides/cube-notation/" hreflang="tr" lang="tr">Türkçe</a> <a href="/ja/guides/cube-notation/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/guides/cube-notation/" hreflang="ko" lang="ko">한국어</a> <a href="/zh/guides/cube-notation/" hreflang="zh" lang="zh">简体中文</a></nav>
+      <small>Rubik’s Cube è un marchio del suo proprietario. Cubi non è collegata a esso.</small>
+    </footer>
+  </body>
+</html>

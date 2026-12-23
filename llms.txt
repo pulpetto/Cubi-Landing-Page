@@ -1,0 +1,28 @@
+# Cubi
+
+> Learn to solve a 3×3 cube on your own, one 2-minute lesson at a time. Try your first lesson free with Cubi. Yes. Cubi teaches a beginner’s method that works on every standard 3×3, including the Rubik’s Cube. Cubi is an independent app and isn’t affiliated with or endorsed by the makers of the Rubik’s Cube.
+
+- [App Store](https://apps.apple.com/app/id6828014930)
+- [Google Play](https://play.google.com/store/apps/details?id=app.trycubi)
+- [Pricing](https://trycubi.app/pricing/): What Cubi Pro costs: a yearly plan with a 3-day free trial, or a one-time lifetime purchase.
+
+## Guides
+
+- [How to solve a 3×3 cube for the first time](https://trycubi.app/guides/how-to-solve-a-3x3-cube/): Solve a 3×3 Rubik’s Cube in 7 steps with the beginner’s method: white cross, corners, middle layer and the yellow side. Every move, with pictures.
+- [How to read cube notation without getting lost](https://trycubi.app/guides/cube-notation/): What do R, U', F2 and the other letters mean on a 3×3 cube? Cube notation explained in five minutes, with pictures and a table of every move.
+- [How to build a white cross that lines up on every side](https://trycubi.app/guides/white-cross/): Make a white cross that matches every side of your 3×3 cube. Start with a daisy, line up each petal and flip it down. With pictures and fixes.
+- [Three ways to get faster after your first solve](https://trycubi.app/guides/get-faster/): Solved your first 3×3 cube? Get faster without new algorithms: turn slower and look ahead, use your fingers, and build the cross on the bottom.
+
+## Other languages
+
+- [Deutsch](https://trycubi.app/de/)
+- [Español](https://trycubi.app/es/)
+- [Français](https://trycubi.app/fr/)
+- [Italiano](https://trycubi.app/it/)
+- [Português](https://trycubi.app/pt/)
+- [Polski](https://trycubi.app/pl/)
+- [Русский](https://trycubi.app/ru/)
+- [Türkçe](https://trycubi.app/tr/)
+- [日本語](https://trycubi.app/ja/)
+- [한국어](https://trycubi.app/ko/)
+- [简体中文](https://trycubi.app/zh/)

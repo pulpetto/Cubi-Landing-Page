@@ -1,0 +1,397 @@
+# Words of the site in English. `id: text` for the home, pricing and shared words, then one
+# section per guide. Other languages have the same ids, blocks, moves and pictures.
+name: English
+locale: en_US
+title: Cubi – Learn to Solve a 3×3 Cube, Step by Step
+description: Learn to solve a 3×3 puzzle cube like the Rubik's Cube on your own, one 2-minute lesson at a time. Your first lesson is free. No account needed, no ads.
+og_description: Go from guessing to solving a 3×3 cube on your own. Try your first 2-minute lesson free with Cubi.
+og_alt: Cubi the chameleon holding a solved 3×3 beside the words “Solve your first cube.”
+app_description: Learn to solve a 3×3 cube on your own, one 2-minute lesson at a time. Try your first lesson free with Cubi.
+nav_home: Cubi home
+nav_toggle: Toggle navigation
+nav_main: Main
+nav_how: How it works
+nav_guides: Cube guides
+nav_faq: FAQ
+dark: Dark mode
+get: Get Cubi
+hero: Solve your <span>first cube.</span>
+hero_text: Go from guessing to solving a 3×3 on your own, two minutes at a time.
+apple: <small>Download on the</small>App Store
+google: <small>GET IT ON</small>Google Play
+perk_free: First lesson free
+perk_ads: No ads
+perk_account: No account needed
+mascot_alt: Cubi the chameleon celebrating with a solved 3×3 cube
+try_title: You’re one turn away.
+try_text: Go on, finish this one.
+try_done: That’s the feeling.
+try_done_text: Now imagine getting here from any scramble, on your own.
+try_more: Teach me the rest
+try_turn: Make the last turn
+try_again: Do it again
+try_alt: A 3×3 cube with its top layer one turn from solved
+try_alt_done: A solved 3×3 cube
+scene_title: “Wait, you can do that?”
+scene_text: Someone hands you a scrambled cube. You hand it back solved.
+scene_alt: A smiling cube solver holds up a finished 3×3 while a friend grabs their head in disbelief.
+how_title: From scrambled to solved
+how_text: About two weeks at 10 minutes a day, on Cubi’s plan.
+step1_alt: Cube with a white cross on top
+step1: You know where to start
+step1_text: Any mess has a way in. Find four white edges and make a cross.
+step2_alt: Cube with the whole white side solved
+step2: You finish a whole side
+step2_text: Your first big win, and you know exactly how you got there.
+step3_alt: Cube with the bottom two layers solved
+step3: You stop undoing your own work
+step3_text: Two layers done. You can move one piece and keep the rest in place.
+step4_alt: Solved cube
+step4: You solve it yourself
+step4_text: Start to finish, with no video to pause. Mix it up and do it again.
+inside_title: Gave up on a cube before? <br />This time you’ll finish.
+inside_label: What learning with Cubi feels like
+screen1: You always have a next turn
+screen1_text: When you’re stuck, ask for a hint and Cubi shows you the way.
+screen1_alt: A lesson where Cubi explains how to finish the white layer.
+screen2: Two minutes gets you further
+screen2_text: Waiting for the bus is enough time for a lesson.
+screen2_alt: The lesson path, partway through the white corners stage.
+screen3: You’ll want to come back tomorrow
+screen3_text: Practice a little each day and watch your streak grow.
+screen3_alt: A 12 day streak in Cubi.
+guides_text: Short, free reads for when a cube has you stumped.
+faq_title: Before you start
+faq_more: Something else on your mind? <a href="mailto:developer@breadlabs.app">Email Cubi support</a>
+q_cube: Do I need a real cube?
+a_cube: No. You can learn every move on the 3D cube in the app. If you have a 3×3 at home, you can follow along with it too.
+q_rubik: Does it work with a Rubik’s Cube?
+a_rubik: Yes. Cubi teaches a beginner’s method that works on every standard 3×3, including the Rubik’s Cube. Cubi is an independent app and isn’t affiliated with or endorsed by the makers of the Rubik’s Cube.
+q_free: Is Cubi free?
+a_free: Your first lesson is free. Cubi Pro unlocks the full course and practice. Choose a yearly subscription or a one-time lifetime purchase. <a href="{pricing}">See prices</a>
+q_saved: Where is my progress saved?
+a_saved: On your device.
+a_saved_web: On your device. To use Cubi on your phone and your computer, sign in with Google or Apple in Settings, and your progress and Cubi Pro follow you. An account is optional.
+q_restore: How do I restore Cubi Pro on a new device?
+a_restore: Open Cubi, tap the gear on the Progress tab to open Settings, choose <strong>Upgrade to Cubi Pro</strong> and tap <strong>Restore purchases</strong>. Use the same Apple Account or Google account you bought Cubi Pro with. If you saved Cubi Pro to an account, or bought it on the web, just sign in.
+q_cancel: How do I cancel my subscription?
+a_cancel: Subscriptions are managed by the store you bought them from. On iPhone, open <a href="https://support.apple.com/118428">Settings → your name → Subscriptions</a>. On Android, open <a href="https://support.google.com/googleplay/answer/7018481">Google Play → Payments &amp; subscriptions → Subscriptions</a>. If you bought it on the web, open Settings in Cubi and choose <strong>Manage subscription</strong>. Deleting the app does not cancel a subscription.
+q_refund: Can I get a refund?
+a_refund: Payments are handled by Apple or Google, so refunds follow their policies. You can request one through <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> or <a href="https://support.google.com/googleplay/answer/2479637">Google Play’s refund page</a>. For purchases on the web, which Paddle handles, use <a href="https://paddle.net">paddle.net</a> or email us. See our <a href="/refunds/">Refund Policy</a>.
+end_title: Your first solve starts with one turn.
+end_text: Try your first lesson free. All you need is your phone.
+end_text_web: Try your first lesson free. All you need is your phone, or <a href="https://app.trycubi.app">your computer</a>.
+web: On a computer? <a href="https://app.trycubi.app">Learn in your browser</a>
+qr_alt: QR code to open trycubi.app on your phone
+qr: Scan with your phone
+get_close: Close download options
+get_text: Try your first lesson free.
+pricing: Pricing
+refunds: Refund Policy
+privacy: Privacy Policy
+terms: Terms of Use
+languages: Languages
+trademark: Rubik’s Cube is a trademark of its owner. Cubi isn’t affiliated with it.
+back: ← Back
+home: Home
+p_description: What Cubi Pro costs: a yearly plan with a 3-day free trial, or a one-time lifetime purchase.
+p_intro: Your first lesson is free. Cubi Pro unlocks everything else, and you choose how to pay.
+p_yearly: Yearly
+p_yearly_price: $49.99 <small>a year</small>
+p_yearly_text: Starts with a 3-day free trial for new subscribers, then renews every year until you cancel.
+p_lifetime: Lifetime
+p_lifetime_price: $99.99 <small>once</small>
+p_lifetime_text: One payment and no subscription. Nothing to renew or cancel.
+p_includes: What Cubi Pro includes
+p_includes_text: Both plans include the same things:
+p_item1: The full course, from your first turn to a full solve
+p_item2: The whole beginner’s method, layer by layer
+p_item3: Practice on a 3D cube, with hints
+p_item4: A personal plan at your own pace
+p_item5: No ads
+p_digital: Cubi Pro is digital and unlocks right after you pay or start the trial. Nothing is shipped, and you don’t need a cube of your own.
+p_countries: Prices in other countries
+p_countries_text: The prices above are for the United States, where sales tax may be added. Other countries have their own prices, for example:
+p_country: Country
+p_rows: United Kingdom | £49.99 | £99.99 || Germany, France | €54.99 | €99.99
+p_countries_more: You always see the exact price for your country before you pay. Prices can differ slightly between the App Store, Google Play and the web, and we sometimes offer a discount in the app.
+p_trial: Trial, renewal and cancelling
+p_trial_text: The free trial needs a payment method. You pay nothing if you cancel before it ends; otherwise you are charged for the first year. After that, the subscription renews each year. You can cancel at any time and keep Cubi Pro until the end of the period you paid for.
+p_web: <strong>Bought on the web:</strong> in Cubi, open Settings → Manage subscription, or go to <a href="https://paddle.net">paddle.net</a>.
+p_ios: <strong>Bought on iPhone or iPad:</strong> open Settings → your name → Subscriptions.
+p_android: <strong>Bought on Android:</strong> open Google Play → Payments &amp; subscriptions → Subscriptions.
+p_24h: Apple and Google ask you to cancel at least 24 hours before the trial or period ends.
+p_payments: Payments and refunds
+p_payments_text: Web orders are processed by our online reseller Paddle.com, the merchant of record. Purchases in the mobile apps are processed by Apple or Google. See our <a href="/refunds/">Refund Policy</a> and <a href="/terms/">Terms of Use</a>.
+p_questions: Questions? Email <a href="mailto:developer@breadlabs.app">developer@breadlabs.app</a>.
+g_updated: Updated
+g_next: Read next
+g_cta: Rather learn it by turning?
+g_cta_text: Cubi teaches this method on a 3D cube, two minutes at a time, and undoes your wrong turns. Your first lesson is free.
+
+=== how-to-solve-a-3x3-cube
+tag: Start here
+card: How to solve a 3×3 cube for the first time
+card_text: The whole beginner’s method in one place, from the first white edge to the last twist.
+title: How to Solve a Rubik’s Cube: 3×3 Guide for Beginners
+description: Solve a 3×3 Rubik’s Cube in 7 steps with the beginner’s method: white cross, corners, middle layer and the yellow side. Every move, with pictures.
+
+# How to solve a 3×3 cube for the first time
+
+> To solve a 3×3 cube, build it layer by layer: make a white cross, add the white corners, fill in the middle layer, then finish the yellow side. That’s seven steps and seven short move sequences. This beginner’s method works on any standard 3×3, including the Rubik’s Cube.
+
+## Before you start
+
+- **Centers** have one color and never move around each other. The white center marks the white side, the green center the green side.
+- **Edges** have two colors and **corners** have three. Each one has exactly one home.
+- Moves are written with letters: `R` turns the right side clockwise, `R'` turns it back and `U2` turns the top twice. New to this? Read [how cube notation works](cube-notation) first.
+
+Hold the cube with **yellow on top** and **green in front** for all seven steps. Our pictures use the standard colors, with white opposite yellow. If a step tells you to turn the whole cube, keep yellow on top.
+
+## Step 1: Make the white cross
+
+![Yellow center with four white edges around it, like a daisy](daisy)
+
+Put the four white edges around the yellow center first, like the petals of a daisy. Then take one petal at a time: turn the top until its side color meets the center of the same color, and turn that side twice. The petal lands on the bottom, next to the white center.
+
+Do this four times and you have a white cross that matches every side. Stuck? See [the white cross, step by step](white-cross).
+
+## Step 2: Add the white corners
+
+![White corner in the top layer, right above its home](corner)
+
+Find a white corner in the top layer. Turn the top until the corner sits between the two sides that share its other colors, then hold it at the **front right**. Repeat this until the corner drops in with white facing down:
+
+`R U R' U'`
+
+It takes one, three or five rounds. If a white corner is stuck in the bottom layer the wrong way, hold it at the front right and do the moves once to pop it out.
+
+## Step 3: Fill in the middle layer
+
+![Edge in the top layer lined up with the front center](middle)
+
+Find an edge in the top layer **without yellow**. Turn the top until its front color matches the center below it. Now look at its color on top.
+
+If that color matches the **right** side:
+
+`U R U' R' U' F' U F`
+
+If it matches the **left** side:
+
+`U' L' U L U F U' F'`
+
+If an edge sits in the middle layer the wrong way round, put any other edge in its place. That brings it back to the top.
+
+## Step 4: Make the yellow cross
+
+![Yellow line across the top, from left to right](line)
+
+Look only at the yellow edges on top. You’ll see a dot, an L, a line or a finished cross. The moves are always the same:
+
+`F R U R' U' F'`
+
+- **Line:** hold it from left to right and do the moves once.
+- **L:** hold it so it points to the back and the left. Do the moves twice.
+- **Dot:** do the moves once to get an L, hold the L to the back and the left, then do them twice more.
+
+## Step 5: Match the yellow edges
+
+![Yellow cross with the back and right edges matching their sides](edges)
+
+Turn the top until at least two edges of the cross match the centers of their sides. If all four match, go to step 6.
+
+If the two matching edges are neighbors, hold them at the **back** and the **right**:
+
+`R U R' U R U2 R' U`
+
+If they are opposite each other, do the moves once from any side. Then turn the top again and you’ll find two neighbors.
+
+## Step 6: Bring the yellow corners home
+
+![Yellow cross with one corner already in its place at the front right](corners)
+
+A corner is home when its three colors match the three sides around it, even if it is twisted. Hold a corner that is home at the **front right** and do this until all four are home:
+
+`U R U' L' U R' U' L`
+
+It takes one or two rounds. If no corner is home, do the moves once from any side, then look again.
+
+## Step 7: Twist the last corners
+
+![Cube solved except for two twisted yellow corners](twist)
+
+Hold a twisted corner at the **front right**. Repeat this until its yellow side is on top:
+
+`R' D' R D`
+
+It takes two or four rounds. Then turn **only the top** to bring the next twisted corner to the front right, and do the same. The lower layers look broken in between. That’s normal: they come back with the last corner. Turn the top to line everything up, and your cube is solved.
+
+## Common questions
+
+### How long does it take to learn?
+
+On Cubi’s plan, it takes about two weeks at 10 minutes a day. Knowing the steps by heart is what takes practice, not understanding them.
+
+### Do I have to memorize a lot?
+
+No. There are seven sequences, and the first one, `R U R' U'`, is also part of the one for the yellow cross.
+
+### Can every cube be solved?
+
+Every cube that was mixed up by turning can be solved. If a piece was taken out and put back differently, or a corner was twisted by force, you may get stuck in the last steps. Take the cube apart and put it back together solved.
+
+=== cube-notation
+tag: Basics
+card: How to read cube notation without getting lost
+title: Cube Notation Explained: What R, U’ and F2 Mean
+description: What do R, U', F2 and the other letters mean on a 3×3 cube? Cube notation explained in five minutes, with pictures and a table of every move.
+
+# How to read cube notation without getting lost
+
+> Each letter names one side of the cube: R right, L left, U up, D down, F front and B back. A letter on its own turns that side a quarter turn clockwise, a dash (R') turns it counterclockwise, and a 2 (R2) turns it twice.
+
+## The six letters
+
+Clockwise always means **as if you were looking straight at that side**. For the sides you can see, that’s easy:
+
+![The right side turning up](R)
+![The top turning, its front row moving to the left](U)
+![The front turning like a steering wheel to the right](F)
+
+| Move | Side | What you see | With a dash |
+| `R` | Right | the front of it goes up | `R'` goes down |
+| `L` | Left | the front of it goes down | `L'` goes up |
+| `U` | Top | the front row goes left | `U'` goes right |
+| `D` | Bottom | the front row goes right | `D'` goes left |
+| `F` | Front | turns right, like a steering wheel | `F'` turns left |
+| `B` | Back | its top row goes left | `B'` goes right |
+
+## Why L and D feel backwards
+
+`R` goes up, but `L` goes down. Both are clockwise. Imagine walking around the cube and looking at the left side: from there, clockwise moves its front edge down. The same goes for `D`, which you’d have to look at from below, and for `B`, from behind.
+
+You don’t need to work that out every time. Learn the table by turning, and your hands will soon remember.
+
+## Try it: four moves
+
+Take a solved cube and do this slowly:
+
+`R U R' U'`
+
+Right up, top to the left, right down, top to the right. Do the four moves **six times** in total and the cube is solved again. If it isn’t, one turn went the wrong way, so solve or reset it and try once more.
+
+## Three mistakes to avoid
+
+- **Turning the cube in your hands.** Pick a front and keep it there until the sequence ends.
+- **Mixing up the dash and the 2.** A dash changes the direction. A 2 means half a turn, and there the direction doesn’t matter.
+- **Rushing.** Say the letters out loud at first. Speed comes on its own.
+
+## Other letters you may see
+
+- `x`, `y` and `z` turn the **whole cube**. `y` turns it the same way as `U`.
+- `M` turns the slice between left and right, the same way as `L`.
+- Small letters, such as `r`, or `Rw`, turn two layers at once.
+
+You don’t need any of these for your first solve. Ready to use the letters? Here’s [how to solve a 3×3 cube](how-to-solve-a-3x3-cube).
+
+=== white-cross
+tag: First layer
+card: How to build a white cross that lines up on every side
+title: How to Make the White Cross on a 3×3 Cube
+description: Make a white cross that matches every side of your 3×3 cube. Start with a daisy, line up each petal and flip it down. With pictures and fixes.
+
+# How to build a white cross that lines up on every side
+
+> Build a daisy first: four white edges around the yellow center. Then turn the top until a petal’s side color matches the center below it, and turn that side twice. Do this for all four petals and the white cross lines up on every side.
+
+## What a finished cross looks like
+
+![White cross whose edges match the side centers](cross)
+
+A white plus sign isn’t enough. Each edge of the cross has a second color, and it has to match the center of its side. If the green and white edge sits next to the red center, the cross isn’t solved yet, and the next layers won’t fit.
+
+## Step 1: Grow the daisy
+
+![Yellow center with four white edges around it, like a daisy](daisy)
+
+Hold the cube with **yellow on top**. Find a white edge and check where it is:
+
+- **In the middle layer:** turn the side that lifts it to the top, with white facing up.
+- **On the bottom, white facing down:** turn its side twice.
+- **In the top or bottom layer, white facing sideways:** turn its side once. Now it’s in the middle layer, so lift it from there.
+
+Is there already a petal in the place you’re about to fill? Turn the **top** until that place is empty, then lift the edge. That’s the one rule that keeps your petals safe.
+
+## Step 2: Match a petal and flip it down
+
+![Petal at the front whose side color matches the front center](petal)
+
+Look at the side color of one petal. Turn the top until that color is right above the center of the same color. Now turn that side twice, for example:
+
+`F2`
+
+The petal is on the white side now, already in the right place. Turn the top to match the next petal and repeat.
+
+## Step 3: Check all four sides
+
+Go around the cube and look at the bottom edge of every side. Its color should match the center above it, four times. Then turn the cube over: there’s your white cross.
+
+## If something doesn’t line up
+
+- **An edge has the wrong color:** turn its side twice to bring it back up. Match it with its own center and turn that side twice.
+- **Two edges are swapped:** bring both back up, then put them down one by one.
+- **A petal disappeared:** you lifted a new one into a full place. Look for the lost edge in the middle layer and lift it again.
+
+## Do I always need the daisy?
+
+No. The daisy is the easiest way to learn, because every petal can be matched on its own. Later you can put the white edges straight on the bottom, which takes fewer turns. That’s one of the [three ways to get faster](get-faster).
+
+Cross done? Next come the white corners, step 2 of [how to solve a 3×3 cube](how-to-solve-a-3x3-cube).
+
+=== get-faster
+tag: Get faster
+card: Three ways to get faster after your first solve
+title: How to Solve a 3×3 Cube Faster: 3 Tips for Beginners
+description: Solved your first 3×3 cube? Get faster without new algorithms: turn slower and look ahead, use your fingers, and build the cross on the bottom.
+
+# Three ways to get faster after your first solve
+
+> The quickest way to get faster is to stop pausing: turn a little slower and look for the next piece while your hands finish the current one. Then use your fingers instead of your wrists, and build the white cross straight on the bottom. You don’t need new algorithms for any of this.
+
+## 1. Turn slower, but don’t stop
+
+Most of a beginner’s time goes into looking, not turning. Your hands stop while your eyes search for the next piece.
+
+Turn at a calm, even pace instead. As soon as you know the rest of a sequence by heart, look away from it and find the next white corner or the next edge without yellow. It feels slow, but the pauses disappear, and the clock shows it.
+
+## 2. Use your fingers
+
+![The top turning, its front row moving to the left](U)
+
+If you let go of the cube for every turn, you lose time twice. Keep your thumbs on the front, your other fingers on the back, and push the top with a fingertip:
+
+- `U`: pull the back right corner of the top toward you with your right index finger.
+- `U'`: do the same with your left index finger.
+- `R` and `R'`: turn your right wrist, without letting go.
+
+Practice on the moves you use most. Do them until they feel like one motion:
+
+`R U R' U'`
+
+## 3. Skip the daisy
+
+![White cross whose edges match the side centers](cross)
+
+The daisy moves every white edge twice: up, then down. Once it feels easy, put the edges straight on the white side. Hold **white on the bottom** and bring the edges down one by one, in the right order around the center.
+
+Before you start, look at the cube and plan your first two edges. With time, you’ll plan all four before the first turn.
+
+## Measure it the right way
+
+One lucky solve doesn’t say much. Time five solves, drop the best and the worst, and take the average of the other three. Do this once a week and write it down.
+
+Work on one thing at a time. If you try all three at once, everything feels worse for a while.
+
+## What comes after that?
+
+When you solve without pauses, the next big step is to put a white corner and its middle edge in together. It’s called **F2L**, short for “first two layers”, and it replaces steps 2 and 3 of the [beginner’s method](how-to-solve-a-3x3-cube).
