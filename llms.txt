@@ -13,6 +13,10 @@
 - [Cubi compared with videos, guides and solvers](https://trycubi.app/compare/): Should you learn a 3×3 cube with an app, a video, a written guide or a cube solver? A short, honest comparison of what each one does best.
 - [Best apps to learn the 3×3 cube](https://trycubi.app/best-apps-to-learn-a-3x3-cube/): Which app should you use to learn a 3×3 Rubik’s Cube? Six apps compared by who they suit, what they cost and what they don’t do. Written by the makers of Cubi.
 
+## Free tool
+
+- [Free cube solver for beginners](https://trycubi.app/cube-solver/): Stuck on a 3×3 Rubik’s Cube? Enter your colors and this free solver finds the step you’re on, then shows every turn and why you make it. No sign-up.
+
 ## Guides
 
 - [How to solve a 3×3 cube for the first time](https://trycubi.app/guides/how-to-solve-a-3x3-cube/): Solve a 3×3 Rubik’s Cube in 7 steps with the beginner’s method: white cross, corners, middle layer and the yellow side. Every move, with pictures.

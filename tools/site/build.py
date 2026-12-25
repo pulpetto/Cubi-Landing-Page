@@ -36,7 +36,9 @@ CARDS = {
 # Short pages about the app, and their names in the FAQ links. They are written like guides.
 ABOUT = {"what": "what-is-cubi", "who": "who-is-cubi-for", "compare": "compare"}
 # Pages about the app that are only in English.
-ENGLISH = ["best-apps-to-learn-a-3x3-cube"]
+ENGLISH = ["best-apps-to-learn-a-3x3-cube", "cube-solver"]
+# The page with the free tool. `{{tool}}` in its text is solver.html.
+TOOL = "cube-solver"
 
 # Cube pictures. Yellow is on top and green in front, as in the app, except for the cross.
 LAYER1 = "D DF DR DB DL DFR DFL DBR DBL F R B L"
@@ -126,6 +128,8 @@ def render(blocks, words):
                 for alt, name in re.findall(r"!\[(.+?)\]\((\w+)\)", block)
             ]
             out.append(images[0] if len(images) == 1 else f'<div class="pictures">{"".join(images)}</div>')
+        elif block == "{{tool}}":
+            out.append((HERE / "solver.html").read_text().strip())
         elif level := re.match(r"(#+) (.+)", block):
             n = len(level[1])
             out.append(f"<h{n}>{level[2]}</h{n}>")
@@ -272,6 +276,8 @@ def build(words, built):
     values = common("")
     values |= {
         "cards": cards(words, list(CARDS)),
+        # Only in English for now
+        "solver_link": f'\n          <p>{inline(words["guides"][TOOL]["home"], lang)}</p>' if lang == "en" else "",
         "faq": "\n".join(
             f"        <details>\n          <summary>{words[f'q_{key}']}</summary>\n          <p>{answers[key]}</p>\n        </details>"
             for key in FAQ
@@ -396,6 +402,21 @@ def build(words, built):
             graph.append(questions(faq, url))
         if about:
             graph.append(app(words, SITE + path(lang)))
+        if slug == TOOL:
+            values["fonts"] += '\n    <link rel="stylesheet" href="/solver.css" />'
+            graph.append({
+                "@type": "WebApplication",
+                "@id": f"{url}#tool",
+                "name": guide["card"],
+                "description": guide["description"],
+                "url": url,
+                "applicationCategory": "EducationalApplication",
+                "operatingSystem": "Any",
+                "browserRequirements": "Requires JavaScript",
+                "isAccessibleForFree": True,
+                "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+                "publisher": {"@id": f"{SITE}/#organization"},
+            })
         values |= {
             "content": content,
             "jsonld": script(graph),
@@ -481,7 +502,11 @@ listed = lambda slugs: "\n".join(
 
 ## About Cubi
 
-{listed([*ABOUT.values(), *ENGLISH])}
+{listed([*ABOUT.values(), *(slug for slug in ENGLISH if slug != TOOL)])}
+
+## Free tool
+
+{listed([TOOL])}
 
 ## Guides
 

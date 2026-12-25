@@ -13,5 +13,8 @@ the HTML. The build stops if a language is missing a text, a step, a move or a l
 - Privacy, terms and refunds are only in English and are edited by hand.
 - Pages listed in `ENGLISH` in `build.py` are only in `en.txt`. The best-apps page has prices and
   ratings of other apps with the date they were checked, so check them again now and then.
+- The cube solver is a guide in `en.txt` with `{{tool}}` in it, which is `solver.html`. The logic is in
+  `solver.js`, the page and its words in `solver-page.js`. After changing the logic, run
+  `tools/site/test_solver.js` (how is written at its top).
 - After publishing, `python3 tools/indexnow.py` tells Bing and others what changed. It uses the
   key file in the root of the site.

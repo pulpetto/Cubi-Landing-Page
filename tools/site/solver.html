@@ -1,0 +1,40 @@
+<section class="solver" aria-label="Cube solver">
+<noscript><p class="problem">The solver needs JavaScript. Without it, follow <a href="/guides/how-to-solve-a-3x3-cube/">the step-by-step guide</a>.</p></noscript>
+<div class="enter" hidden>
+  <h2>Enter your colors</h2>
+  <p class="hold" aria-live="polite"></p>
+  <div class="paint">
+    <div class="face"><i></i><i></i><i></i><i></i><div class="cells" role="group"></div></div>
+    <div class="side">
+      <div class="colors" role="group" aria-label="Color for the marked square"></div>
+      <div class="more"><button type="button" class="undo">Undo</button> <button type="button" class="clear">Start over</button></div>
+    </div>
+  </div>
+  <div class="problem" role="alert" hidden></div>
+  <button type="button" class="button start" hidden>Show my first turn</button>
+  <div class="net" role="group" aria-label="Sides of your cube"></div>
+  <p class="example">No cube at hand? <button type="button">Try a mixed-up one</button></p>
+</div>
+<div class="solve" hidden>
+  <ol class="progress" aria-label="The seven steps"></ol>
+  <h2 tabindex="-1"></h2>
+  <div class="turning">
+    <svg viewBox="-125 -130 250 260" role="img" aria-label="How your cube should look now"></svg>
+    <div>
+      <p class="why"></p>
+      <p class="moves" translate="no"></p>
+      <p class="now" aria-live="polite"></p>
+      <div class="buttons"><button type="button" class="backward" aria-label="Previous turn">Back</button> <button type="button" class="button forward"></button></div>
+      <p class="count"></p>
+    </div>
+  </div>
+  <div class="finished" hidden>
+    <a class="button" href="/#download">Get Cubi</a>
+    <button type="button" class="again">Solve another cube</button>
+  </div>
+  <p class="fix"><button type="button">My cube looks different</button></p>
+</div>
+</section>
+<script src="/cube.js" defer></script>
+<script src="/solver.js" defer></script>
+<script src="/solver-page.js" defer></script>
