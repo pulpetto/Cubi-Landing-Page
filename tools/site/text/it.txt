@@ -61,6 +61,12 @@ screen3_alt: Una serie di 12 giorni in Cubi.
 guides_text: Letture brevi e gratuite per quando un cubo ti mette in crisi.
 faq_title: Prima di iniziare
 faq_more: Hai un’altra domanda? <a href="mailto:developer@breadlabs.app">Scrivi a Cubi</a>
+q_what: Che cos’è Cubi?
+a_what: Cubi è un’app per iPhone, iPad e Android che ti insegna a risolvere da solo un cubo 3×3, con lezioni di circa due minuti. <a href="{what}">Scopri di più su Cubi</a>
+q_who: Per chi è Cubi?
+a_who: Per chi inizia. Fa per te se non hai mai risolto un 3×3, se ti sei arreso o se ti serve ancora una guida. <a href="{who}">Scopri se fa per te</a>
+q_compare: In cosa è diverso Cubi dai video e dai risolutori?
+a_compare: Un video ti mostra le mosse e un risolutore ti dà quelle per un solo cubo mescolato. Con Cubi giri tu e gli errori vengono corretti, finché sai risolvere qualsiasi cubo mescolato. <a href="{compare}">Vedi il confronto</a>
 q_cube: Mi serve un cubo vero?
 a_cube: No. Puoi imparare ogni mossa sul cubo 3D dell’app. Se hai un 3×3 a casa, puoi seguire le lezioni anche con quello.
 q_rubik: Funziona con il cubo di Rubik?
@@ -264,7 +270,7 @@ Il senso orario è sempre **come se guardassi quella faccia di fronte**. Per le 
 | `F` | Davanti | gira a destra, come un volante | `F'` a sinistra |
 | `B` | Dietro | la sua fila in alto va a sinistra | `B'` a destra |
 
-## Perché L e D sembrano al contrario
+## Perché L e D sembrano girare al contrario?
 
 `R` sale, ma `L` scende. Entrambe vanno in senso orario. Immagina di girare intorno al cubo e guardare la faccia sinistra: da lì, il senso orario porta giù il suo bordo davanti. Vale lo stesso per `D`, che dovresti guardare da sotto, e per `B`, da dietro.
 
@@ -284,7 +290,7 @@ Destra su, in alto a sinistra, destra giù, in alto a destra. Fai le quattro mos
 - **Confondere l’apostrofo e il 2.** L’apostrofo cambia la direzione. Il 2 è mezzo giro, e lì la direzione non conta.
 - **Avere fretta.** All’inizio di’ le lettere ad alta voce. La velocità arriva da sola.
 
-## Altre lettere che puoi trovare
+## Cosa significano x, M e Rw?
 
 - `x`, `y` e `z` girano il **cubo intero**. `y` lo gira nella stessa direzione di `U`.
 - `M` gira la fetta tra sinistra e destra, nella stessa direzione di `L`.
@@ -302,7 +308,7 @@ description: Fai una croce bianca che combacia con ogni faccia del cubo 3×3: pa
 
 > Prima fai una margherita: quattro spigoli bianchi intorno al centro giallo. Poi gira in alto finché il colore laterale di un petalo combacia con il centro sotto, e gira quella faccia due volte. Fallo con tutti e quattro i petali e la croce bianca combacia su ogni faccia.
 
-## Com’è una croce finita
+## Com’è fatta una croce bianca finita?
 
 ![Croce bianca con gli spigoli che combaciano con i centri delle facce](cross)
 
@@ -334,7 +340,7 @@ Il petalo è già sulla faccia bianca, subito al suo posto. Gira in alto per all
 
 Fai il giro del cubo e guarda lo spigolo in basso di ogni faccia. Il suo colore deve combaciare con il centro sopra, quattro volte. Poi capovolgi il cubo: ecco la tua croce bianca.
 
-## Se qualcosa non combacia
+## E se qualcosa non combacia?
 
 - **Uno spigolo ha il colore sbagliato:** gira la sua faccia due volte per riportarlo su. Allinealo con il suo centro e gira quella faccia due volte.
 - **Due spigoli sono scambiati:** riportali su entrambi e rimettili giù uno alla volta.
@@ -384,7 +390,7 @@ La margherita muove ogni spigolo bianco due volte: su e poi giù. Quando ti vien
 
 Prima di iniziare, osserva il cubo e pianifica i primi due spigoli. Con il tempo li pianificherai tutti e quattro prima della prima mossa.
 
-## Misura bene il tuo tempo
+## Come misuro i miei progressi?
 
 Un colpo di fortuna dice poco. Cronometra cinque tentativi, togli il migliore e il peggiore e fai la media degli altri tre. Fallo una volta a settimana e scrivi il risultato.
 
@@ -393,3 +399,110 @@ Lavora su una cosa alla volta. Se provi tutte e tre insieme, per un po’ ti sem
 ## E dopo?
 
 Quando risolvi senza pause, il prossimo grande passo è inserire un angolo bianco insieme al suo spigolo dello strato centrale. Si chiama **F2L**, dall’inglese “first two layers”, e sostituisce i passi 2 e 3 del [metodo per principianti](how-to-solve-a-3x3-cube).
+
+=== what-is-cubi
+tag: Su Cubi
+card: Che cos’è Cubi?
+title: Che cos’è Cubi? L’app che ti insegna a risolvere il 3×3
+description: Cubi è un’app per iPhone, iPad e Android che ti insegna a risolvere da solo un cubo 3×3 con lezioni di 2 minuti. Come funziona e quanto costa.
+
+# Che cos’è Cubi?
+
+> Cubi è un’app per iPhone, iPad e Android che ti insegna a risolvere da solo un cubo 3×3. Impari girando un cubo 3D, con lezioni di circa due minuti, dalla prima mossa al cubo risolto.
+
+## Come funziona?
+
+- **Giri tu.** Se sbagli una mossa, Cubi la annulla e ti dice quale provare.
+- **Puoi chiedere un suggerimento.** Quando ti blocchi, Cubi ti mostra la mossa successiva.
+- **Vai strato dopo strato.** Prima la croce bianca, poi il resto del cubo, un piccolo passo alla volta.
+- **Non serve conoscere le lettere.** Le lezioni mostrano le mosse a parole o con la notazione del cubo.
+
+## Mi serve un cubo?
+
+No. Tutto avviene sul cubo 3D dell’app. Se hai un 3×3, puoi seguire le lezioni con quello.
+
+## Quanto costa?
+
+La prima lezione è gratis. Cubi Pro sblocca tutto il corso, con un abbonamento annuale o un acquisto unico. Non c’è pubblicità. [Vedi i prezzi](pricing)
+
+## Cubi è un risolutore di cubi?
+
+No. Non scansiona il tuo cubo e non ti dà un elenco di mosse. Ti insegna un metodo che funziona con qualsiasi cubo mescolato, così per il prossimo non ti servirà l’app.
+
+Continua con: [per chi è Cubi](who-is-cubi-for) e [Cubi a confronto con video, guide e risolutori](compare).
+
+=== who-is-cubi-for
+tag: Su Cubi
+card: Per chi è Cubi?
+title: Per chi è Cubi? Per chi inizia con il cubo 3×3
+description: Cubi è per chi inizia: non hai mai risolto un cubo 3×3, ti sei arreso o ti serve ancora una guida. Scopri per chi va bene e per chi no.
+
+# Per chi è Cubi?
+
+> Cubi è per chi inizia: chi non ha mai risolto un cubo 3×3, chi si è arreso e chi ci riesce solo con una guida davanti. Non ti serve un cubo e non devi conoscere nessuna mossa.
+
+## Cubi fa per te se
+
+- non hai mai risolto un cubo e non sai da dove cominciare
+- ci hai provato una volta e ti sei bloccato
+- sai risolverlo, ma solo con un video o una guida accanto
+- hai pochi minuti al giorno, non una serata intera
+- vuoi imparare insieme ai tuoi figli
+
+## Cubi non fa per te se
+
+- lo risolvi già da solo e cerchi metodi avanzati per la velocità
+- vuoi imparare un 2×2, un 4×4 o un altro rompicapo, perché Cubi insegna solo il 3×3
+- vuoi solo un cubo risolto adesso, perché un risolutore è più veloce
+
+Non sei sicuro? Guarda [Cubi a confronto con video, guide e risolutori](compare).
+
+## Domande frequenti
+
+### Devo essere bravo in matematica?
+
+No. Impari poche sequenze brevi di mosse e quando usarle.
+
+### I bambini possono usare Cubi?
+
+Sì, se sanno leggere brevi istruzioni. Cubi non ha pubblicità, chat o funzioni social, e l’account è facoltativo. I genitori possono approvare gli acquisti con il controllo genitori di Apple o Google.
+
+### Quanto ci vuole per imparare?
+
+Circa due settimane con 10 minuti al giorno, con il piano di Cubi.
+
+=== compare
+tag: Su Cubi
+card: Cubi a confronto con video, guide e risolutori
+title: Cubi, video, guide o risolutori: quale scegliere?
+description: App, video, guida scritta o risolutore per il cubo 3×3? Un confronto breve e sincero su cosa fa meglio ciascuno.
+
+# Cubi a confronto con video, guide e risolutori
+
+> Scegli Cubi se vuoi imparare girando ed essere corretto man mano. Scegli un video o una guida scritta se vuoi imparare gratis con un cubo in mano. Scegli un risolutore se ti serve solo un cubo risolto adesso.
+
+## In cosa sono diversi?
+
+| Cosa conta | Cubi | Video | Guida scritta | Risolutore |
+| Impari a risolverlo tu | Sì | Sì | Sì | No |
+| Si accorge dei tuoi errori | Sì, sul cubo 3D | No | No | Di solito no |
+| Ti serve un cubo tuo | No | Per esercitarti, sì | Per esercitarti, sì | Sì |
+| Ritmo | Lezioni di 2 minuti | Metti in pausa e torni indietro | Leggi al tuo ritmo | Un elenco di mosse |
+| Prezzo | Prima lezione gratis, poi Cubi Pro | Di solito gratis | Di solito gratis | Spesso gratis |
+
+## Quando conviene ciascuno?
+
+- **Video:** ti piace guardare le mani di qualcuno e non ti pesa mettere in pausa.
+- **Guida scritta:** vuoi ritrovare un passaggio in fretta. La nostra è gratis: [come risolvere un cubo 3×3](how-to-solve-a-3x3-cube).
+- **Risolutore:** vuoi risolvere proprio questo cubo. Al prossimo servirà un altro elenco di mosse.
+- **Cubi:** vuoi sapere subito se una mossa è sbagliata ed esercitarti un po’ ogni giorno.
+
+## Domande frequenti
+
+### Posso usare Cubi insieme a un video o a una guida?
+
+Sì. Cubi insegna un metodo per principianti, strato dopo strato. Altre guide possono usare mosse diverse per lo stesso passaggio, quindi segui sempre la stessa fino al tuo primo cubo risolto.
+
+### Cubi è meglio di un video gratuito?
+
+Non per tutti. Se con un video ti trovi bene, Cubi non ti serve. Ti aiuta se perdi spesso il filo o non ti accorgi di dove hai sbagliato. La prima lezione è gratis, quindi puoi provarlo.

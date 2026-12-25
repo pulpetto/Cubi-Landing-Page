@@ -61,6 +61,12 @@ screen3_alt: Eine Serie von 12 Tagen in Cubi.
 guides_text: Kurz und kostenlos, für den Moment, in dem du am Würfel verzweifelst.
 faq_title: Bevor du anfängst
 faq_more: Noch eine Frage? <a href="mailto:developer@breadlabs.app">Schreib an Cubi</a>
+q_what: Was ist Cubi?
+a_what: Cubi ist eine App für iPhone, iPad und Android, mit der du lernst, einen 3×3-Würfel allein zu lösen, in Lektionen von etwa zwei Minuten. <a href="{what}">Mehr über Cubi</a>
+q_who: Für wen ist Cubi?
+a_who: Für Anfänger. Cubi passt zu dir, wenn du noch nie einen 3×3 gelöst hast, schon mal aufgegeben hast oder noch eine Anleitung brauchst. <a href="{who}">Passt Cubi zu dir?</a>
+q_compare: Was ist der Unterschied zu Videos und Würfel-Solvern?
+a_compare: Ein Video zeigt dir die Züge, ein Solver gibt dir die Züge für einen einzigen verdrehten Würfel. Bei Cubi drehst du selbst, und falsche Züge werden korrigiert, bis du jeden verdrehten Würfel lösen kannst. <a href="{compare}">Zum Vergleich</a>
 q_cube: Brauche ich einen echten Würfel?
 a_cube: Nein. Du lernst jeden Zug am 3D-Würfel in der App. Wenn du einen 3×3 zu Hause hast, kannst du damit auch mitmachen.
 q_rubik: Funktioniert das mit dem Rubik’s Cube?
@@ -264,7 +270,7 @@ Im Uhrzeigersinn heißt immer: **so, als würdest du direkt auf diese Seite scha
 | `F` | Vorne | dreht nach rechts, wie ein Lenkrad | `F'` nach links |
 | `B` | Hinten | die obere Reihe geht nach links | `B'` nach rechts |
 
-## Warum L und D verkehrt wirken
+## Warum fühlen sich L und D verkehrt an?
 
 `R` geht nach oben, aber `L` nach unten. Beides ist im Uhrzeigersinn. Stell dir vor, du gehst um den Würfel herum und schaust auf die linke Seite: Von dort wandert ihre Vorderkante im Uhrzeigersinn nach unten. Genauso ist es bei `D`, das du von unten ansehen müsstest, und bei `B`, von hinten.
 
@@ -284,7 +290,7 @@ Rechts hoch, oben nach links, rechts runter, oben nach rechts. Mach die vier Zü
 - **Strich und 2 verwechseln.** Ein Strich ändert die Richtung. Eine 2 ist eine halbe Drehung, da ist die Richtung egal.
 - **Hetzen.** Sag die Buchstaben am Anfang laut. Das Tempo kommt von allein.
 
-## Andere Buchstaben, die dir begegnen können
+## Was bedeuten x, M und Rw?
 
 - `x`, `y` und `z` drehen den **ganzen Würfel**. `y` dreht ihn in dieselbe Richtung wie `U`.
 - `M` dreht die Scheibe zwischen links und rechts, in dieselbe Richtung wie `L`.
@@ -302,7 +308,7 @@ description: Mach ein weißes Kreuz, das zu jeder Seite deines 3×3-Würfels pas
 
 > Bau zuerst ein Gänseblümchen: vier weiße Kanten um die gelbe Mitte. Dann dreh oben, bis die Seitenfarbe eines Blatts zur Mitte darunter passt, und dreh diese Seite zweimal. Mach das mit allen vier Blättern, und das weiße Kreuz passt auf jeder Seite.
 
-## So sieht ein fertiges Kreuz aus
+## Wie sieht ein fertiges weißes Kreuz aus?
 
 ![Weißes Kreuz, dessen Kanten zu den Mitten der Seiten passen](cross)
 
@@ -334,7 +340,7 @@ Das Blatt ist nun auf der weißen Seite, gleich am richtigen Platz. Dreh oben, u
 
 Geh einmal um den Würfel und schau auf jeder Seite die untere Kante an. Ihre Farbe sollte zur Mitte darüber passen, viermal. Dann dreh den Würfel um: Da ist dein weißes Kreuz.
 
-## Wenn etwas nicht passt
+## Was tun, wenn etwas nicht passt?
 
 - **Eine Kante hat die falsche Farbe:** Dreh ihre Seite zweimal, um sie nach oben zu holen. Bring sie über ihre eigene Mitte und dreh dort zweimal.
 - **Zwei Kanten sind vertauscht:** Hol beide nach oben und setz sie nacheinander wieder ein.
@@ -384,7 +390,7 @@ Beim Gänseblümchen bewegst du jede weiße Kante zweimal: hoch und wieder runte
 
 Schau dir den Würfel vorher an und plane die ersten zwei Kanten. Mit der Zeit planst du alle vier vor dem ersten Zug.
 
-## Miss deine Zeit richtig
+## Wie messe ich meinen Fortschritt?
 
 Ein Glückstreffer sagt wenig aus. Stopp fünf Versuche, streich den besten und den schlechtesten und nimm den Durchschnitt der anderen drei. Mach das einmal pro Woche und schreib es auf.
 
@@ -393,3 +399,110 @@ Arbeite immer nur an einer Sache. Wenn du alle drei zugleich probierst, fühlt s
 ## Und danach?
 
 Wenn du ohne Pausen löst, ist der nächste große Schritt, eine weiße Ecke zusammen mit ihrer Kante der mittleren Ebene einzusetzen. Das heißt **F2L**, kurz für „first two layers“, und ersetzt die Schritte 2 und 3 der [Anfängermethode](how-to-solve-a-3x3-cube).
+
+=== what-is-cubi
+tag: Über Cubi
+card: Was ist Cubi?
+title: Was ist Cubi? Die App, mit der du den 3×3 lösen lernst
+description: Cubi ist eine App für iPhone, iPad und Android, mit der du in 2-Minuten-Lektionen lernst, einen 3×3-Würfel allein zu lösen. So geht’s, und das kostet sie.
+
+# Was ist Cubi?
+
+> Cubi ist eine App für iPhone, iPad und Android, mit der du lernst, einen 3×3-Würfel allein zu lösen. Du lernst, indem du einen 3D-Würfel drehst, in Lektionen von etwa zwei Minuten, vom ersten Zug bis zum gelösten Würfel.
+
+## Wie funktioniert das?
+
+- **Du drehst selbst.** Ist ein Zug falsch, macht Cubi ihn rückgängig und sagt dir, welcher richtig ist.
+- **Du kannst um einen Tipp bitten.** Wenn du feststeckst, zeigt dir Cubi den nächsten Zug.
+- **Du gehst Ebene für Ebene vor.** Erst das weiße Kreuz, dann der Rest des Würfels, in kleinen Schritten.
+- **Du musst die Buchstaben nicht kennen.** Die Lektionen zeigen Züge als Wörter oder in Würfel-Notation.
+
+## Brauche ich einen Würfel?
+
+Nein. Alles passiert am 3D-Würfel in der App. Wenn du einen 3×3 hast, kannst du damit mitmachen.
+
+## Was kostet Cubi?
+
+Die erste Lektion ist gratis. Cubi Pro schaltet den ganzen Kurs frei, als Jahresabo oder als einmaliger Kauf. Werbung gibt es nicht. [Preise ansehen](pricing)
+
+## Ist Cubi ein Würfel-Solver?
+
+Nein. Cubi scannt deinen Würfel nicht und gibt dir keine Liste mit Zügen. Du lernst eine Methode, die bei jedem verdrehten Würfel funktioniert. Für den nächsten brauchst du die App dann nicht mehr.
+
+Weiter: [für wen Cubi ist](who-is-cubi-for) und [Cubi im Vergleich mit Videos, Anleitungen und Solvern](compare).
+
+=== who-is-cubi-for
+tag: Über Cubi
+card: Für wen ist Cubi?
+title: Für wen ist Cubi? Für Anfänger am 3×3-Würfel
+description: Cubi ist für Anfänger, die noch nie einen 3×3-Würfel gelöst haben, aufgegeben haben oder noch eine Anleitung brauchen. Für wen es passt und für wen nicht.
+
+# Für wen ist Cubi?
+
+> Cubi ist für Anfänger: für alle, die noch nie einen 3×3-Würfel gelöst haben, schon mal aufgegeben haben oder es nur mit offener Anleitung schaffen. Du brauchst keinen Würfel und musst keine Züge kennen.
+
+## Cubi passt zu dir, wenn
+
+- du noch nie einen Würfel gelöst hast und nicht weißt, wo du anfangen sollst
+- du es mal versucht hast und stecken geblieben bist
+- du ihn lösen kannst, aber nur mit einem Video oder einer Anleitung daneben
+- du ein paar Minuten am Tag hast und keinen ganzen Abend
+- du zusammen mit deinen Kindern lernen willst
+
+## Cubi passt nicht zu dir, wenn
+
+- du schon allein löst und fortgeschrittene Speed-Methoden suchst
+- du einen 2×2, einen 4×4 oder ein anderes Puzzle lernen willst, denn Cubi bringt dir nur den 3×3 bei
+- du nur jetzt sofort einen Würfel gelöst haben willst, denn das geht mit einem Solver schneller
+
+Nicht sicher? Hier siehst du [Cubi im Vergleich mit Videos, Anleitungen und Solvern](compare).
+
+## Häufige Fragen
+
+### Muss ich gut in Mathe sein?
+
+Nein. Du lernst ein paar kurze Zugfolgen und wann du sie brauchst.
+
+### Können Kinder Cubi benutzen?
+
+Ja, wenn sie kurze Anweisungen lesen können. Cubi hat keine Werbung, keinen Chat und keine sozialen Funktionen, und ein Konto ist freiwillig. Käufe können Eltern über die Kindersicherung von Apple oder Google freigeben.
+
+### Wie lange dauert es, das zu lernen?
+
+Etwa zwei Wochen mit 10 Minuten am Tag, nach dem Plan von Cubi.
+
+=== compare
+tag: Über Cubi
+card: Cubi im Vergleich mit Videos, Anleitungen und Solvern
+title: Cubi, Video, Anleitung oder Solver: Was passt zu dir?
+description: Den 3×3-Würfel mit App, Video, Anleitung oder Solver lösen? Ein kurzer, ehrlicher Vergleich, was jede Möglichkeit am besten kann.
+
+# Cubi im Vergleich mit Videos, Anleitungen und Solvern
+
+> Nimm Cubi, wenn du beim Drehen lernen und dabei korrigiert werden willst. Nimm ein Video oder eine Anleitung, wenn du gratis und mit einem Würfel in der Hand lernen willst. Nimm einen Solver, wenn du nur jetzt einen Würfel gelöst haben willst.
+
+## Worin unterscheiden sie sich?
+
+| Was zählt | Cubi | Video | Anleitung | Solver |
+| Du lernst, ihn selbst zu lösen | Ja | Ja | Ja | Nein |
+| Bemerkt falsche Züge | Ja, am 3D-Würfel | Nein | Nein | Meist nicht |
+| Du brauchst einen eigenen Würfel | Nein | Zum Üben ja | Zum Üben ja | Ja |
+| Tempo | 2-Minuten-Lektionen | Du hältst an und spulst zurück | Du liest in deinem Tempo | Eine Liste mit Zügen |
+| Preis | Erste Lektion gratis, dann Cubi Pro | Meist gratis | Meist gratis | Oft gratis |
+
+## Wann ist was die bessere Wahl?
+
+- **Video:** Du schaust gern jemandem auf die Hände, und Anhalten stört dich nicht.
+- **Anleitung:** Du willst schnell einen Schritt nachschlagen. Unsere ist gratis: [so löst du einen 3×3-Würfel](how-to-solve-a-3x3-cube).
+- **Solver:** Du willst genau diesen Würfel gelöst haben. Der nächste braucht eine neue Liste.
+- **Cubi:** Du willst sofort merken, wenn ein Zug falsch ist, und jeden Tag ein bisschen üben.
+
+## Häufige Fragen
+
+### Kann ich Cubi zusammen mit einem Video oder einer Anleitung nutzen?
+
+Ja. Cubi bringt dir eine Anfängermethode bei, die Ebene für Ebene vorgeht. Andere Anleitungen nutzen für denselben Schritt vielleicht andere Züge. Bleib also bis zum ersten gelösten Würfel bei einer.
+
+### Ist Cubi besser als ein kostenloses Video?
+
+Nicht für alle. Wenn du mit einem Video gut klarkommst, brauchst du Cubi nicht. Es hilft dir, wenn du ständig den Faden verlierst oder nicht merkst, wo ein Zug falsch war. Die erste Lektion ist gratis, also probier es aus.

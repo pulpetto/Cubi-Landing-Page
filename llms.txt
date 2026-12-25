@@ -6,6 +6,13 @@
 - [Google Play](https://play.google.com/store/apps/details?id=app.trycubi)
 - [Pricing](https://trycubi.app/pricing/): What Cubi Pro costs: a yearly plan with a 3-day free trial, or a one-time lifetime purchase.
 
+## About Cubi
+
+- [What is Cubi?](https://trycubi.app/what-is-cubi/): Cubi is an app for iPhone, iPad and Android that teaches you to solve a 3×3 cube on your own, in 2-minute lessons. How it works and what it costs.
+- [Who is Cubi for?](https://trycubi.app/who-is-cubi-for/): Cubi is for beginners who have never solved a 3×3 cube, gave up before or still need a guide. See who it suits, and who should pick something else.
+- [Cubi compared with videos, guides and solvers](https://trycubi.app/compare/): Should you learn a 3×3 cube with an app, a video, a written guide or a cube solver? A short, honest comparison of what each one does best.
+- [Best apps to learn the 3×3 cube](https://trycubi.app/best-apps-to-learn-a-3x3-cube/): Which app should you use to learn a 3×3 Rubik’s Cube? Six apps compared by who they suit, what they cost and what they don’t do. Written by the makers of Cubi.
+
 ## Guides
 
 - [How to solve a 3×3 cube for the first time](https://trycubi.app/guides/how-to-solve-a-3x3-cube/): Solve a 3×3 Rubik’s Cube in 7 steps with the beginner’s method: white cross, corners, middle layer and the yellow side. Every move, with pictures.

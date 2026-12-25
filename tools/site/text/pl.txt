@@ -61,10 +61,16 @@ screen3_alt: Seria 12 dni w Cubi.
 guides_text: Krótkie, darmowe teksty na chwile, gdy kostka stawia opór.
 faq_title: Zanim zaczniesz
 faq_more: Masz inne pytanie? <a href="mailto:developer@breadlabs.app">Napisz do Cubi</a>
+q_what: Czym jest Cubi?
+a_what: Cubi to aplikacja na iPhone’a, iPada i Androida, która uczy samodzielnie układać kostkę 3×3 w lekcjach trwających około dwóch minut. <a href="{what}">Więcej o Cubi</a>
+q_who: Dla kogo jest Cubi?
+a_who: Dla początkujących. Cubi jest dla ciebie, jeśli nigdy nie udało ci się ułożyć kostki 3×3, masz za sobą nieudane próby albo wciąż potrzebujesz poradnika. <a href="{who}">Sprawdź, czy to coś dla ciebie</a>
+q_compare: Czym Cubi różni się od filmów i solverów?
+a_compare: Film pokazuje ruchy, a solver podaje ruchy dla jednej pomieszanej kostki. W Cubi obracasz samodzielnie, a błędne ruchy są poprawiane, aż ułożysz każdą pomieszaną kostkę. <a href="{compare}">Zobacz porównanie</a>
 q_cube: Czy potrzebuję prawdziwej kostki?
 a_cube: Nie. Wszystkich ruchów nauczysz się na kostce 3D w aplikacji. Jeśli masz w domu kostkę 3×3, możesz robić to samo na niej.
 q_rubik: Czy to działa z kostką Rubika?
-a_rubik: Tak. Cubi uczy metody dla początkujących, która działa na każdej standardowej kostce 3×3, także na kostce Rubika. Cubi to niezależna aplikacja, niepowiązana z producentem kostki Rubika ani przez niego niewspierana.
+a_rubik: Tak. Cubi uczy metody dla początkujących, która działa na każdej standardowej kostce 3×3, także na kostce Rubika. Cubi to niezależna aplikacja, niepowiązana z producentem kostki Rubika ani przez niego wspierana.
 q_free: Czy Cubi jest za darmo?
 a_free: Pierwsza lekcja jest za darmo. Cubi Pro odblokowuje cały kurs i ćwiczenia. Wybierz roczną subskrypcję albo jednorazowy zakup na zawsze. <a href="{pricing}">Zobacz ceny</a>
 q_saved: Gdzie zapisują się moje postępy?
@@ -264,7 +270,7 @@ Zgodnie z zegarem zawsze znaczy: **patrząc prosto na tę ścianę**. Przy ścia
 | `F` | Przód | obraca się w prawo jak kierownica | `F'` w lewo |
 | `B` | Tył | jego górny rząd jedzie w lewo | `B'` w prawo |
 
-## Dlaczego L i D wydają się odwrotne
+## Dlaczego L i D wydają się odwrotne?
 
 `R` idzie do góry, ale `L` w dół. Oba ruchy są zgodne z zegarem. Wyobraź sobie, że obchodzisz kostkę i patrzysz na lewą ścianę: stamtąd zgodnie z zegarem jej przednia krawędź idzie w dół. Tak samo jest z `D`, na które trzeba by patrzeć od spodu, i z `B`, na które patrzy się od tyłu.
 
@@ -284,7 +290,7 @@ Prawa do góry, góra w lewo, prawa w dół, góra w prawo. Zrób te cztery ruch
 - **Mylenie apostrofu z dwójką.** Apostrof zmienia kierunek. Dwójka to pół obrotu, a wtedy kierunek nie ma znaczenia.
 - **Pośpiech.** Na początku mów litery na głos. Szybkość przyjdzie sama.
 
-## Inne litery, które możesz spotkać
+## Co oznaczają x, M i Rw?
 
 - `x`, `y` i `z` obracają **całą kostkę**. `y` obraca ją w tę samą stronę co `U`.
 - `M` obraca plaster między lewą a prawą ścianą, w tę samą stronę co `L`.
@@ -302,7 +308,7 @@ description: Zrób biały krzyż, który pasuje do każdej ściany kostki 3×3. 
 
 > Najpierw zrób stokrotkę: cztery białe krawędzie wokół żółtego środka. Potem obracaj górę, aż boczny kolor płatka zgra się ze środkiem pod nim, i obróć tę ścianę dwa razy. Zrób tak z czterema płatkami, a biały krzyż będzie pasował z każdej strony.
 
-## Jak wygląda gotowy krzyż
+## Jak wygląda gotowy biały krzyż?
 
 ![Biały krzyż, którego krawędzie pasują do środków ścian](cross)
 
@@ -334,7 +340,7 @@ Płatek jest już na białej ścianie, od razu na swoim miejscu. Obróć górę,
 
 Obejdź kostkę dookoła i na każdej ścianie spójrz na dolną krawędź. Jej kolor powinien pasować do środka nad nią, cztery razy. Potem odwróć kostkę: oto twój biały krzyż.
 
-## Gdy coś się nie zgadza
+## Co zrobić, gdy coś nie pasuje?
 
 - **Krawędź ma zły kolor:** obróć jej ścianę dwa razy, żeby wróciła na górę. Dopasuj ją do jej środka i obróć tamtą ścianę dwa razy.
 - **Dwie krawędzie są zamienione:** przenieś obie na górę i odłóż je na dół po kolei.
@@ -384,7 +390,7 @@ Stokrotka rusza każdą białą krawędź dwa razy: do góry i na dół. Gdy jes
 
 Zanim zaczniesz, obejrzyj kostkę i zaplanuj dwie pierwsze krawędzie. Z czasem zaplanujesz wszystkie cztery przed pierwszym ruchem.
 
-## Mierz czas z głową
+## Jak mierzyć postępy?
 
 Jedna szczęśliwa próba niewiele mówi. Zmierz pięć, odrzuć najlepszą i najgorszą i policz średnią z pozostałych trzech. Rób to raz w tygodniu i zapisuj wynik.
 
@@ -393,3 +399,110 @@ Pracuj nad jedną rzeczą na raz. Jeśli spróbujesz wszystkich trzech naraz, pr
 ## Co potem?
 
 Gdy układasz bez przerw, następnym dużym krokiem jest wkładanie białego rogu razem z krawędzią środkowej warstwy. Nazywa się to **F2L**, od angielskiego „first two layers”, i zastępuje kroki 2 i 3 [metody dla początkujących](how-to-solve-a-3x3-cube).
+
+=== what-is-cubi
+tag: O Cubi
+card: Czym jest Cubi?
+title: Czym jest Cubi? Aplikacja, która uczy układać kostkę 3×3
+description: Cubi to aplikacja na iPhone’a, iPada i Androida, która uczy samodzielnie układać kostkę 3×3 w 2-minutowych lekcjach. Jak działa i ile kosztuje.
+
+# Czym jest Cubi?
+
+> Cubi to aplikacja na iPhone’a, iPada i Androida, która uczy samodzielnie układać kostkę 3×3. Uczysz się, obracając kostkę 3D, w lekcjach trwających około dwóch minut, od pierwszego ruchu do ułożonej kostki.
+
+## Jak to działa?
+
+- **Ruchy wykonujesz ty.** Jeśli któryś jest błędny, Cubi go cofa i mówi, jaki wykonać.
+- **Możesz poprosić o podpowiedź.** Gdy utkniesz, Cubi pokaże ci następny ruch.
+- **Idziesz warstwa po warstwie.** Najpierw biały krzyż, potem reszta kostki, małymi krokami.
+- **Nie musisz znać liter.** Lekcje pokazują ruchy słowami albo w zapisie kostki.
+
+## Czy potrzebuję kostki?
+
+Nie. Wszystko dzieje się na kostce 3D w aplikacji. Jeśli masz kostkę 3×3, możesz robić to samo na niej.
+
+## Ile to kosztuje?
+
+Pierwsza lekcja jest za darmo. Cubi Pro odblokowuje cały kurs, w rocznej subskrypcji albo za jednorazową opłatą. Nie ma reklam. [Zobacz ceny](pricing)
+
+## Czy Cubi to solver kostki?
+
+Nie. Nie skanuje kostki i nie podaje listy ruchów. Uczy metody, która działa na każdą pomieszaną kostkę, więc do ułożenia następnej nie będziesz już potrzebować aplikacji.
+
+Dalej: [dla kogo jest Cubi](who-is-cubi-for) i [Cubi w porównaniu z filmami, poradnikami i solverami](compare).
+
+=== who-is-cubi-for
+tag: O Cubi
+card: Dla kogo jest Cubi?
+title: Dla kogo jest Cubi? Dla początkujących z kostką 3×3
+description: Cubi jest dla początkujących, którzy nigdy nie ułożyli kostki 3×3, poddali się albo wciąż potrzebują poradnika. Sprawdź, komu pasuje, a komu nie.
+
+# Dla kogo jest Cubi?
+
+> Cubi jest dla początkujących: dla osób, które nigdy nie ułożyły kostki 3×3, kiedyś się poddały albo układają ją tylko z poradnikiem. Nie potrzebujesz kostki i nie musisz znać żadnych ruchów.
+
+## Cubi jest dla ciebie, jeśli
+
+- kostka nigdy ci się nie ułożyła i nie wiesz, od czego zacząć
+- masz za sobą próbę, która utknęła w połowie
+- umiesz ją ułożyć, ale tylko z filmem albo poradnikiem obok
+- masz kilka minut dziennie, a nie cały wieczór
+- chcesz uczyć się razem z dziećmi
+
+## Cubi nie jest dla ciebie, jeśli
+
+- układasz już samodzielnie i szukasz zaawansowanych metod na czas
+- chcesz nauczyć się kostki 2×2, 4×4 albo innej łamigłówki, bo Cubi uczy tylko 3×3
+- chcesz tylko mieć teraz ułożoną jedną kostkę, bo z solverem będzie szybciej
+
+Nie masz pewności? Zobacz [Cubi w porównaniu z filmami, poradnikami i solverami](compare).
+
+## Częste pytania
+
+### Czy trzeba być dobrym z matematyki?
+
+Nie. Uczysz się kilku krótkich sekwencji ruchów i tego, kiedy ich użyć.
+
+### Czy dzieci mogą korzystać z Cubi?
+
+Tak, jeśli potrafią czytać krótkie polecenia. Cubi nie ma reklam, czatu ani funkcji społecznościowych, a konto jest opcjonalne. Rodzic może zatwierdzać zakupy przez kontrolę rodzicielską Apple lub Google.
+
+### Ile trwa nauka?
+
+Około dwóch tygodni po 10 minut dziennie, z planem od Cubi.
+
+=== compare
+tag: O Cubi
+card: Cubi w porównaniu z filmami, poradnikami i solverami
+title: Cubi, film, poradnik czy solver kostki: co wybrać?
+description: Aplikacja, film, poradnik czy solver do kostki 3×3? Krótkie i uczciwe porównanie tego, w czym każde z nich jest najlepsze.
+
+# Cubi w porównaniu z filmami, poradnikami i solverami
+
+> Wybierz Cubi, jeśli chcesz uczyć się przez obracanie i od razu poprawiać błędy. Wybierz film albo poradnik, jeśli chcesz uczyć się za darmo z kostką w ręku. Wybierz solver, jeśli chcesz tylko ułożyć teraz jedną kostkę.
+
+## Czym się różnią?
+
+| Co się liczy | Cubi | Film | Poradnik | Solver |
+| Uczysz się układać samodzielnie | Tak | Tak | Tak | Nie |
+| Zauważa błędne ruchy | Tak, na kostce 3D | Nie | Nie | Zwykle nie |
+| Potrzebujesz własnej kostki | Nie | Do ćwiczeń tak | Do ćwiczeń tak | Tak |
+| Tempo | 2-minutowe lekcje | Zatrzymujesz i przewijasz | Czytasz we własnym tempie | Jedna lista ruchów |
+| Cena | Pierwsza lekcja za darmo, potem Cubi Pro | Zwykle za darmo | Zwykle za darmo | Często za darmo |
+
+## Kiedy co wybrać?
+
+- **Film:** lubisz patrzeć na czyjeś ręce i nie przeszkadza ci zatrzymywanie.
+- **Poradnik:** chcesz szybko sprawdzić jeden krok. Nasz jest za darmo: [jak ułożyć kostkę 3×3](how-to-solve-a-3x3-cube).
+- **Solver:** chcesz ułożyć właśnie tę kostkę. Następna będzie wymagać nowej listy ruchów.
+- **Cubi:** chcesz od razu wiedzieć, że ruch jest błędny, i ćwiczyć po trochu każdego dnia.
+
+## Częste pytania
+
+### Czy mogę używać Cubi razem z filmem albo poradnikiem?
+
+Tak. Cubi uczy metody dla początkujących, warstwa po warstwie. Inne poradniki mogą używać innych ruchów w tym samym kroku, więc do pierwszego ułożenia trzymaj się jednego.
+
+### Czy Cubi jest lepsze niż darmowy film?
+
+Nie dla każdego. Jeśli film ci wystarcza, nie potrzebujesz Cubi. Pomoże ci, jeśli często się gubisz albo nie zauważasz, który ruch był błędny. Pierwsza lekcja jest za darmo, więc możesz spróbować.

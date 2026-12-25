@@ -5,7 +5,13 @@
 the HTML. The build stops if a language is missing a text, a step, a move or a link.
 
 - A new guide: add a section to every language file and a picture to `CARDS` in `build.py`.
+- What Cubi is, who it’s for and how it compares are written like guides, listed in `ABOUT`.
+  Change `ABOUT_UPDATED` when you edit them.
 - When payments work on app.trycubi.app: set `WEB_APP = True` in `build.py`.
 - `UPDATED` in `build.py` is the date shown on the guides.
 - Prices are in the language files and have to match the stores.
 - Privacy, terms and refunds are only in English and are edited by hand.
+- Pages listed in `ENGLISH` in `build.py` are only in `en.txt`. The best-apps page has prices and
+  ratings of other apps with the date they were checked, so check them again now and then.
+- After publishing, `python3 tools/indexnow.py` tells Bing and others what changed. It uses the
+  key file in the root of the site.
