@@ -270,7 +270,7 @@ El sentido del reloj siempre es **como si miraras esa cara de frente**. En las c
 | `F` | Delante | gira a la derecha, como un volante | `F'` a la izquierda |
 | `B` | Detrás | su fila de arriba va a la izquierda | `B'` a la derecha |
 
-## Por qué L y D parecen ir al revés
+## ¿Por qué L y D parecen ir al revés?
 
 `R` sube, pero `L` baja. Las dos van en el sentido del reloj. Imagina que rodeas el cubo y miras la cara izquierda: desde allí, el sentido del reloj lleva su borde delantero hacia abajo. Pasa lo mismo con `D`, que tendrías que mirar desde abajo, y con `B`, desde detrás.
 
@@ -290,7 +290,7 @@ Derecha sube, arriba a la izquierda, derecha baja, arriba a la derecha. Haz los 
 - **Confundir el apóstrofo y el 2.** El apóstrofo cambia la dirección. El 2 es media vuelta, y ahí la dirección da igual.
 - **Ir con prisa.** Al principio, di las letras en voz alta. La velocidad llega sola.
 
-## Otras letras que puedes ver
+## ¿Qué significan x, M y Rw?
 
 - `x`, `y` y `z` giran el **cubo entero**. `y` lo gira en la misma dirección que `U`.
 - `M` gira la rebanada entre la izquierda y la derecha, en la misma dirección que `L`.
@@ -308,7 +308,7 @@ description: Haz una cruz blanca que coincida con todas las caras del cubo 3×3:
 
 > Primero haz una margarita: cuatro aristas blancas alrededor del centro amarillo. Después gira arriba hasta que el color lateral de un pétalo coincida con el centro de debajo y gira esa cara dos veces. Hazlo con los cuatro pétalos y la cruz blanca coincidirá en todas las caras.
 
-## Cómo es una cruz terminada
+## ¿Cómo es una cruz blanca terminada?
 
 ![Cruz blanca cuyas aristas coinciden con los centros de las caras](cross)
 
@@ -340,7 +340,7 @@ El pétalo ya está en la cara blanca, directamente en su sitio. Gira arriba par
 
 Da la vuelta al cubo y mira la arista de abajo de cada cara. Su color debe coincidir con el centro que tiene encima, cuatro veces. Luego dale la vuelta: ahí está tu cruz blanca.
 
-## Si algo no coincide
+## ¿Y si algo no coincide?
 
 - **Una arista tiene el color equivocado:** gira su cara dos veces para subirla. Alinéala con su propio centro y gira esa cara dos veces.
 - **Dos aristas están cambiadas:** sube las dos y vuelve a bajarlas de una en una.
@@ -390,7 +390,7 @@ La margarita mueve cada arista blanca dos veces: arriba y abajo. Cuando ya te re
 
 Antes de empezar, mira el cubo y planea las dos primeras aristas. Con el tiempo planearás las cuatro antes del primer giro.
 
-## Mide bien tu tiempo
+## ¿Cómo mido mi progreso?
 
 Un golpe de suerte no dice mucho. Cronometra cinco intentos, quita el mejor y el peor y calcula la media de los otros tres. Hazlo una vez por semana y apúntalo.
 
@@ -481,7 +481,7 @@ description: ¿App, vídeo, guía escrita o solucionador para el cubo 3×3? Una 
 
 > Elige Cubi si quieres aprender girando y que te corrijan sobre la marcha. Elige un vídeo o una guía escrita si quieres aprender gratis con un cubo en las manos. Elige un solucionador si solo necesitas un cubo resuelto ahora.
 
-## De un vistazo
+## ¿En qué se diferencian?
 
 | Lo que importa | Cubi | Vídeo | Guía escrita | Solucionador |
 | Aprendes a resolverlo tú | Sí | Sí | Sí | No |

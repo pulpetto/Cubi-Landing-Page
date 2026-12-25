@@ -270,7 +270,7 @@ Saat yönü her zaman **o yüze tam karşıdan bakıyormuşsun gibi** demektir. 
 | `F` | Ön | direksiyon gibi sağa döner | `F'` sola |
 | `B` | Arka | üst sırası sola gider | `B'` sağa |
 
-## L ve D neden ters geliyor
+## L ve D neden ters gibi gelir?
 
 `R` yukarı gider ama `L` aşağı. İkisi de saat yönündedir. Küpün çevresinden dolaşıp sol yüze baktığını düşün: oradan saat yönü, ön kenarı aşağı götürür. Alttan bakman gereken `D` ve arkadan bakılan `B` için de aynısı geçerli.
 
@@ -290,7 +290,7 @@ Sağ yukarı, üst sola, sağ aşağı, üst sağa. Bu dört hamleyi toplam **al
 - **Kesme işareti ile 2'yi karıştırmak.** Kesme işareti yönü değiştirir. 2 yarım turdur ve orada yön fark etmez.
 - **Acele etmek.** Başlangıçta harfleri yüksek sesle söyle. Hız kendiliğinden gelir.
 
-## Karşılaşabileceğin diğer harfler
+## x, M ve Rw ne anlama gelir?
 
 - `x`, `y` ve `z` **küpün tamamını** çevirir. `y` onu `U` ile aynı yönde çevirir.
 - `M` sol ile sağ arasındaki dilimi `L` ile aynı yönde çevirir.
@@ -308,7 +308,7 @@ description: 3×3 küpünün her yüzüyle eşleşen bir beyaz artı yap: papaty
 
 > Önce papatya yap: sarı merkezin çevresinde dört beyaz kenar. Sonra bir yaprağın yan rengi altındaki merkezle eşleşene kadar üstü çevir ve o yüzü iki kez çevir. Bunu dört yaprakla da yap, beyaz artı her yüzle eşleşir.
 
-## Bitmiş artı nasıl görünür
+## Tamamlanmış beyaz artı nasıl görünür?
 
 ![Kenarları yüzlerin merkezleriyle eşleşen beyaz artı](cross)
 
@@ -340,7 +340,7 @@ Yaprak artık beyaz yüzde, hem de doğru yerinde. Sıradakini eşleştirmek iç
 
 Küpün çevresini dolaş ve her yüzün alt kenarına bak. Rengi üstündeki merkezle eşleşmeli, dört kez. Sonra küpü ters çevir: işte beyaz artın.
 
-## Bir şey eşleşmiyorsa
+## Bir şey eşleşmezse ne yapmalı?
 
 - **Bir kenarın rengi yanlış:** yukarı çıkarmak için yüzünü iki kez çevir. Kendi merkeziyle eşleştir ve o yüzü iki kez çevir.
 - **İki kenar yer değiştirmiş:** ikisini de yukarı çıkar, sonra tek tek indir.
@@ -390,7 +390,7 @@ Papatya her beyaz kenarı iki kez oynatır: yukarı, sonra aşağı. Artık kola
 
 Başlamadan önce küpe bak ve ilk iki kenarı planla. Zamanla dördünü de ilk hamleden önce planlarsın.
 
-## Süreni doğru ölç
+## İlerlememi nasıl ölçerim?
 
 Tek bir şanslı çözüm pek bir şey söylemez. Beş çözüm ölç, en iyisini ve en kötüsünü çıkar, kalan üçünün ortalamasını al. Bunu haftada bir yap ve not et.
 
@@ -481,7 +481,7 @@ description: 3×3 küp için uygulama mı, video mu, yazılı rehber mi, çözü
 
 > Çevirerek öğrenmek ve o anda düzeltilmek istiyorsan Cubi'yi seç. Elinde küple ücretsiz öğrenmek istiyorsan video ya da yazılı rehber seç. Yalnızca şu anda bir küpün çözülmesini istiyorsan çözücü seç.
 
-## Kısaca
+## Aralarındaki fark ne?
 
 | Önemli olan | Cubi | Video | Yazılı rehber | Çözücü |
 | Kendin çözmeyi öğrenirsin | Evet | Evet | Evet | Hayır |

@@ -270,7 +270,7 @@ Zgodnie z zegarem zawsze znaczy: **patrząc prosto na tę ścianę**. Przy ścia
 | `F` | Przód | obraca się w prawo jak kierownica | `F'` w lewo |
 | `B` | Tył | jego górny rząd jedzie w lewo | `B'` w prawo |
 
-## Dlaczego L i D wydają się odwrotne
+## Dlaczego L i D wydają się odwrotne?
 
 `R` idzie do góry, ale `L` w dół. Oba ruchy są zgodne z zegarem. Wyobraź sobie, że obchodzisz kostkę i patrzysz na lewą ścianę: stamtąd zgodnie z zegarem jej przednia krawędź idzie w dół. Tak samo jest z `D`, na które trzeba by patrzeć od spodu, i z `B`, na które patrzy się od tyłu.
 
@@ -290,7 +290,7 @@ Prawa do góry, góra w lewo, prawa w dół, góra w prawo. Zrób te cztery ruch
 - **Mylenie apostrofu z dwójką.** Apostrof zmienia kierunek. Dwójka to pół obrotu, a wtedy kierunek nie ma znaczenia.
 - **Pośpiech.** Na początku mów litery na głos. Szybkość przyjdzie sama.
 
-## Inne litery, które możesz spotkać
+## Co oznaczają x, M i Rw?
 
 - `x`, `y` i `z` obracają **całą kostkę**. `y` obraca ją w tę samą stronę co `U`.
 - `M` obraca plaster między lewą a prawą ścianą, w tę samą stronę co `L`.
@@ -308,7 +308,7 @@ description: Zrób biały krzyż, który pasuje do każdej ściany kostki 3×3. 
 
 > Najpierw zrób stokrotkę: cztery białe krawędzie wokół żółtego środka. Potem obracaj górę, aż boczny kolor płatka zgra się ze środkiem pod nim, i obróć tę ścianę dwa razy. Zrób tak z czterema płatkami, a biały krzyż będzie pasował z każdej strony.
 
-## Jak wygląda gotowy krzyż
+## Jak wygląda gotowy biały krzyż?
 
 ![Biały krzyż, którego krawędzie pasują do środków ścian](cross)
 
@@ -340,7 +340,7 @@ Płatek jest już na białej ścianie, od razu na swoim miejscu. Obróć górę,
 
 Obejdź kostkę dookoła i na każdej ścianie spójrz na dolną krawędź. Jej kolor powinien pasować do środka nad nią, cztery razy. Potem odwróć kostkę: oto twój biały krzyż.
 
-## Gdy coś się nie zgadza
+## Co zrobić, gdy coś nie pasuje?
 
 - **Krawędź ma zły kolor:** obróć jej ścianę dwa razy, żeby wróciła na górę. Dopasuj ją do jej środka i obróć tamtą ścianę dwa razy.
 - **Dwie krawędzie są zamienione:** przenieś obie na górę i odłóż je na dół po kolei.
@@ -390,7 +390,7 @@ Stokrotka rusza każdą białą krawędź dwa razy: do góry i na dół. Gdy jes
 
 Zanim zaczniesz, obejrzyj kostkę i zaplanuj dwie pierwsze krawędzie. Z czasem zaplanujesz wszystkie cztery przed pierwszym ruchem.
 
-## Mierz czas z głową
+## Jak mierzyć postępy?
 
 Jedna szczęśliwa próba niewiele mówi. Zmierz pięć, odrzuć najlepszą i najgorszą i policz średnią z pozostałych trzech. Rób to raz w tygodniu i zapisuj wynik.
 
@@ -481,7 +481,7 @@ description: Aplikacja, film, poradnik czy solver do kostki 3×3? Krótkie i ucz
 
 > Wybierz Cubi, jeśli chcesz uczyć się przez obracanie i od razu poprawiać błędy. Wybierz film albo poradnik, jeśli chcesz uczyć się za darmo z kostką w ręku. Wybierz solver, jeśli chcesz tylko ułożyć teraz jedną kostkę.
 
-## W skrócie
+## Czym się różnią?
 
 | Co się liczy | Cubi | Film | Poradnik | Solver |
 | Uczysz się układać samodzielnie | Tak | Tak | Tak | Nie |

@@ -270,7 +270,7 @@ Le sens horaire, c’est toujours **comme si tu regardais cette face de front**.
 | `F` | Devant | tourne à droite, comme un volant | `F'` à gauche |
 | `B` | Derrière | la rangée du haut va à gauche | `B'` à droite |
 
-## Pourquoi L et D semblent à l’envers
+## Pourquoi L et D semblent-ils tourner à l’envers ?
 
 `R` monte, mais `L` descend. Les deux vont dans le sens horaire. Imagine que tu fais le tour du cube pour regarder la face gauche : de là, le sens horaire fait descendre son bord avant. C’est pareil pour `D`, qu’il faudrait regarder d’en dessous, et pour `B`, de derrière.
 
@@ -290,7 +290,7 @@ Droite vers le haut, dessus à gauche, droite vers le bas, dessus à droite. Fai
 - **Confondre l’apostrophe et le 2.** L’apostrophe change le sens. Le 2 est un demi-tour, et là le sens n’a pas d’importance.
 - **Se presser.** Au début, dis les lettres à voix haute. La vitesse vient toute seule.
 
-## D’autres lettres que tu peux croiser
+## Que veulent dire x, M et Rw ?
 
 - `x`, `y` et `z` tournent le **cube entier**. `y` le tourne dans le même sens que `U`.
 - `M` tourne la tranche entre la gauche et la droite, dans le même sens que `L`.
@@ -308,7 +308,7 @@ description: Fais une croix blanche qui correspond à toutes les faces du cube 3
 
 > Fais d’abord une marguerite : quatre arêtes blanches autour du centre jaune. Tourne ensuite le dessus jusqu’à ce que la couleur du côté d’un pétale corresponde au centre en dessous, et tourne cette face deux fois. Fais-le pour les quatre pétales et la croix blanche est alignée sur toutes les faces.
 
-## À quoi ressemble une croix terminée
+## À quoi ressemble une croix blanche terminée ?
 
 ![Croix blanche dont les arêtes correspondent aux centres des faces](cross)
 
@@ -340,7 +340,7 @@ Le pétale est maintenant sur la face blanche, directement à sa place. Tourne l
 
 Fais le tour du cube et regarde l’arête du bas de chaque face. Sa couleur doit correspondre au centre au-dessus, quatre fois. Puis retourne le cube : voilà ta croix blanche.
 
-## Si quelque chose ne va pas
+## Que faire si quelque chose n’est pas aligné ?
 
 - **Une arête a la mauvaise couleur :** tourne sa face deux fois pour la remonter. Aligne-la avec son propre centre et tourne cette face deux fois.
 - **Deux arêtes sont inversées :** remonte les deux, puis redescends-les une par une.
@@ -390,7 +390,7 @@ La marguerite déplace chaque arête blanche deux fois : en haut, puis en bas. Q
 
 Avant de commencer, observe le cube et prévois tes deux premières arêtes. Avec le temps, tu prévoiras les quatre avant le premier mouvement.
 
-## Mesure bien ton temps
+## Comment mesurer mes progrès ?
 
 Un coup de chance ne dit pas grand-chose. Chronomètre cinq essais, enlève le meilleur et le pire, et fais la moyenne des trois autres. Fais-le une fois par semaine et note le résultat.
 
@@ -481,7 +481,7 @@ description: Appli, vidéo, guide écrit ou solveur pour le cube 3×3 ? Une comp
 
 > Choisis Cubi si tu veux apprendre en tournant et être corrigé au fur et à mesure. Choisis une vidéo ou un guide écrit si tu veux apprendre gratuitement avec un cube en main. Choisis un solveur s’il te faut juste un cube résolu maintenant.
 
-## En un coup d’œil
+## Quelles sont les différences ?
 
 | Ce qui compte | Cubi | Vidéo | Guide écrit | Solveur |
 | Tu apprends à le résoudre toi-même | Oui | Oui | Oui | Non |

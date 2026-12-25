@@ -35,6 +35,8 @@ CARDS = {
 }
 # Short pages about the app, and their names in the FAQ links. They are written like guides.
 ABOUT = {"what": "what-is-cubi", "who": "who-is-cubi-for", "compare": "compare"}
+# Pages about the app that are only in English.
+ENGLISH = ["best-apps-to-learn-a-3x3-cube"]
 
 # Cube pictures. Yellow is on top and green in front, as in the app, except for the cross.
 LAYER1 = "D DF DR DB DL DFR DFL DBR DBL F R B L"
@@ -108,6 +110,7 @@ def link(lang, slug):
 
 def inline(text, lang):
     text = re.sub(r"`([^`]+)`", r"<code>\1</code>", text)
+    text = re.sub(r"\[([^\]]+)\]\((https://[^)]+)\)", r'<a href="\2">\1</a>', text)
     text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
     return re.sub(r"\[([^\]]+)\]\(([\w-]+)\)", lambda m: f'<a href="{link(lang, m[2])}">{m[1]}</a>', text)
 
@@ -223,18 +226,22 @@ def app(words, url):
 def build(words, built):
     lang = words["lang"]
     pages = {}
+    about_pages = [*ABOUT.values(), *(ENGLISH if lang == "en" else [])]
 
     def common(page):
+        translated = page not in ENGLISH
         address = lambda code: SITE + path(code, page)
-        alternates = [f'<link rel="alternate" hreflang="{code}" href="{address(code)}" />' for code in built]
+        alternates = [f'<link rel="alternate" hreflang="{code}" href="{address(code)}" />' for code in built if translated]
         alternates.append(f'<link rel="alternate" hreflang="x-default" href="{address("en")}" />')
+        if not translated:
+            alternates = []
         languages = " ".join(
             f'<b lang="{code}">{names[code]}</b>'
             if code == lang
-            else f'<a href="{path(code, page)}" hreflang="{code}" lang="{code}">{names[code]}</a>'
+            else f'<a href="{path(code, page if translated else "")}" hreflang="{code}" lang="{code}">{names[code]}</a>'
             for code in built
         )
-        about = " ".join(f'<a href="{path(lang, slug)}">{words["guides"][slug]["card"]}</a>' for slug in ABOUT.values())
+        about = " ".join(f'<a href="{path(lang, slug)}">{words["guides"][slug]["card"]}</a>' for slug in about_pages)
         footer = f"""<footer class="wrapper">
       <a class="brand" href="{path(lang)}"><img class="icon" src="/assets/cubi_icon.png" width="38" height="38" alt="" />Cubi</a>
       <a href="{path(lang, "pricing")}">{words["pricing"]}</a>
@@ -349,7 +356,7 @@ def build(words, built):
 
     # Guides and the pages about the app
     toggle = re.search(r'<button class="theme-toggle".*?</button>', (HERE / "home.html").read_text(), re.S)[0]
-    for slug in [*CARDS, *ABOUT.values()]:
+    for slug in [*CARDS, *about_pages]:
         guide = words["guides"][slug]
         about = slug not in CARDS
         page = slug if about else f"guides/{slug}"
@@ -416,14 +423,18 @@ def check(words, english):
     for key, text in english.items():
         if isinstance(text, str) and key != "p_rows":
             assert tags(text) == tags(words[key]), (lang, key, tags(text), tags(words[key]))
+    # The other languages don't link to the pages that are only in English.
+    links = lambda t: sorted(link for link in re.findall(r"\]\(([\w-]+)\)", t) if link not in ENGLISH)
     for slug, guide in english["guides"].items():
+        if slug in ENGLISH:
+            continue
         other = words["guides"][slug]
         assert guide.keys() == other.keys(), (lang, slug)
         assert len(guide["blocks"]) == len(other["blocks"]), (lang, slug, len(guide["blocks"]), len(other["blocks"]))
         for a, b in zip(guide["blocks"], other["blocks"]):
             shape = lambda t: (
                 re.match(r"#+|>|-|\||!|`|", t)[0], t.count("\n"), t.count("**"),
-                sorted(re.findall(r"`[^`]+`", t)), sorted(re.findall(r"\]\([\w-]+\)", t)),
+                sorted(re.findall(r"`[^`]+`", t)), links(t),
             )  # fmt: skip
             assert shape(a) == shape(b), (lang, slug, a, b)
 
@@ -438,17 +449,19 @@ pictures.mkdir(exist_ok=True)
 for name, (moves, how) in PICTURES.items():
     (pictures / f"{name}.svg").write_text(Cube(moves).draw(**how))
 
+pages = {}
 for words in texts.values():
     check(words, english)
-    pages = build(words, built)
+    pages[words["lang"]] = build(words, built)
 
 urls = []
-for page in pages:
+for page in pages["en"]:
+    langs = [lang for lang in built if page in pages[lang]]
     links = "".join(
-        f'\n    <xhtml:link rel="alternate" hreflang="{code}" href="{SITE}{path(code, page)}"/>' for code in built
+        f'\n    <xhtml:link rel="alternate" hreflang="{code}" href="{SITE}{path(code, page)}"/>' for code in langs if len(langs) > 1
     )
-    updated = ABOUT_UPDATED if page in ("", *ABOUT.values()) else UPDATED
-    urls += [f"  <url>\n    <loc>{SITE}{path(lang, page)}</loc>\n    <lastmod>{updated}</lastmod>{links}\n  </url>" for lang in built]
+    updated = ABOUT_UPDATED if page in ("", *ABOUT.values(), *ENGLISH) else UPDATED
+    urls += [f"  <url>\n    <loc>{SITE}{path(lang, page)}</loc>\n    <lastmod>{updated}</lastmod>{links}\n  </url>" for lang in langs]
 urls += [f"  <url>\n    <loc>{SITE}/{page}/</loc>\n    <lastmod>2026-12-23</lastmod>\n  </url>" for page in ("privacy", "terms", "refunds")]
 (ROOT / "sitemap.xml").write_text(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
@@ -468,7 +481,7 @@ listed = lambda slugs: "\n".join(
 
 ## About Cubi
 
-{listed(ABOUT.values())}
+{listed([*ABOUT.values(), *ENGLISH])}
 
 ## Guides
 
@@ -478,4 +491,4 @@ listed = lambda slugs: "\n".join(
 
 {chr(10).join(f"- [{names[lang]}]({SITE}{path(lang)})" for lang in built if lang != "en")}
 """)
-print(f"{len(built)} languages, {len(built) * len(pages)} pages")
+print(f"{len(built)} languages, {sum(map(len, pages.values()))} pages")

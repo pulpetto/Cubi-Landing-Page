@@ -270,7 +270,7 @@ Im Uhrzeigersinn heißt immer: **so, als würdest du direkt auf diese Seite scha
 | `F` | Vorne | dreht nach rechts, wie ein Lenkrad | `F'` nach links |
 | `B` | Hinten | die obere Reihe geht nach links | `B'` nach rechts |
 
-## Warum L und D verkehrt wirken
+## Warum fühlen sich L und D verkehrt an?
 
 `R` geht nach oben, aber `L` nach unten. Beides ist im Uhrzeigersinn. Stell dir vor, du gehst um den Würfel herum und schaust auf die linke Seite: Von dort wandert ihre Vorderkante im Uhrzeigersinn nach unten. Genauso ist es bei `D`, das du von unten ansehen müsstest, und bei `B`, von hinten.
 
@@ -290,7 +290,7 @@ Rechts hoch, oben nach links, rechts runter, oben nach rechts. Mach die vier Zü
 - **Strich und 2 verwechseln.** Ein Strich ändert die Richtung. Eine 2 ist eine halbe Drehung, da ist die Richtung egal.
 - **Hetzen.** Sag die Buchstaben am Anfang laut. Das Tempo kommt von allein.
 
-## Andere Buchstaben, die dir begegnen können
+## Was bedeuten x, M und Rw?
 
 - `x`, `y` und `z` drehen den **ganzen Würfel**. `y` dreht ihn in dieselbe Richtung wie `U`.
 - `M` dreht die Scheibe zwischen links und rechts, in dieselbe Richtung wie `L`.
@@ -308,7 +308,7 @@ description: Mach ein weißes Kreuz, das zu jeder Seite deines 3×3-Würfels pas
 
 > Bau zuerst ein Gänseblümchen: vier weiße Kanten um die gelbe Mitte. Dann dreh oben, bis die Seitenfarbe eines Blatts zur Mitte darunter passt, und dreh diese Seite zweimal. Mach das mit allen vier Blättern, und das weiße Kreuz passt auf jeder Seite.
 
-## So sieht ein fertiges Kreuz aus
+## Wie sieht ein fertiges weißes Kreuz aus?
 
 ![Weißes Kreuz, dessen Kanten zu den Mitten der Seiten passen](cross)
 
@@ -340,7 +340,7 @@ Das Blatt ist nun auf der weißen Seite, gleich am richtigen Platz. Dreh oben, u
 
 Geh einmal um den Würfel und schau auf jeder Seite die untere Kante an. Ihre Farbe sollte zur Mitte darüber passen, viermal. Dann dreh den Würfel um: Da ist dein weißes Kreuz.
 
-## Wenn etwas nicht passt
+## Was tun, wenn etwas nicht passt?
 
 - **Eine Kante hat die falsche Farbe:** Dreh ihre Seite zweimal, um sie nach oben zu holen. Bring sie über ihre eigene Mitte und dreh dort zweimal.
 - **Zwei Kanten sind vertauscht:** Hol beide nach oben und setz sie nacheinander wieder ein.
@@ -390,7 +390,7 @@ Beim Gänseblümchen bewegst du jede weiße Kante zweimal: hoch und wieder runte
 
 Schau dir den Würfel vorher an und plane die ersten zwei Kanten. Mit der Zeit planst du alle vier vor dem ersten Zug.
 
-## Miss deine Zeit richtig
+## Wie messe ich meinen Fortschritt?
 
 Ein Glückstreffer sagt wenig aus. Stopp fünf Versuche, streich den besten und den schlechtesten und nimm den Durchschnitt der anderen drei. Mach das einmal pro Woche und schreib es auf.
 
@@ -481,7 +481,7 @@ description: Den 3×3-Würfel mit App, Video, Anleitung oder Solver lösen? Ein 
 
 > Nimm Cubi, wenn du beim Drehen lernen und dabei korrigiert werden willst. Nimm ein Video oder eine Anleitung, wenn du gratis und mit einem Würfel in der Hand lernen willst. Nimm einen Solver, wenn du nur jetzt einen Würfel gelöst haben willst.
 
-## Auf einen Blick
+## Worin unterscheiden sie sich?
 
 | Was zählt | Cubi | Video | Anleitung | Solver |
 | Du lernst, ihn selbst zu lösen | Ja | Ja | Ja | Nein |

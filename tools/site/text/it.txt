@@ -270,7 +270,7 @@ Il senso orario è sempre **come se guardassi quella faccia di fronte**. Per le 
 | `F` | Davanti | gira a destra, come un volante | `F'` a sinistra |
 | `B` | Dietro | la sua fila in alto va a sinistra | `B'` a destra |
 
-## Perché L e D sembrano al contrario
+## Perché L e D sembrano girare al contrario?
 
 `R` sale, ma `L` scende. Entrambe vanno in senso orario. Immagina di girare intorno al cubo e guardare la faccia sinistra: da lì, il senso orario porta giù il suo bordo davanti. Vale lo stesso per `D`, che dovresti guardare da sotto, e per `B`, da dietro.
 
@@ -290,7 +290,7 @@ Destra su, in alto a sinistra, destra giù, in alto a destra. Fai le quattro mos
 - **Confondere l’apostrofo e il 2.** L’apostrofo cambia la direzione. Il 2 è mezzo giro, e lì la direzione non conta.
 - **Avere fretta.** All’inizio di’ le lettere ad alta voce. La velocità arriva da sola.
 
-## Altre lettere che puoi trovare
+## Cosa significano x, M e Rw?
 
 - `x`, `y` e `z` girano il **cubo intero**. `y` lo gira nella stessa direzione di `U`.
 - `M` gira la fetta tra sinistra e destra, nella stessa direzione di `L`.
@@ -308,7 +308,7 @@ description: Fai una croce bianca che combacia con ogni faccia del cubo 3×3: pa
 
 > Prima fai una margherita: quattro spigoli bianchi intorno al centro giallo. Poi gira in alto finché il colore laterale di un petalo combacia con il centro sotto, e gira quella faccia due volte. Fallo con tutti e quattro i petali e la croce bianca combacia su ogni faccia.
 
-## Com’è una croce finita
+## Com’è fatta una croce bianca finita?
 
 ![Croce bianca con gli spigoli che combaciano con i centri delle facce](cross)
 
@@ -340,7 +340,7 @@ Il petalo è già sulla faccia bianca, subito al suo posto. Gira in alto per all
 
 Fai il giro del cubo e guarda lo spigolo in basso di ogni faccia. Il suo colore deve combaciare con il centro sopra, quattro volte. Poi capovolgi il cubo: ecco la tua croce bianca.
 
-## Se qualcosa non combacia
+## E se qualcosa non combacia?
 
 - **Uno spigolo ha il colore sbagliato:** gira la sua faccia due volte per riportarlo su. Allinealo con il suo centro e gira quella faccia due volte.
 - **Due spigoli sono scambiati:** riportali su entrambi e rimettili giù uno alla volta.
@@ -390,7 +390,7 @@ La margherita muove ogni spigolo bianco due volte: su e poi giù. Quando ti vien
 
 Prima di iniziare, osserva il cubo e pianifica i primi due spigoli. Con il tempo li pianificherai tutti e quattro prima della prima mossa.
 
-## Misura bene il tuo tempo
+## Come misuro i miei progressi?
 
 Un colpo di fortuna dice poco. Cronometra cinque tentativi, togli il migliore e il peggiore e fai la media degli altri tre. Fallo una volta a settimana e scrivi il risultato.
 
@@ -481,7 +481,7 @@ description: App, video, guida scritta o risolutore per il cubo 3×3? Un confron
 
 > Scegli Cubi se vuoi imparare girando ed essere corretto man mano. Scegli un video o una guida scritta se vuoi imparare gratis con un cubo in mano. Scegli un risolutore se ti serve solo un cubo risolto adesso.
 
-## In breve
+## In cosa sono diversi?
 
 | Cosa conta | Cubi | Video | Guida scritta | Risolutore |
 | Impari a risolverlo tu | Sì | Sì | Sì | No |
