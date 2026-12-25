@@ -47,9 +47,8 @@ const Cube = (() => {
     return pieces;
   }
 
-  // SVG paths for the cube, seen from above its front right edge. `move` is a turn that is
-  // `progress` (0 to 1) of the way through.
-  function draw(pieces, { move = "U", progress = 0, scale = 50 } = {}) {
+  // Where the viewer is: above the front right edge.
+  function view(scale) {
     const yaw = 0.75;
     const pitch = 0.6;
     const eye = [Math.sin(yaw) * Math.cos(pitch), Math.sin(pitch), Math.cos(yaw) * Math.cos(pitch)];
@@ -57,6 +56,13 @@ const Cube = (() => {
     const up = cross(eye, right);
     const point = (v) => [dot(v, right) * scale, -dot(v, up) * scale];
     const text = (p) => p.map((n) => +n.toFixed(1)).join(" ");
+    return { eye, point, text };
+  }
+
+  // SVG paths for the cube, seen from above its front right edge. `move` is a turn that is
+  // `progress` (0 to 1) of the way through.
+  function draw(pieces, { move = "U", progress = 0, scale = 50 } = {}) {
+    const { eye, point, text } = view(scale);
 
     const { axis, angle, moves } = parse(move);
     const layer = (piece) => Math.round(dot(piece.at, axis)) * Math.sign(dot(axis, eye) || 1);
@@ -94,5 +100,22 @@ const Cube = (() => {
     return svg;
   }
 
-  return { create, turn, draw };
+  // An arrow around the side that turns, on the half that faces the viewer.
+  function arrow(move, scale = 50) {
+    const { eye, point, text } = view(scale);
+    const { axis, angle } = parse(move);
+    const facing = mix(eye, 1, axis, -dot(axis, eye));
+    const length = Math.hypot(...facing);
+    const arc = Array.from({ length: 21 }, (_, i) =>
+      point(mix(spin(facing.map((n) => n / length), axis, Math.sign(angle) * (i / 20 - 0.5) * 1.5), 2.05, axis, 1.15)));
+    const [[ax, ay], , [bx, by]] = arc.slice(-3);
+    const size = Math.hypot(bx - ax, by - ay);
+    const [dx, dy] = [(bx - ax) / size, (by - ay) / size];
+    const head = [-1, 1].map((s) => [bx - 17 * dx + s * 17 * dy, by - 17 * dy - s * 17 * dx]);
+    const d = `M${arc.map(text).join("L")}M${text(head[0])}L${text(arc[20])}L${text(head[1])}`;
+    const line = `<path fill="none" stroke-linecap="round" stroke-linejoin="round" d="${d}"`;
+    return `${line} stroke="#fff" stroke-width="17"/>${line} stroke="#087fe3" stroke-width="9"/>`;
+  }
+
+  return { create, turn, draw, arrow };
 })();

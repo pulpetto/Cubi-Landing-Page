@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rubik’s Cube Solver for Beginners: Get Unstuck, Step by Step</title>
+    <meta name="description" content="Stuck on a 3×3 Rubik’s Cube? Enter your colors and this free solver finds the step you’re on, then shows every turn and why you make it. No sign-up." />
+    <link rel="canonical" href="https://trycubi.app/cube-solver/" />
+    
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Cubi" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://trycubi.app/cube-solver/" />
+    <meta property="og:title" content="Rubik’s Cube Solver for Beginners: Get Unstuck, Step by Step" />
+    <meta property="og:description" content="Stuck on a 3×3 Rubik’s Cube? Enter your colors and this free solver finds the step you’re on, then shows every turn and why you make it. No sign-up." />
+    <meta property="og:image" content="https://trycubi.app/assets/og-image.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://trycubi.app/cube-solver/#page",
+      "name": "Free cube solver for beginners",
+      "about": {
+        "@id": "https://trycubi.app/#app"
+      },
+      "description": "Stuck on a 3×3 Rubik’s Cube? Enter your colors and this free solver finds the step you’re on, then shows every turn and why you make it. No sign-up.",
+      "url": "https://trycubi.app/cube-solver/",
+      "mainEntityOfPage": "https://trycubi.app/cube-solver/",
+      "image": "https://trycubi.app/assets/og-image.jpg",
+      "inLanguage": "en",
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "author": {
+        "@id": "https://trycubi.app/#organization"
+      },
+      "publisher": {
+        "@id": "https://trycubi.app/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Cubi",
+          "item": "https://trycubi.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Free cube solver for beginners",
+          "item": "https://trycubi.app/cube-solver/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://trycubi.app/#organization",
+      "name": "WIKTOR BARON LABS",
+      "url": "https://trycubi.app/",
+      "logo": "https://trycubi.app/assets/cubi_icon.png",
+      "email": "developer@breadlabs.app",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ul. Jana Heweliusza 11/811",
+        "postalCode": "80-890",
+        "addressLocality": "Gdańsk",
+        "addressCountry": "PL"
+      },
+      "sameAs": [
+        "https://apps.apple.com/app/id6828014930",
+        "https://play.google.com/store/apps/details?id=app.trycubi"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://trycubi.app/cube-solver/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why does my white cross not match the sides?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each white edge has a second color, and that color has to meet the center of the same color. If it doesn’t, the edge is next to the white center but in the wrong place. Our white cross guide shows how to line them up."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if there is no edge left to put in the middle layer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If every edge in the top layer has yellow on it and the middle layer still isn’t done, an edge is stuck in the middle layer in the wrong place or the wrong way round. Put any other edge in its place with the usual moves. The stuck one comes out on top, and you can place it correctly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why can’t I get a yellow cross?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you see exactly one or three yellow edges facing up, and both lower layers are solved, an edge was put back the wrong way round. No turns can fix that. Pop one edge out, flip it and push it back in. With none or two facing up, your cube is fine: repeat F R U R' U' F'."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is only one corner twisted?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A single twisted corner can’t happen by turning. The corner was twisted by force, by a drop or by hand. Twist it back in place by hand, or take the cube apart and put it back together solved. If two or more corners are twisted, that’s often normal, and the last step fixes them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why did my cube get messed up in the last step?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The lower layers look broken while you twist the last corners. They come back when the last corner is done, if you turn only the top between corners and never turn the whole cube. Finish R' D' R D every time, even when the corner already looks right."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can every Rubik’s Cube be solved?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every cube that was mixed up by turning can be solved. A cube that was taken apart and put back at random has only a 1 in 12 chance. This solver checks your cube first and tells you if a corner is twisted, an edge is flipped or two pieces are swapped."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://trycubi.app/#app",
+      "name": "Cubi",
+      "description": "Learn to solve a 3×3 cube on your own, one 2-minute lesson at a time. Try your first lesson free with Cubi.",
+      "url": "https://trycubi.app/",
+      "image": "https://trycubi.app/assets/cubi_icon.png",
+      "downloadUrl": [
+        "https://apps.apple.com/app/id6828014930",
+        "https://play.google.com/store/apps/details?id=app.trycubi"
+      ],
+      "operatingSystem": "iOS, Android",
+      "applicationCategory": "EducationalApplication",
+      "inLanguage": [
+        "en",
+        "de",
+        "es",
+        "fr",
+        "it",
+        "pt",
+        "pl",
+        "ru",
+        "tr",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "isAccessibleForFree": true,
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "First lesson free",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Cubi Pro: Yearly",
+          "price": "49.99",
+          "priceCurrency": "USD"
+        },
+        {
+          "@type": "Offer",
+          "name": "Cubi Pro: Lifetime",
+          "price": "99.99",
+          "priceCurrency": "USD"
+        }
+      ],
+      "publisher": {
+        "@id": "https://trycubi.app/#organization"
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://trycubi.app/cube-solver/#tool",
+      "name": "Free cube solver for beginners",
+      "description": "Stuck on a 3×3 Rubik’s Cube? Enter your colors and this free solver finds the step you’re on, then shows every turn and why you make it. No sign-up.",
+      "url": "https://trycubi.app/cube-solver/",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://trycubi.app/#organization"
+      }
+    }
+  ]
+}
+    </script>
+    <link rel="preload" href="/assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/landing.css" />
+    <link rel="stylesheet" href="/guide.css" />
+    <link rel="stylesheet" href="/solver.css" />
+    <link id="dark-theme" rel="stylesheet" href="/dark.css" media="(prefers-color-scheme: dark)" />
+    <script src="/theme.js"></script>
+  </head>
+  <body>
+    <header class="wrapper">
+      <a class="brand" href="/" aria-label="Cubi home">
+        <img class="icon" src="/assets/cubi_icon.png" alt="" width="52" height="52" />Cubi
+      </a>
+      <div class="actions">
+        <button class="theme-toggle" aria-label="Dark mode" aria-pressed="false" hidden>
+          <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M11 2.4A9.9 9.9 0 1 0 21.6 13 8.3 8.3 0 0 1 11 2.4Z"/>
+            <path d="M18 1.5Q18.6 5 22 6q-3.4.8-4 4.5Q17.3 6.8 14 6q3.3-1 4-4.5Z"/>
+          </svg>
+          <svg class="sun" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <circle cx="12" cy="12" r="5.6"/>
+            <path d="M12 1.5V4m0 16v2.5M1.5 12H4m16 0h2.5M4.6 4.6l1.8 1.8m11.2 11.2 1.8 1.8m0-14.8-1.8 1.8M6.4 17.6l-1.8 1.8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <a class="button" href="/#download">Get Cubi</a>
+      </div>
+    </header>
+
+    <main class="wrapper guide">
+      <span class="tag">Free tool</span>
+<h1>Stuck on your cube? Find your next turn</h1>
+<p class="updated">Updated: <time datetime="2026-12-25">2026-12-25</time></p>
+<p class="answer">Enter the colors of your 3×3 and this free solver finds the step you’re on. Then it takes you to a solved cube one turn at a time, and tells you what each part is for.</p>
+<section class="solver" aria-label="Cube solver">
+<noscript><p class="problem">The solver needs JavaScript. Without it, follow <a href="/guides/how-to-solve-a-3x3-cube/">the step-by-step guide</a>.</p></noscript>
+<div class="enter" hidden>
+  <h2>Enter your colors</h2>
+  <p class="hold" aria-live="polite"></p>
+  <div class="paint">
+    <div class="face"><i></i><i></i><i></i><i></i><div class="cells" role="group"></div></div>
+    <div class="side">
+      <div class="colors" role="group" aria-label="Color for the marked square"></div>
+      <div class="more"><button type="button" class="undo">Undo</button> <button type="button" class="clear">Start over</button></div>
+    </div>
+  </div>
+  <div class="problem" role="alert" hidden></div>
+  <button type="button" class="button start" hidden>Show my first turn</button>
+  <div class="net" role="group" aria-label="Sides of your cube"></div>
+  <p class="example">No cube at hand? <button type="button">Try a mixed-up one</button></p>
+</div>
+<div class="solve" hidden>
+  <ol class="progress" aria-label="The seven steps"></ol>
+  <h2 tabindex="-1"></h2>
+  <div class="turning">
+    <svg viewBox="-125 -130 250 260" role="img" aria-label="How your cube should look now"></svg>
+    <div>
+      <p class="why"></p>
+      <p class="moves" translate="no"></p>
+      <p class="now" aria-live="polite"></p>
+      <div class="buttons"><button type="button" class="backward" aria-label="Previous turn">Back</button> <button type="button" class="button forward"></button></div>
+      <p class="count"></p>
+    </div>
+  </div>
+  <div class="finished" hidden>
+    <a class="button" href="/#download">Get Cubi</a>
+    <button type="button" class="again">Solve another cube</button>
+  </div>
+  <p class="fix"><button type="button">My cube looks different</button></p>
+</div>
+</section>
+<script src="/cube.js" defer></script>
+<script src="/solver.js" defer></script>
+<script src="/solver-page.js" defer></script>
+<h2>How does this cube solver work?</h2>
+<p>It uses the same seven steps as our <a href="/guides/how-to-solve-a-3x3-cube/">beginner’s guide</a>: white cross, white corners, middle layer, yellow cross, yellow edges, yellow corners and the final twist. It keeps what you’ve already solved and starts at the first unfinished step.</p>
+<p>A mixed-up cube usually takes about 150 turns this way. Solvers made for the shortest answer need 20 or so, but those turns don’t follow steps you could learn. If you’re only a few turns from solved, this one skips the steps and finishes the cube.</p>
+<p>It works for any standard 3×3 with white opposite yellow, green opposite blue and red opposite orange. Your colors stay in your browser.</p>
+<h2>Why am I stuck?</h2>
+<h3>Why does my white cross not match the sides?</h3>
+<p>Each white edge has a second color, and that color has to meet the center of the same color. If it doesn’t, the edge is next to the white center but in the wrong place. Our <a href="/guides/white-cross/">white cross guide</a> shows how to line them up.</p>
+<h3>What if there is no edge left to put in the middle layer?</h3>
+<p>If every edge in the top layer has yellow on it and the middle layer still isn’t done, an edge is stuck in the middle layer in the wrong place or the wrong way round. Put any other edge in its place with the usual moves. The stuck one comes out on top, and you can place it correctly.</p>
+<h3>Why can’t I get a yellow cross?</h3>
+<p>If you see exactly one or three yellow edges facing up, and both lower layers are solved, an edge was put back the wrong way round. No turns can fix that. Pop one edge out, flip it and push it back in. With none or two facing up, your cube is fine: repeat <code>F R U R' U' F'</code>.</p>
+<h3>Why is only one corner twisted?</h3>
+<p>A single twisted corner can’t happen by turning. The corner was twisted by force, by a drop or by hand. Twist it back in place by hand, or take the cube apart and put it back together solved. If two or more corners are twisted, that’s often normal, and the last step fixes them.</p>
+<h3>Why did my cube get messed up in the last step?</h3>
+<p>The lower layers look broken while you twist the last corners. They come back when the last corner is done, if you turn only the top between corners and never turn the whole cube. Finish <code>R' D' R D</code> every time, even when the corner already looks right.</p>
+<h3>Can every Rubik’s Cube be solved?</h3>
+<p>Every cube that was mixed up by turning can be solved. A cube that was taken apart and put back at random has only a 1 in 12 chance. This solver checks your cube first and tells you if a corner is twisted, an edge is flipped or two pieces are swapped.</p>
+      <aside class="cta">
+        <img src="/assets/cubi-solved.svg" alt="" width="640" height="560" loading="lazy" />
+        <div>
+          <h2>Rather learn it by turning?</h2>
+          <p>Cubi teaches this method on a 3D cube, two minutes at a time, and undoes your wrong turns. Your first lesson is free.</p>
+          <a class="button" href="/#download">Get Cubi</a>
+        </div>
+      </aside>
+      <h2 class="next">Read next</h2>
+      <div class="articles">
+          <article>
+            <img src="/assets/first-solve.svg" loading="lazy" alt="" width="360" height="180" />
+            <div>
+              <span class="tag">Start here</span>
+              <h3><a href="/guides/how-to-solve-a-3x3-cube/">How to solve a 3×3 cube for the first time</a></h3>
+            </div>
+          </article>
+          <article>
+            <img src="/assets/notation.svg" loading="lazy" alt="" width="360" height="180" />
+            <div>
+              <span class="tag">Basics</span>
+              <h3><a href="/guides/cube-notation/">How to read cube notation without getting lost</a></h3>
+            </div>
+          </article>
+          <article>
+            <img src="/assets/cross.svg" loading="lazy" alt="" width="360" height="180" />
+            <div>
+              <span class="tag">First layer</span>
+              <h3><a href="/guides/white-cross/">How to build a white cross that lines up on every side</a></h3>
+            </div>
+          </article>
+      </div>
+    </main>
+    <footer class="wrapper">
+      <a class="brand" href="/"><img class="icon" src="/assets/cubi_icon.png" width="38" height="38" alt="" />Cubi</a>
+      <a href="/pricing/">Pricing</a>
+      <a href="/refunds/">Refund Policy</a>
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms of Use</a>
+      <span>© 2026 Wiktor Baron</span>
+      <nav class="about" aria-label="About Cubi"><a href="/what-is-cubi/">What is Cubi?</a> <a href="/who-is-cubi-for/">Who is Cubi for?</a> <a href="/compare/">Cubi compared with videos, guides and solvers</a> <a href="/best-apps-to-learn-a-3x3-cube/">Best apps to learn the 3×3 cube</a> <a href="/cube-solver/">Free cube solver for beginners</a> <a href="/#faq">FAQ</a></nav>
+      <nav class="languages" aria-label="Languages"><b lang="en">English</b> <a href="/de/" hreflang="de" lang="de">Deutsch</a> <a href="/es/" hreflang="es" lang="es">Español</a> <a href="/fr/" hreflang="fr" lang="fr">Français</a> <a href="/it/" hreflang="it" lang="it">Italiano</a> <a href="/pt/" hreflang="pt" lang="pt">Português</a> <a href="/pl/" hreflang="pl" lang="pl">Polski</a> <a href="/ru/" hreflang="ru" lang="ru">Русский</a> <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a> <a href="/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/zh/" hreflang="zh" lang="zh">简体中文</a></nav>
+      <small>Rubik’s Cube is a trademark of its owner. Cubi isn’t affiliated with it.</small>
+    </footer>
+  </body>
+</html>

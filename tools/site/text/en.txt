@@ -160,7 +160,7 @@ Hold the cube with **yellow on top** and **green in front** for all seven steps.
 
 Put the four white edges around the yellow center first, like the petals of a daisy. Then take one petal at a time: turn the top until its side color meets the center of the same color, and turn that side twice. The petal lands on the bottom, next to the white center.
 
-Do this four times and you have a white cross that matches every side. Stuck? See [the white cross, step by step](white-cross).
+Do this four times and you have a white cross that matches every side. Stuck? See [the white cross, step by step](white-cross), or enter your colors in the [free cube solver](cube-solver) and it shows your next turn.
 
 ## Step 2: Add the white corners
 
@@ -429,7 +429,7 @@ The first lesson is free. Cubi Pro unlocks the full course, with a yearly subscr
 
 ## Is Cubi a cube solver?
 
-No. It doesn’t scan your cube and give you a list of moves. It teaches you a method that works for any scramble, so you won’t need the app to solve the next one.
+No. It doesn’t scan your cube and give you a list of moves. It teaches you a method that works for any scramble, so you won’t need the app to solve the next one. If you’re stuck on a cube right now, use our [free cube solver](cube-solver) on this site.
 
 Next: [who Cubi is for](who-is-cubi-for) and [how it compares with videos, guides and solvers](compare).
 
@@ -496,7 +496,7 @@ description: Should you learn a 3×3 cube with an app, a video, a written guide 
 
 - **Video:** you like to watch someone’s hands, and you don’t mind pausing.
 - **Written guide:** you want to look up a step quickly. Ours is free: [how to solve a 3×3 cube](how-to-solve-a-3x3-cube).
-- **Solver:** you want this one cube solved. The next scramble needs a new list of moves.
+- **Solver:** you want this one cube solved. The next scramble needs a new list of moves. Ours is free and explains each step: [cube solver](cube-solver).
 - **Cubi:** you want to know right away when a turn is wrong, and practice a little every day.
 
 ## Common questions
@@ -552,8 +552,55 @@ If you’ve given up before, start with Cubi’s free first lesson and see if le
 
 ### Is there an app that scans a Rubik’s Cube and solves it?
 
-Yes. Rubik’s Cube Solver & Tutorial and Cube Coach both list a camera scanner. Cubi doesn’t have one, because it teaches you to solve the cube yourself.
+Yes. Rubik’s Cube Solver & Tutorial and Cube Coach both list a camera scanner. Cubi doesn’t have one, because it teaches you to solve the cube yourself. If you don’t mind entering the colors by hand, our [free cube solver](cube-solver) works in your browser.
 
 ### Can an app really teach you to solve a cube?
 
 Yes, if you do the turns yourself. Following a solver’s list of moves gets the cube solved, but you won’t remember how. Pick an app with lessons, and practice until you no longer need the hints.
+
+=== cube-solver
+tag: Free tool
+card: Free cube solver for beginners
+title: Rubik’s Cube Solver for Beginners: Get Unstuck, Step by Step
+description: Stuck on a 3×3 Rubik’s Cube? Enter your colors and this free solver finds the step you’re on, then shows every turn and why you make it. No sign-up.
+home: Stuck on a real cube right now? Our [free cube solver](cube-solver) finds your step and shows you the next turn.
+
+# Stuck on your cube? Find your next turn
+
+> Enter the colors of your 3×3 and this free solver finds the step you’re on. Then it takes you to a solved cube one turn at a time, and tells you what each part is for.
+
+{{tool}}
+
+## How does this cube solver work?
+
+It uses the same seven steps as our [beginner’s guide](how-to-solve-a-3x3-cube): white cross, white corners, middle layer, yellow cross, yellow edges, yellow corners and the final twist. It keeps what you’ve already solved and starts at the first unfinished step.
+
+A mixed-up cube usually takes about 150 turns this way. Solvers made for the shortest answer need 20 or so, but those turns don’t follow steps you could learn. If you’re only a few turns from solved, this one skips the steps and finishes the cube.
+
+It works for any standard 3×3 with white opposite yellow, green opposite blue and red opposite orange. Your colors stay in your browser.
+
+## Why am I stuck?
+
+### Why does my white cross not match the sides?
+
+Each white edge has a second color, and that color has to meet the center of the same color. If it doesn’t, the edge is next to the white center but in the wrong place. Our [white cross guide](white-cross) shows how to line them up.
+
+### What if there is no edge left to put in the middle layer?
+
+If every edge in the top layer has yellow on it and the middle layer still isn’t done, an edge is stuck in the middle layer in the wrong place or the wrong way round. Put any other edge in its place with the usual moves. The stuck one comes out on top, and you can place it correctly.
+
+### Why can’t I get a yellow cross?
+
+If you see exactly one or three yellow edges facing up, and both lower layers are solved, an edge was put back the wrong way round. No turns can fix that. Pop one edge out, flip it and push it back in. With none or two facing up, your cube is fine: repeat `F R U R' U' F'`.
+
+### Why is only one corner twisted?
+
+A single twisted corner can’t happen by turning. The corner was twisted by force, by a drop or by hand. Twist it back in place by hand, or take the cube apart and put it back together solved. If two or more corners are twisted, that’s often normal, and the last step fixes them.
+
+### Why did my cube get messed up in the last step?
+
+The lower layers look broken while you twist the last corners. They come back when the last corner is done, if you turn only the top between corners and never turn the whole cube. Finish `R' D' R D` every time, even when the corner already looks right.
+
+### Can every Rubik’s Cube be solved?
+
+Every cube that was mixed up by turning can be solved. A cube that was taken apart and put back at random has only a 1 in 12 chance. This solver checks your cube first and tells you if a corner is twisted, an edge is flipped or two pieces are swapped.
