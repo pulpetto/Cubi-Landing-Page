@@ -61,6 +61,12 @@ screen3_alt: Uma sequência de 12 dias no Cubi.
 guides_text: Leituras curtas e grátis para quando o cubo te deixar sem saída.
 faq_title: Antes de começar
 faq_more: Outra dúvida? <a href="mailto:developer@breadlabs.app">Escreva para o Cubi</a>
+q_what: O que é o Cubi?
+a_what: O Cubi é um app para iPhone, iPad e Android que ensina você a resolver um cubo 3×3 por conta própria, em lições de cerca de dois minutos. <a href="{what}">Mais sobre o Cubi</a>
+q_who: Para quem é o Cubi?
+a_who: Para iniciantes. É para você se nunca resolveu um 3×3, se já desistiu ou se ainda precisa de um guia. <a href="{who}">Veja se combina com você</a>
+q_compare: Qual a diferença entre o Cubi, os vídeos e os solucionadores?
+a_compare: Um vídeo mostra os giros, e um solucionador dá os giros para um único cubo embaralhado. No Cubi, é você quem gira, e ele corrige os erros até você resolver qualquer cubo embaralhado. <a href="{compare}">Ver a comparação</a>
 q_cube: Preciso de um cubo de verdade?
 a_cube: Não. Você aprende todos os giros no cubo 3D do app. Se tiver um 3×3 em casa, também pode acompanhar com ele.
 q_rubik: Funciona com o cubo mágico (cubo de Rubik)?
@@ -393,3 +399,110 @@ Trabalhe em uma coisa por vez. Se tentar as três juntas, tudo vai parecer pior 
 ## E depois?
 
 Quando você resolver sem pausas, o próximo grande passo é colocar um canto branco junto com a aresta da camada do meio. Isso se chama **F2L**, do inglês “first two layers”, e substitui os passos 2 e 3 do [método para iniciantes](how-to-solve-a-3x3-cube).
+
+=== what-is-cubi
+tag: Sobre o Cubi
+card: O que é o Cubi?
+title: O que é o Cubi? O app que ensina a resolver o cubo 3×3
+description: O Cubi é um app para iPhone, iPad e Android que ensina você a resolver um cubo 3×3 por conta própria em lições de 2 minutos. Como funciona e quanto custa.
+
+# O que é o Cubi?
+
+> O Cubi é um app para iPhone, iPad e Android que ensina você a resolver um cubo 3×3 por conta própria. Você aprende girando um cubo 3D, em lições de cerca de dois minutos, do primeiro giro ao cubo resolvido.
+
+## Como funciona?
+
+- **É você quem gira.** Se errar, o Cubi desfaz o giro e diz qual tentar.
+- **Você pode pedir uma dica.** Quando travar, o Cubi mostra o próximo giro.
+- **Você avança camada por camada.** Primeiro a cruz branca, depois o resto do cubo, um passinho de cada vez.
+- **Não precisa conhecer as letras.** As lições mostram os giros em palavras ou na notação do cubo.
+
+## Preciso de um cubo?
+
+Não. Tudo acontece no cubo 3D do app. Se tiver um 3×3, pode acompanhar com ele.
+
+## Quanto custa?
+
+A primeira lição é grátis. O Cubi Pro libera o curso completo, com assinatura anual ou compra única. Não há anúncios. [Ver preços](pricing)
+
+## O Cubi é um solucionador de cubos?
+
+Não. Ele não escaneia o seu cubo nem dá uma lista de giros. Ele ensina um método que funciona com qualquer cubo embaralhado, então você não vai precisar do app para resolver o próximo.
+
+A seguir: [para quem é o Cubi](who-is-cubi-for) e [o Cubi comparado com vídeos, guias e solucionadores](compare).
+
+=== who-is-cubi-for
+tag: Sobre o Cubi
+card: Para quem é o Cubi?
+title: Para quem é o Cubi? Para iniciantes no cubo 3×3
+description: O Cubi é para iniciantes que nunca resolveram um cubo 3×3, desistiram ou ainda precisam de um guia. Veja para quem serve e para quem não serve.
+
+# Para quem é o Cubi?
+
+> O Cubi é para iniciantes: quem nunca resolveu um cubo 3×3, quem já desistiu ou quem só consegue com um guia aberto. Você não precisa ter um cubo nem conhecer nenhum giro.
+
+## O Cubi é para você se
+
+- você nunca resolveu um cubo e não sabe por onde começar
+- você tentou uma vez e travou
+- você consegue resolver, mas só com um vídeo ou guia ao lado
+- você tem alguns minutos por dia, não uma noite inteira
+- você quer aprender junto com seus filhos
+
+## O Cubi não é para você se
+
+- você já resolve por conta própria e procura métodos avançados de velocidade
+- você quer aprender um 2×2, um 4×4 ou outro quebra-cabeça, porque o Cubi só ensina o 3×3
+- você só quer um cubo resolvido agora, porque um solucionador é mais rápido
+
+Na dúvida? Veja [o Cubi comparado com vídeos, guias e solucionadores](compare).
+
+## Perguntas frequentes
+
+### Preciso ser bom em matemática?
+
+Não. Você aprende algumas sequências curtas de giros e quando usar cada uma.
+
+### Crianças podem usar o Cubi?
+
+Sim, se souberem ler instruções curtas. O Cubi não tem anúncios, chat nem recursos sociais, e a conta é opcional. Os pais podem aprovar compras pelo controle parental da Apple ou do Google.
+
+### Quanto tempo leva para aprender?
+
+Cerca de duas semanas com 10 minutos por dia, no plano do Cubi.
+
+=== compare
+tag: Sobre o Cubi
+card: O Cubi comparado com vídeos, guias e solucionadores
+title: Cubi, vídeos, guias ou solucionadores: qual escolher?
+description: App, vídeo, guia escrito ou solucionador para o cubo 3×3? Uma comparação curta e sincera do que cada um faz melhor.
+
+# O Cubi comparado com vídeos, guias e solucionadores
+
+> Escolha o Cubi se quer aprender girando e ser corrigido na hora. Escolha um vídeo ou um guia escrito se quer aprender de graça com um cubo nas mãos. Escolha um solucionador se só precisa de um cubo resolvido agora.
+
+## Em resumo
+
+| O que importa | Cubi | Vídeo | Guia escrito | Solucionador |
+| Você aprende a resolver sozinho | Sim | Sim | Sim | Não |
+| Percebe seus erros | Sim, no cubo 3D | Não | Não | Geralmente não |
+| Precisa ter um cubo | Não | Para praticar, sim | Para praticar, sim | Sim |
+| Ritmo | Lições de 2 minutos | Você pausa e volta | Você lê no seu ritmo | Uma lista de giros |
+| Preço | Primeira lição grátis, depois Cubi Pro | Geralmente grátis | Geralmente grátis | Muitas vezes grátis |
+
+## Quando cada um é a melhor escolha?
+
+- **Vídeo:** você gosta de ver as mãos de alguém e não se importa em pausar.
+- **Guia escrito:** você quer consultar um passo rapidamente. O nosso é grátis: [como resolver um cubo 3×3](how-to-solve-a-3x3-cube).
+- **Solucionador:** você quer resolver só este cubo. O próximo vai precisar de outra lista de giros.
+- **Cubi:** você quer saber na hora se um giro está errado e praticar um pouco todo dia.
+
+## Perguntas frequentes
+
+### Posso usar o Cubi junto com um vídeo ou guia?
+
+Sim. O Cubi ensina um método para iniciantes, camada por camada. Outros guias podem usar giros diferentes para o mesmo passo, então fique com um só até resolver o primeiro cubo.
+
+### O Cubi é melhor que um vídeo grátis?
+
+Não para todo mundo. Se um vídeo já funciona para você, não precisa do Cubi. Ele ajuda se você vive se perdendo ou não percebe onde errou. A primeira lição é grátis, então dá para testar.

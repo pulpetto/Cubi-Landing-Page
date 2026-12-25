@@ -63,6 +63,12 @@ screen3_alt: A 12 day streak in Cubi.
 guides_text: Short, free reads for when a cube has you stumped.
 faq_title: Before you start
 faq_more: Something else on your mind? <a href="mailto:developer@breadlabs.app">Email Cubi support</a>
+q_what: What is Cubi?
+a_what: Cubi is an app for iPhone, iPad and Android that teaches you to solve a 3×3 cube on your own, in lessons of about two minutes. <a href="{what}">More about Cubi</a>
+q_who: Who is Cubi for?
+a_who: Beginners. It’s for you if you’ve never solved a 3×3, gave up before, or still need a guide. <a href="{who}">See if it fits you</a>
+q_compare: How does Cubi compare with videos and cube solvers?
+a_compare: A video shows you the moves, and a solver gives you the moves for one scramble. Cubi has you do the turns yourself and corrects the wrong ones, until you can solve any scramble. <a href="{compare}">Compare them</a>
 q_cube: Do I need a real cube?
 a_cube: No. You can learn every move on the 3D cube in the app. If you have a 3×3 at home, you can follow along with it too.
 q_rubik: Does it work with a Rubik’s Cube?
@@ -395,3 +401,110 @@ Work on one thing at a time. If you try all three at once, everything feels wors
 ## What comes after that?
 
 When you solve without pauses, the next big step is to put a white corner and its middle edge in together. It’s called **F2L**, short for “first two layers”, and it replaces steps 2 and 3 of the [beginner’s method](how-to-solve-a-3x3-cube).
+
+=== what-is-cubi
+tag: About Cubi
+card: What is Cubi?
+title: What Is Cubi? An App That Teaches You to Solve a 3×3
+description: Cubi is an app for iPhone, iPad and Android that teaches you to solve a 3×3 cube on your own, in 2-minute lessons. How it works and what it costs.
+
+# What is Cubi?
+
+> Cubi is an app for iPhone, iPad and Android that teaches you to solve a 3×3 cube on your own. You learn by turning a 3D cube, in lessons of about two minutes, from your first turn to a full solve.
+
+## How does it work?
+
+- **You do the turns.** If one is wrong, Cubi turns it back and tells you which one to try.
+- **You can ask for a hint.** Cubi shows you the next move when you’re stuck.
+- **You go layer by layer.** First the white cross, then the rest of the cube, one small step at a time.
+- **You don’t need to know the letters.** Lessons can show moves as words or in cube notation.
+
+## Do I need a cube?
+
+No. Everything happens on the 3D cube in the app. If you have a 3×3, you can follow along with it.
+
+## What does it cost?
+
+The first lesson is free. Cubi Pro unlocks the full course, with a yearly subscription or a one-time purchase. There are no ads. [See prices](pricing)
+
+## Is Cubi a cube solver?
+
+No. It doesn’t scan your cube and give you a list of moves. It teaches you a method that works for any scramble, so you won’t need the app to solve the next one.
+
+Next: [who Cubi is for](who-is-cubi-for) and [how it compares with videos, guides and solvers](compare).
+
+=== who-is-cubi-for
+tag: About Cubi
+card: Who is Cubi for?
+title: Who Is Cubi For? Beginners Learning to Solve a 3×3
+description: Cubi is for beginners who have never solved a 3×3 cube, gave up before or still need a guide. See who it suits, and who should pick something else.
+
+# Who is Cubi for?
+
+> Cubi is for beginners: people who have never solved a 3×3 cube, gave up before, or can only do it with a guide open. You don’t need a cube, and you don’t need to know any moves.
+
+## Cubi is for you if
+
+- you’ve never solved a cube and don’t know where to start
+- you tried once and got stuck
+- you can solve it, but only with a video or guide next to you
+- you have a few minutes a day, not a whole evening
+- you want to learn together with your kids
+
+## Cubi isn’t for you if
+
+- you already solve on your own and want advanced speed methods
+- you want to learn a 2×2, a 4×4 or another puzzle, because Cubi only teaches the 3×3
+- you just want one cube solved right now, because a solver is quicker
+
+Not sure? See [how Cubi compares with videos, guides and solvers](compare).
+
+## Common questions
+
+### Do I need to be good at math?
+
+No. You learn a few short sequences of moves and when to use them.
+
+### Can children use Cubi?
+
+Yes, if they can read short instructions. Cubi has no ads, no chat and no social features, and an account is optional. A parent can approve purchases through Apple’s or Google’s parental controls.
+
+### How long does it take to learn?
+
+About two weeks at 10 minutes a day, on Cubi’s plan.
+
+=== compare
+tag: About Cubi
+card: Cubi compared with videos, guides and solvers
+title: Cubi vs Videos, Guides and Cube Solvers: Which to Pick
+description: Should you learn a 3×3 cube with an app, a video, a written guide or a cube solver? A short, honest comparison of what each one does best.
+
+# Cubi compared with videos, guides and solvers
+
+> Pick Cubi if you want to learn by turning and be corrected as you go. Pick a video or a written guide if you want to learn for free with a cube in your hands. Pick a solver if you only need one cube solved now.
+
+## At a glance
+
+| What matters | Cubi | Video | Written guide | Solver |
+| You learn to solve it yourself | Yes | Yes | Yes | No |
+| Notices your wrong turns | Yes, on the 3D cube | No | No | Usually not |
+| You need your own cube | No | To practice, yes | To practice, yes | Yes |
+| Pace | 2-minute lessons | You pause and rewind | You read at your own pace | One list of moves |
+| Price | First lesson free, then Cubi Pro | Usually free | Usually free | Often free |
+
+## When is each one the better choice?
+
+- **Video:** you like to watch someone’s hands, and you don’t mind pausing.
+- **Written guide:** you want to look up a step quickly. Ours is free: [how to solve a 3×3 cube](how-to-solve-a-3x3-cube).
+- **Solver:** you want this one cube solved. The next scramble needs a new list of moves.
+- **Cubi:** you want to know right away when a turn is wrong, and practice a little every day.
+
+## Common questions
+
+### Can I use Cubi together with a video or a guide?
+
+Yes. Cubi teaches a beginner’s method that goes layer by layer. Other guides may use different moves for the same step, so stick to one until your first solve.
+
+### Is Cubi better than a free video?
+
+Not for everyone. If a video already works for you, you don’t need Cubi. It helps if you keep losing your place or don’t notice where a turn went wrong. The first lesson is free, so you can try it.

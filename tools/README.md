@@ -5,6 +5,8 @@
 the HTML. The build stops if a language is missing a text, a step, a move or a link.
 
 - A new guide: add a section to every language file and a picture to `CARDS` in `build.py`.
+- What Cubi is, who it’s for and how it compares are written like guides, listed in `ABOUT`.
+  Change `ABOUT_UPDATED` when you edit them.
 - When payments work on app.trycubi.app: set `WEB_APP = True` in `build.py`.
 - `UPDATED` in `build.py` is the date shown on the guides.
 - Prices are in the language files and have to match the stores.

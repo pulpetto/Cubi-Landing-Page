@@ -2,7 +2,7 @@
 """Builds the home page, pricing page and guides in every language. Run it after changing a
 text in text/ or a template: python3 tools/site/build.py
 
-It writes index.html, pricing/, guides/, the language folders, assets/guides, sitemap.xml
+It writes index.html, pricing/, guides/, the pages about the app (ABOUT), the language folders, assets/guides, sitemap.xml
 and llms.txt. Don't edit those by hand. Privacy, terms and refunds are only in English and
 are ordinary files.
 """
@@ -19,19 +19,22 @@ ROOT = HERE.parent.parent
 SITE = "https://trycubi.app"
 LANGUAGES = "en de es fr it pt pl ru tr ja ko zh".split()
 UPDATED = "2026-12-23"
+ABOUT_UPDATED = "2026-12-25"
 
 # Turn on when payments work on app.trycubi.app: links to the web app and says progress syncs.
 WEB_APP = False
 
 APPLE = "https://apps.apple.com/app/id6828014930"
 GOOGLE = "https://play.google.com/store/apps/details?id=app.trycubi"
-FAQ = "cube rubik free saved restore cancel refund".split()
+FAQ = "what who compare cube rubik free saved restore cancel refund".split()
 CARDS = {
     "how-to-solve-a-3x3-cube": "first-solve.svg",
     "cube-notation": "notation.svg",
     "white-cross": "cross.svg",
     "get-faster": "practice.svg",
 }
+# Short pages about the app, and their names in the FAQ links. They are written like guides.
+ABOUT = {"what": "what-is-cubi", "who": "who-is-cubi-for", "compare": "compare"}
 
 # Cube pictures. Yellow is on top and green in front, as in the app, except for the cross.
 LAYER1 = "D DF DR DB DL DFR DFL DBR DBL F R B L"
@@ -99,10 +102,14 @@ def bare(text):
     return plain(re.sub(r"<[^>]+>", "", text))
 
 
+def link(lang, slug):
+    return path(lang, f"guides/{slug}" if slug in CARDS else slug)
+
+
 def inline(text, lang):
     text = re.sub(r"`([^`]+)`", r"<code>\1</code>", text)
     text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
-    return re.sub(r"\[([^\]]+)\]\(([\w-]+)\)", lambda m: f'<a href="{path(lang, "guides/" + m[2])}">{m[1]}</a>', text)
+    return re.sub(r"\[([^\]]+)\]\(([\w-]+)\)", lambda m: f'<a href="{link(lang, m[2])}">{m[1]}</a>', text)
 
 
 def render(blocks, words):
@@ -227,6 +234,7 @@ def build(words, built):
             else f'<a href="{path(code, page)}" hreflang="{code}" lang="{code}">{names[code]}</a>'
             for code in built
         )
+        about = " ".join(f'<a href="{path(lang, slug)}">{words["guides"][slug]["card"]}</a>' for slug in ABOUT.values())
         footer = f"""<footer class="wrapper">
       <a class="brand" href="{path(lang)}"><img class="icon" src="/assets/cubi_icon.png" width="38" height="38" alt="" />Cubi</a>
       <a href="{path(lang, "pricing")}">{words["pricing"]}</a>
@@ -234,6 +242,7 @@ def build(words, built):
       <a href="/privacy/">{words["privacy"]}</a>
       <a href="/terms/">{words["terms"]}</a>
       <span>© 2026 Wiktor Baron</span>
+      <nav class="about" aria-label="{words["guides"]["what-is-cubi"]["tag"]}">{about} <a href="{path(lang)}#faq">{words["nav_faq"]}</a></nav>
       <nav class="languages" aria-label="{words["languages"]}">{languages}</nav>
       <small>{words["trademark"]}</small>
     </footer>"""
@@ -249,7 +258,8 @@ def build(words, built):
         }
 
     # Home
-    answers = {key: words[f"a_{key}"].replace("{pricing}", path(lang, "pricing")) for key in FAQ}
+    links = {"pricing": "pricing", **ABOUT}
+    answers = {key: re.sub(r"\{(\w+)\}", lambda m: path(lang, links[m[1]]), words[f"a_{key}"]) for key in FAQ}
     if WEB_APP:
         answers["saved"] = words["a_saved_web"]
     values = common("")
@@ -337,30 +347,32 @@ def build(words, built):
         <p>{values["language_links"]}</p>"""
     pages["pricing"] = fill("pricing.html", values)
 
-    # Guides
+    # Guides and the pages about the app
     toggle = re.search(r'<button class="theme-toggle".*?</button>', (HERE / "home.html").read_text(), re.S)[0]
-    for slug in CARDS:
+    for slug in [*CARDS, *ABOUT.values()]:
         guide = words["guides"][slug]
-        page = f"guides/{slug}"
+        about = slug not in CARDS
+        page = slug if about else f"guides/{slug}"
+        updated = ABOUT_UPDATED if about else UPDATED
         content, faq = render(guide["blocks"], words)
         # The date goes under the title.
         content = content.replace(
-            "</h1>", f'</h1>\n<p class="updated">{w["g_updated"]}: <time datetime="{UPDATED}">{UPDATED}</time></p>', 1
+            "</h1>", f'</h1>\n<p class="updated">{w["g_updated"]}: <time datetime="{updated}">{updated}</time></p>', 1
         )
         values = common(page) | {key: guide[key] for key in ("title", "description")}
         url = values["url"]
         graph = [
             {
-                "@type": "Article",
-                "@id": f"{url}#article",
-                "headline": guide["card"],
+                "@type": "WebPage" if about else "Article",
+                "@id": f"{url}#{'page' if about else 'article'}",
+                **({"name": guide["card"], "about": {"@id": f"{SITE}/#app"}} if about else {"headline": guide["card"]}),
                 "description": guide["description"],
                 "url": url,
                 "mainEntityOfPage": url,
                 "image": f"{SITE}/assets/og-image.jpg",
                 "inLanguage": lang,
-                "datePublished": UPDATED,
-                "dateModified": UPDATED,
+                "datePublished": updated,
+                "dateModified": updated,
                 "author": {"@id": f"{SITE}/#organization"},
                 "publisher": {"@id": f"{SITE}/#organization"},
             },
@@ -375,11 +387,16 @@ def build(words, built):
         ]
         if faq:
             graph.append(questions(faq, url))
+        if about:
+            graph.append(app(words, SITE + path(lang)))
         values |= {
             "content": content,
             "jsonld": script(graph),
             "theme_toggle": toggle,
-            "cards": cards(words, [other for other in CARDS if other != slug]),
+            "top_link": f'<span class="tag">{guide["tag"]}</span>'
+            if about
+            else f'<a class="tag" href="{path(lang)}#guides">{words["nav_guides"]}</a>',
+            "cards": cards(words, [other for other in CARDS if other != slug][:3]),
         }
         pages[page] = fill("guide.html", values)
 
@@ -430,15 +447,16 @@ for page in pages:
     links = "".join(
         f'\n    <xhtml:link rel="alternate" hreflang="{code}" href="{SITE}{path(code, page)}"/>' for code in built
     )
-    urls += [f"  <url>\n    <loc>{SITE}{path(lang, page)}</loc>\n    <lastmod>{UPDATED}</lastmod>{links}\n  </url>" for lang in built]
+    updated = ABOUT_UPDATED if page in ("", *ABOUT.values()) else UPDATED
+    urls += [f"  <url>\n    <loc>{SITE}{path(lang, page)}</loc>\n    <lastmod>{updated}</lastmod>{links}\n  </url>" for lang in built]
 urls += [f"  <url>\n    <loc>{SITE}/{page}/</loc>\n    <lastmod>2026-12-23</lastmod>\n  </url>" for page in ("privacy", "terms", "refunds")]
 (ROOT / "sitemap.xml").write_text(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
     'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(urls) + "\n</urlset>\n"
 )
 
-guides = "\n".join(
-    f"- [{guide['card']}]({SITE}{path('en', 'guides/' + slug)}): {guide['description']}" for slug, guide in english["guides"].items()
+listed = lambda slugs: "\n".join(
+    f"- [{english['guides'][slug]['card']}]({SITE}{link('en', slug)}): {english['guides'][slug]['description']}" for slug in slugs
 )
 (ROOT / "llms.txt").write_text(f"""# Cubi
 
@@ -448,9 +466,13 @@ guides = "\n".join(
 - [Google Play]({GOOGLE})
 - [Pricing]({SITE}/pricing/): {english["p_description"]}
 
+## About Cubi
+
+{listed(ABOUT.values())}
+
 ## Guides
 
-{guides}
+{listed(CARDS)}
 
 ## Other languages
 

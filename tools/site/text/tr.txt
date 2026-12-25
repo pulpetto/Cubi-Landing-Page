@@ -61,6 +61,12 @@ screen3_alt: Cubi'de 12 günlük seri.
 guides_text: Küp seni zorladığında okuyabileceğin kısa ve ücretsiz yazılar.
 faq_title: Başlamadan önce
 faq_more: Başka bir sorun mu var? <a href="mailto:developer@breadlabs.app">Cubi'ye yaz</a>
+q_what: Cubi nedir?
+a_what: Cubi, 3×3 küpü kendi başına çözmeyi yaklaşık iki dakikalık derslerle öğreten bir iPhone, iPad ve Android uygulamasıdır. <a href="{what}">Cubi hakkında daha fazlası</a>
+q_who: Cubi kimler için?
+a_who: Yeni başlayanlar için. Hiç 3×3 çözmediysen, bir kez pes ettiysen ya da hâlâ rehbere ihtiyacın varsa sana göre. <a href="{who}">Sana uygun mu, gör</a>
+q_compare: Cubi'nin videolardan ve küp çözücülerden farkı ne?
+a_compare: Video sana hamleleri gösterir, çözücü ise tek bir karışık küpün hamlelerini verir. Cubi'de küpü sen çevirirsin ve her karışık küpü çözebilene kadar yanlışların düzeltilir. <a href="{compare}">Karşılaştırmayı gör</a>
 q_cube: Gerçek bir küpe ihtiyacım var mı?
 a_cube: Hayır. Bütün hamleleri uygulamadaki 3D küpte öğrenebilirsin. Evde bir 3×3 küpün varsa dersleri onunla da takip edebilirsin.
 q_rubik: Rubik küpüyle çalışır mı?
@@ -393,3 +399,110 @@ Her seferinde tek bir şey üzerinde çalış. Üçünü birden denersen bir sü
 ## Peki sonra?
 
 Duraksamadan çözdüğünde sıradaki büyük adım, beyaz bir köşeyi orta katman kenarıyla birlikte yerleştirmektir. Buna İngilizce “first two layers” sözünden **F2L** denir ve [başlangıç yönteminin](how-to-solve-a-3x3-cube) 2. ve 3. adımlarının yerini alır.
+
+=== what-is-cubi
+tag: Cubi hakkında
+card: Cubi nedir?
+title: Cubi Nedir? 3×3 Küp Çözmeyi Öğreten Uygulama
+description: Cubi, 3×3 küpü kendi başına çözmeyi 2 dakikalık derslerle öğreten bir iPhone, iPad ve Android uygulamasıdır. Nasıl çalışır, ne kadar tutar?
+
+# Cubi nedir?
+
+> Cubi, 3×3 küpü kendi başına çözmeyi öğreten bir iPhone, iPad ve Android uygulamasıdır. 3D küpü çevirerek öğrenirsin: ilk hamleden çözülmüş küpe kadar, yaklaşık iki dakikalık derslerle.
+
+## Nasıl çalışır?
+
+- **Küpü sen çevirirsin.** Hamle yanlışsa Cubi onu geri alır ve hangisini deneyeceğini söyler.
+- **İpucu isteyebilirsin.** Takıldığında Cubi sana sonraki hamleyi gösterir.
+- **Katman katman ilerlersin.** Önce beyaz artı, sonra küpün geri kalanı, küçük adımlarla.
+- **Harfleri bilmen gerekmez.** Dersler hamleleri kelimelerle ya da küp notasyonuyla gösterir.
+
+## Küpe ihtiyacım var mı?
+
+Hayır. Her şey uygulamadaki 3D küpte olur. 3×3 küpün varsa dersleri onunla da takip edebilirsin.
+
+## Ne kadar tutar?
+
+İlk ders ücretsiz. Cubi Pro bütün kursu yıllık abonelikle ya da tek seferlik satın almayla açar. Reklam yok. [Fiyatları gör](pricing)
+
+## Cubi bir küp çözücü mü?
+
+Hayır. Küpünü tarayıp sana hamle listesi vermez. Her karışık küpte işe yarayan bir yöntem öğretir, yani bir sonraki küp için uygulamaya ihtiyacın kalmaz.
+
+Devamı: [Cubi kimler için](who-is-cubi-for) ve [Cubi'nin videolar, rehberler ve çözücülerle karşılaştırması](compare).
+
+=== who-is-cubi-for
+tag: Cubi hakkında
+card: Cubi kimler için?
+title: Cubi Kimler İçin? 3×3 Küpe Yeni Başlayanlar İçin
+description: Cubi, hiç 3×3 küp çözmemiş, pes etmiş ya da hâlâ rehbere ihtiyaç duyan yeni başlayanlar için. Kime uygun, kime değil, burada gör.
+
+# Cubi kimler için?
+
+> Cubi yeni başlayanlar için: hiç 3×3 küp çözmemiş, bir kez pes etmiş ya da yalnızca rehbere bakarak çözebilen herkes için. Küpünün olması ya da hamleleri bilmen gerekmez.
+
+## Cubi sana göre, eğer
+
+- hiç küp çözmediysen ve nereden başlayacağını bilmiyorsan
+- bir kez deneyip takıldıysan
+- çözebiliyorsan ama yalnızca yanında video ya da rehber varken
+- bütün bir akşamın değil, günde birkaç dakikan varsa
+- çocuklarınla birlikte öğrenmek istiyorsan
+
+## Cubi sana göre değil, eğer
+
+- zaten kendi başına çözüyor ve ileri hız yöntemleri arıyorsan
+- 2×2, 4×4 ya da başka bir bulmaca öğrenmek istiyorsan, çünkü Cubi yalnızca 3×3 öğretir
+- yalnızca şu anda bir küpün çözülmesini istiyorsan, çünkü çözücü daha hızlıdır
+
+Emin değil misin? [Cubi'nin videolar, rehberler ve çözücülerle karşılaştırmasına](compare) bak.
+
+## Sık sorulan sorular
+
+### Matematiğimin iyi olması gerekir mi?
+
+Hayır. Birkaç kısa hamle dizisini ve bunları ne zaman kullanacağını öğrenirsin.
+
+### Çocuklar Cubi kullanabilir mi?
+
+Evet, kısa yönergeleri okuyabiliyorlarsa. Cubi'de reklam, sohbet ya da sosyal özellik yoktur ve hesap açmak isteğe bağlıdır. Ebeveynler satın almaları Apple ya da Google'ın ebeveyn denetimleriyle onaylayabilir.
+
+### Öğrenmek ne kadar sürer?
+
+Cubi'nin planıyla günde 10 dakika, yaklaşık iki hafta.
+
+=== compare
+tag: Cubi hakkında
+card: Cubi, videolar, rehberler ve çözücüler
+title: Cubi, Video, Rehber ya da Küp Çözücü: Hangisi?
+description: 3×3 küp için uygulama mı, video mu, yazılı rehber mi, çözücü mü? Her birinin en iyi yaptığı işin kısa ve dürüst karşılaştırması.
+
+# Cubi, videolar, rehberler ve çözücüler
+
+> Çevirerek öğrenmek ve o anda düzeltilmek istiyorsan Cubi'yi seç. Elinde küple ücretsiz öğrenmek istiyorsan video ya da yazılı rehber seç. Yalnızca şu anda bir küpün çözülmesini istiyorsan çözücü seç.
+
+## Kısaca
+
+| Önemli olan | Cubi | Video | Yazılı rehber | Çözücü |
+| Kendin çözmeyi öğrenirsin | Evet | Evet | Evet | Hayır |
+| Yanlış hamleni fark eder | Evet, 3D küpte | Hayır | Hayır | Genellikle hayır |
+| Kendi küpün gerekir | Hayır | Alıştırma için evet | Alıştırma için evet | Evet |
+| Tempo | 2 dakikalık dersler | Durdurup geri sararsın | Kendi hızında okursun | Tek bir hamle listesi |
+| Fiyat | İlk ders ücretsiz, sonra Cubi Pro | Genellikle ücretsiz | Genellikle ücretsiz | Çoğu zaman ücretsiz |
+
+## Hangisi ne zaman daha iyi?
+
+- **Video:** Birinin ellerini izlemeyi seviyorsan ve durdurmak seni rahatsız etmiyorsa.
+- **Yazılı rehber:** Bir adıma hızlıca bakmak istiyorsan. Bizimki ücretsiz: [3×3 küp nasıl çözülür](how-to-solve-a-3x3-cube).
+- **Çözücü:** Yalnızca bu küpü çözmek istiyorsan. Sonraki küp için yeni bir liste gerekir.
+- **Cubi:** Yanlış hamleyi hemen öğrenmek ve her gün biraz alıştırma yapmak istiyorsan.
+
+## Sık sorulan sorular
+
+### Cubi'yi bir video ya da rehberle birlikte kullanabilir miyim?
+
+Evet. Cubi, katman katman ilerleyen bir başlangıç yöntemi öğretir. Başka rehberler aynı adımda farklı hamleler kullanabilir, bu yüzden ilk çözümüne kadar birinde kal.
+
+### Cubi ücretsiz bir videodan daha mı iyi?
+
+Herkes için değil. Video sana yetiyorsa Cubi'ye ihtiyacın yok. Sık sık yerini kaybediyorsan ya da nerede yanlış yaptığını fark etmiyorsan işe yarar. İlk ders ücretsiz, yani deneyebilirsin.

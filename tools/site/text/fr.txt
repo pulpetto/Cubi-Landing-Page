@@ -61,6 +61,12 @@ screen3_alt: Une série de 12 jours dans Cubi.
 guides_text: Des lectures courtes et gratuites pour quand un cube te résiste.
 faq_title: Avant de commencer
 faq_more: Une autre question ? <a href="mailto:developer@breadlabs.app">Écris à Cubi</a>
+q_what: Qu’est-ce que Cubi ?
+a_what: Cubi est une appli pour iPhone, iPad et Android qui t’apprend à résoudre un cube 3×3 par toi-même, en leçons d’environ deux minutes. <a href="{what}">En savoir plus sur Cubi</a>
+q_who: À qui s’adresse Cubi ?
+a_who: Aux débutants. Cubi est pour toi si tu n’as jamais résolu un 3×3, si tu as abandonné ou s’il te faut encore un guide. <a href="{who}">Vois si Cubi te convient</a>
+q_compare: Quelle différence avec les vidéos et les solveurs de cube ?
+a_compare: Une vidéo te montre les mouvements, et un solveur te donne ceux d’un seul mélange. Avec Cubi, tu tournes toi-même et tes erreurs sont corrigées, jusqu’à savoir résoudre n’importe quel mélange. <a href="{compare}">Voir la comparaison</a>
 q_cube: Est-ce qu’il me faut un vrai cube ?
 a_cube: Non. Tu peux apprendre tous les mouvements sur le cube 3D de l’appli. Si tu as un 3×3 chez toi, tu peux aussi suivre avec lui.
 q_rubik: Est-ce que ça marche avec un Rubik’s Cube ?
@@ -393,3 +399,110 @@ Travaille une seule chose à la fois. Si tu essaies les trois en même temps, to
 ## Et après ?
 
 Quand tu résous sans pause, la grande étape suivante est de placer un coin blanc en même temps que son arête du milieu. Ça s’appelle le **F2L**, de l’anglais « first two layers », et ça remplace les étapes 2 et 3 de la [méthode pour débutants](how-to-solve-a-3x3-cube).
+
+=== what-is-cubi
+tag: À propos de Cubi
+card: Qu’est-ce que Cubi ?
+title: Qu’est-ce que Cubi ? L’appli pour apprendre le cube 3×3
+description: Cubi est une appli pour iPhone, iPad et Android qui t’apprend à résoudre un cube 3×3 par toi-même, en leçons de 2 minutes. Fonctionnement et prix.
+
+# Qu’est-ce que Cubi ?
+
+> Cubi est une appli pour iPhone, iPad et Android qui t’apprend à résoudre un cube 3×3 par toi-même. Tu apprends en tournant un cube 3D, en leçons d’environ deux minutes, du premier mouvement au cube résolu.
+
+## Comment ça marche ?
+
+- **C’est toi qui tournes.** Si tu te trompes, Cubi annule le mouvement et te dit lequel essayer.
+- **Tu peux demander un indice.** Quand tu bloques, Cubi te montre le mouvement suivant.
+- **Tu avances couche par couche.** D’abord la croix blanche, puis le reste du cube, petit à petit.
+- **Pas besoin de connaître les lettres.** Les leçons montrent les mouvements avec des mots ou avec la notation du cube.
+
+## Est-ce qu’il me faut un cube ?
+
+Non. Tout se passe sur le cube 3D de l’appli. Si tu as un 3×3, tu peux suivre avec lui.
+
+## Combien ça coûte ?
+
+La première leçon est gratuite. Cubi Pro débloque le cours complet, avec un abonnement annuel ou un achat unique. Il n’y a pas de pub. [Voir les prix](pricing)
+
+## Cubi est-il un solveur de cube ?
+
+Non. Cubi ne scanne pas ton cube et ne te donne pas une liste de mouvements. Il t’apprend une méthode qui marche pour tous les mélanges : pour le suivant, tu n’auras plus besoin de l’appli.
+
+À lire ensuite : [à qui s’adresse Cubi](who-is-cubi-for) et [Cubi comparé aux vidéos, guides et solveurs](compare).
+
+=== who-is-cubi-for
+tag: À propos de Cubi
+card: À qui s’adresse Cubi ?
+title: À qui s’adresse Cubi ? Aux débutants du cube 3×3
+description: Cubi s’adresse aux débutants qui n’ont jamais résolu un cube 3×3, ont abandonné ou ont encore besoin d’un guide. À qui il convient, et à qui non.
+
+# À qui s’adresse Cubi ?
+
+> Cubi s’adresse aux débutants : à ceux qui n’ont jamais résolu un cube 3×3, qui ont abandonné ou qui n’y arrivent qu’avec un guide sous les yeux. Tu n’as pas besoin d’un cube ni de connaître un seul mouvement.
+
+## Cubi est pour toi si
+
+- tu n’as jamais résolu un cube et tu ne sais pas par où commencer
+- tu as essayé une fois et tu as bloqué
+- tu sais le résoudre, mais seulement avec une vidéo ou un guide à côté
+- tu as quelques minutes par jour, pas une soirée entière
+- tu veux apprendre avec tes enfants
+
+## Cubi n’est pas pour toi si
+
+- tu résous déjà le cube par toi-même et tu cherches des méthodes de vitesse avancées
+- tu veux apprendre un 2×2, un 4×4 ou un autre casse-tête, car Cubi n’enseigne que le 3×3
+- tu veux juste un cube résolu tout de suite, car un solveur est plus rapide
+
+Tu hésites ? Regarde [Cubi comparé aux vidéos, guides et solveurs](compare).
+
+## Questions fréquentes
+
+### Faut-il être bon en maths ?
+
+Non. Tu apprends quelques courtes séquences de mouvements et quand les utiliser.
+
+### Les enfants peuvent-ils utiliser Cubi ?
+
+Oui, s’ils savent lire de courtes consignes. Cubi n’a ni pub, ni chat, ni fonctions sociales, et le compte est facultatif. Les parents peuvent approuver les achats avec le contrôle parental d’Apple ou de Google.
+
+### Combien de temps faut-il pour apprendre ?
+
+Environ deux semaines à 10 minutes par jour, avec le plan de Cubi.
+
+=== compare
+tag: À propos de Cubi
+card: Cubi comparé aux vidéos, guides et solveurs
+title: Cubi, vidéo, guide ou solveur de cube : que choisir ?
+description: Appli, vidéo, guide écrit ou solveur pour le cube 3×3 ? Une comparaison courte et honnête de ce que chacun fait le mieux.
+
+# Cubi comparé aux vidéos, guides et solveurs
+
+> Choisis Cubi si tu veux apprendre en tournant et être corrigé au fur et à mesure. Choisis une vidéo ou un guide écrit si tu veux apprendre gratuitement avec un cube en main. Choisis un solveur s’il te faut juste un cube résolu maintenant.
+
+## En un coup d’œil
+
+| Ce qui compte | Cubi | Vidéo | Guide écrit | Solveur |
+| Tu apprends à le résoudre toi-même | Oui | Oui | Oui | Non |
+| Repère tes erreurs | Oui, sur le cube 3D | Non | Non | En général non |
+| Il te faut ton propre cube | Non | Pour t’exercer, oui | Pour t’exercer, oui | Oui |
+| Rythme | Leçons de 2 minutes | Tu mets en pause et tu reviens en arrière | Tu lis à ton rythme | Une liste de mouvements |
+| Prix | Première leçon gratuite, puis Cubi Pro | En général gratuit | En général gratuit | Souvent gratuit |
+
+## Quand choisir l’un ou l’autre ?
+
+- **Vidéo :** tu aimes regarder les mains de quelqu’un et mettre en pause ne te gêne pas.
+- **Guide écrit :** tu veux retrouver une étape rapidement. Le nôtre est gratuit : [comment résoudre un cube 3×3](how-to-solve-a-3x3-cube).
+- **Solveur :** tu veux résoudre ce cube-là. Le prochain mélange demandera une nouvelle liste.
+- **Cubi :** tu veux savoir tout de suite si un mouvement est faux et t’exercer un peu chaque jour.
+
+## Questions fréquentes
+
+### Puis-je utiliser Cubi avec une vidéo ou un guide ?
+
+Oui. Cubi enseigne une méthode pour débutants, couche par couche. D’autres guides peuvent utiliser d’autres mouvements pour la même étape, alors garde le même jusqu’à ton premier cube résolu.
+
+### Cubi est-il mieux qu’une vidéo gratuite ?
+
+Pas pour tout le monde. Si une vidéo te suffit, tu n’as pas besoin de Cubi. Il t’aide si tu perds souvent le fil ou si tu ne vois pas où tu t’es trompé. La première leçon est gratuite, alors tu peux essayer.
