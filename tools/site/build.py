@@ -22,7 +22,7 @@ UPDATED = "2026-12-23"
 ABOUT_UPDATED = "2026-12-25"
 
 # Turn on when payments work on app.trycubi.app: links to the web app and says progress syncs.
-WEB_APP = False
+WEB_APP = True
 
 APPLE = "https://apps.apple.com/app/id6828014930"
 GOOGLE = "https://play.google.com/store/apps/details?id=app.trycubi"
