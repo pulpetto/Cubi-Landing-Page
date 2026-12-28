@@ -85,7 +85,7 @@ a_refund: Płatności obsługuje Apple lub Google, więc zwroty działają wedł
 end_title: Pierwsza ułożona kostka zaczyna się od jednego ruchu.
 end_text: Wypróbuj pierwszą lekcję za darmo. Wystarczy telefon.
 end_text_web: Wypróbuj pierwszą lekcję za darmo. Wystarczy telefon albo <a href="https://app.trycubi.app">komputer</a>.
-web: Siedzisz przy komputerze? <a href="https://app.trycubi.app">Ucz się w przeglądarce</a>
+web: <small>Bez pobierania</small>Ucz się w przeglądarce
 qr_alt: Kod QR, który otwiera trycubi.app na telefonie
 qr: Zeskanuj telefonem
 get_close: Zamknij okno pobierania

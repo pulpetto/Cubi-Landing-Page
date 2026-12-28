@@ -85,7 +85,7 @@ a_refund: 付款由 Apple 或 Google 处理，因此退款按它们的规定进�
 end_title: 第一次还原，从转一下开始。
 end_text: 免费试试第一节课，有手机就行。
 end_text_web: 免费试试第一节课，有手机或<a href="https://app.trycubi.app">电脑</a>就行。
-web: 在用电脑？<a href="https://app.trycubi.app">在浏览器里学</a>
+web: <small>无需下载</small>在浏览器里学
 qr_alt: 用手机打开 trycubi.app 的二维码
 qr: 用手机扫一扫
 get_close: 关闭下载选项

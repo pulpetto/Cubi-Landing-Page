@@ -85,7 +85,7 @@ a_refund: Zahlungen laufen über Apple oder Google, deshalb gelten für Erstattu
 end_title: Dein erster gelöster Würfel beginnt mit einem Zug.
 end_text: Probier die erste Lektion gratis aus. Du brauchst nur dein Handy.
 end_text_web: Probier die erste Lektion gratis aus. Du brauchst nur dein Handy oder <a href="https://app.trycubi.app">deinen Computer</a>.
-web: Am Computer? <a href="https://app.trycubi.app">Lerne im Browser</a>
+web: <small>Ohne Download</small>Lerne im Browser
 qr_alt: QR-Code, der trycubi.app auf dem Handy öffnet
 qr: Mit dem Handy scannen
 get_close: Download-Auswahl schließen

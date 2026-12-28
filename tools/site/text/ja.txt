@@ -85,7 +85,7 @@ a_refund: お支払いはAppleかGoogleが処理するため、返金もそれ�
 end_title: はじめての完成は、1手から始まる。
 end_text: 最初のレッスンを無料で試そう。スマホがあれば十分。
 end_text_web: 最初のレッスンを無料で試そう。スマホか<a href="https://app.trycubi.app">パソコン</a>があれば十分。
-web: パソコンを使ってる？ <a href="https://app.trycubi.app">ブラウザで学ぶ</a>
+web: <small>ダウンロード不要</small>ブラウザで学ぶ
 qr_alt: スマホでtrycubi.appを開くQRコード
 qr: スマホで読み取る
 get_close: ダウンロード画面を閉じる
