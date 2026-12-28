@@ -91,7 +91,10 @@
       }
     },
     {
-      "@type": "MobileApplication",
+      "@type": [
+        "MobileApplication",
+        "WebApplication"
+      ],
       "@id": "https://trycubi.app/#app",
       "name": "Cubi",
       "description": "2분짜리 레슨으로 3×3 큐브를 혼자 맞추는 법을 배워요. Cubi의 첫 레슨은 무료예요.",
@@ -101,7 +104,7 @@
         "https://apps.apple.com/app/id6828014930",
         "https://play.google.com/store/apps/details?id=app.trycubi"
       ],
-      "operatingSystem": "iOS, Android",
+      "operatingSystem": "iOS, Android, Web",
       "applicationCategory": "EducationalApplication",
       "inLanguage": [
         "en",
@@ -199,7 +202,7 @@
           "name": "진행 상황은 어디에 저장되나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "사용 중인 기기에 저장돼요."
+            "text": "사용 중인 기기에 저장돼요. 휴대폰과 컴퓨터에서 함께 쓰려면 설정에서 Google이나 Apple로 로그인하세요. 진행 상황과 Cubi Pro가 그대로 따라와요. 계정은 선택 사항이에요."
           }
         },
         {
@@ -307,6 +310,7 @@
                 <span><small>다운로드하기</small>Google Play</span>
               </a>
             </div>
+            <p>컴퓨터를 쓰고 있나요? <a href="https://app.trycubi.app">브라우저에서 배우기</a></p>
             <ul class="perks">
               <li><svg aria-hidden="true"><use href="#check"/></svg>첫 레슨 무료</li>
               <li><svg aria-hidden="true"><use href="#check"/></svg>광고 없음</li>
@@ -477,7 +481,7 @@
         </details>
         <details>
           <summary>진행 상황은 어디에 저장되나요?</summary>
-          <p>사용 중인 기기에 저장돼요.</p>
+          <p>사용 중인 기기에 저장돼요. 휴대폰과 컴퓨터에서 함께 쓰려면 설정에서 Google이나 Apple로 로그인하세요. 진행 상황과 Cubi Pro가 그대로 따라와요. 계정은 선택 사항이에요.</p>
         </details>
         <details>
           <summary>새 기기에서 Cubi Pro를 어떻게 복원하나요?</summary>
@@ -498,7 +502,7 @@
         <div class="wrapper">
           <div>
             <h2 id="download-title">첫 완성은 한 번의 회전에서 시작돼요.</h2>
-            <p>첫 레슨을 무료로 해 보세요. 휴대폰만 있으면 돼요.</p>
+            <p>첫 레슨을 무료로 해 보세요. 휴대폰이나 <a href="https://app.trycubi.app">컴퓨터</a>만 있으면 돼요.</p>
             <div class="stores">
               <a href="https://apps.apple.com/app/id6828014930">
                 <svg aria-hidden="true"><use href="#apple"/></svg>

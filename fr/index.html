@@ -91,7 +91,10 @@
       }
     },
     {
-      "@type": "MobileApplication",
+      "@type": [
+        "MobileApplication",
+        "WebApplication"
+      ],
       "@id": "https://trycubi.app/#app",
       "name": "Cubi",
       "description": "Apprends à résoudre un cube 3×3 sans aide, avec des leçons de 2 minutes. La première leçon de Cubi est gratuite.",
@@ -101,7 +104,7 @@
         "https://apps.apple.com/app/id6828014930",
         "https://play.google.com/store/apps/details?id=app.trycubi"
       ],
-      "operatingSystem": "iOS, Android",
+      "operatingSystem": "iOS, Android, Web",
       "applicationCategory": "EducationalApplication",
       "inLanguage": [
         "en",
@@ -199,7 +202,7 @@
           "name": "Où ma progression est-elle enregistrée ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sur ton appareil."
+            "text": "Sur ton appareil. Pour utiliser Cubi sur ton téléphone et ton ordinateur, connecte-toi avec Google ou Apple dans les Réglages : ta progression et Cubi Pro te suivent. Le compte est facultatif."
           }
         },
         {
@@ -307,6 +310,7 @@
                 <span><small>Disponible sur</small>Google Play</span>
               </a>
             </div>
+            <p>Sur un ordinateur ? <a href="https://app.trycubi.app">Apprends dans ton navigateur</a></p>
             <ul class="perks">
               <li><svg aria-hidden="true"><use href="#check"/></svg>Première leçon gratuite</li>
               <li><svg aria-hidden="true"><use href="#check"/></svg>Sans pub</li>
@@ -477,7 +481,7 @@
         </details>
         <details>
           <summary>Où ma progression est-elle enregistrée ?</summary>
-          <p>Sur ton appareil.</p>
+          <p>Sur ton appareil. Pour utiliser Cubi sur ton téléphone et ton ordinateur, connecte-toi avec Google ou Apple dans les Réglages : ta progression et Cubi Pro te suivent. Le compte est facultatif.</p>
         </details>
         <details>
           <summary>Comment retrouver Cubi Pro sur un nouvel appareil ?</summary>
@@ -498,7 +502,7 @@
         <div class="wrapper">
           <div>
             <h2 id="download-title">Ton premier cube résolu commence par un mouvement.</h2>
-            <p>Essaie la première leçon gratuitement. Ton téléphone suffit.</p>
+            <p>Essaie la première leçon gratuitement. Ton téléphone suffit, ou <a href="https://app.trycubi.app">ton ordinateur</a>.</p>
             <div class="stores">
               <a href="https://apps.apple.com/app/id6828014930">
                 <svg aria-hidden="true"><use href="#apple"/></svg>
