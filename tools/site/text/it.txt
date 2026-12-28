@@ -85,7 +85,7 @@ a_refund: I pagamenti sono gestiti da Apple o Google, quindi i rimborsi seguono 
 end_title: Il tuo primo cubo risolto inizia con una mossa.
 end_text: Prova gratis la prima lezione. Ti basta il telefono.
 end_text_web: Prova gratis la prima lezione. Ti basta il telefono, o <a href="https://app.trycubi.app">il computer</a>.
-web: Sei al computer? <a href="https://app.trycubi.app">Impara nel browser</a>
+web: <small>Senza scaricare nulla</small>Impara nel browser
 qr_alt: Codice QR per aprire trycubi.app sul telefono
 qr: Inquadralo con il telefono
 get_close: Chiudi le opzioni di download

@@ -85,7 +85,7 @@ a_refund: Ödemeleri Apple veya Google yürütür, bu yüzden iadeler onların k
 end_title: İlk çözümün tek bir hamleyle başlar.
 end_text: İlk dersi ücretsiz dene. Telefonun yeterli.
 end_text_web: İlk dersi ücretsiz dene. Telefonun ya da <a href="https://app.trycubi.app">bilgisayarın</a> yeterli.
-web: Bilgisayarda mısın? <a href="https://app.trycubi.app">Tarayıcında öğren</a>
+web: <small>İndirme gerekmez</small>Tarayıcında öğren
 qr_alt: Telefonda trycubi.app adresini açan QR kodu
 qr: Telefonunla tara
 get_close: İndirme seçeneklerini kapat

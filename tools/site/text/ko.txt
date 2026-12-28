@@ -85,7 +85,7 @@ a_refund: 결제는 Apple이나 Google이 처리하므로 환불도 각 회사�
 end_title: 첫 완성은 한 번의 회전에서 시작돼요.
 end_text: 첫 레슨을 무료로 해 보세요. 휴대폰만 있으면 돼요.
 end_text_web: 첫 레슨을 무료로 해 보세요. 휴대폰이나 <a href="https://app.trycubi.app">컴퓨터</a>만 있으면 돼요.
-web: 컴퓨터를 쓰고 있나요? <a href="https://app.trycubi.app">브라우저에서 배우기</a>
+web: <small>다운로드 필요 없음</small>브라우저에서 배우기
 qr_alt: 휴대폰에서 trycubi.app을 여는 QR 코드
 qr: 휴대폰으로 스캔하세요
 get_close: 다운로드 창 닫기

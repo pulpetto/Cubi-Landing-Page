@@ -23,6 +23,12 @@ ABOUT_UPDATED = "2026-12-25"
 
 # Turn on when payments work on app.trycubi.app: links to the web app and says progress syncs.
 WEB_APP = True
+WEB_BUTTON = """
+              <a class="web" href="https://app.trycubi.app">
+                <svg aria-hidden="true"><use href="#globe"/></svg>
+                <span>{}</span>
+                <svg class="go" aria-hidden="true"><use href="#arrow"/></svg>
+              </a>"""
 
 APPLE = "https://apps.apple.com/app/id6828014930"
 GOOGLE = "https://play.google.com/store/apps/details?id=app.trycubi"
@@ -283,7 +289,7 @@ def build(words, built):
             for key in FAQ
         ),
         "preview": "/assets/preview/" + ("" if lang == "en" else f"{lang}/"),
-        "web_link": f"            <p>{words['web']}</p>\n" if WEB_APP else "",
+        "web_button": WEB_BUTTON.format(words["web"]) if WEB_APP else "",
         "end": words["end_text_web" if WEB_APP else "end_text"],
         "jsonld": script([
             ORGANIZATION,

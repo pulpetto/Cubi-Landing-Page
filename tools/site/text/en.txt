@@ -87,7 +87,7 @@ a_refund: Payments are handled by Apple or Google, so refunds follow their polic
 end_title: Your first solve starts with one turn.
 end_text: Try your first lesson free. All you need is your phone.
 end_text_web: Try your first lesson free. All you need is your phone, or <a href="https://app.trycubi.app">your computer</a>.
-web: On a computer? <a href="https://app.trycubi.app">Learn in your browser</a>
+web: <small>No download needed</small>Learn in your browser
 qr_alt: QR code to open trycubi.app on your phone
 qr: Scan with your phone
 get_close: Close download options

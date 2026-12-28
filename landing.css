@@ -206,8 +206,9 @@ h1 span::after {
   transform: rotate(-4deg);
 }
 .stores {
-  display: flex;
-  align-items: stretch;
+  display: grid;
+  grid-template-columns: auto auto;
+  justify-content: start;
   gap: .75em;
   font-size: clamp(.85rem, 1.24vw, 1.0625rem);
 }
@@ -233,6 +234,22 @@ h1 span::after {
   white-space: nowrap;
 }
 .stores small { display: block; margin-bottom: .12em; font-weight: 500; font-size: .48em; letter-spacing: .01em; }
+.stores .web {
+  grid-column: 1 / -1;
+  gap: .8em;
+  background: #73e416;
+  color: #123d2b;
+  box-shadow: 0 .3em #37a400;
+  outline: 0;
+}
+.stores .web:hover { background: #82ee29; }
+.stores .web:active { box-shadow: 0 .06em #37a400; }
+.stores .web:focus-visible { outline: 3px solid var(--link); outline-offset: 5px; }
+.stores .web span { font: 600 1.48em/1.1 var(--heading); letter-spacing: 0; }
+html:not([lang="en"]) .stores .web span { font-weight: 850; }
+.stores .web small { font-weight: 700; font-size: .56em; }
+.stores .go { width: 1.6em; height: 1.6em; margin-left: auto; transition: transform .18s; }
+.stores .web:hover .go { transform: translateX(.3em); }
 .perks {
   display: flex;
   flex-wrap: wrap;
