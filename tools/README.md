@@ -11,6 +11,8 @@ the HTML. The build stops if a language is missing a text, a step, a move or a l
 - `UPDATED` in `build.py` is the date shown on the guides.
 - Prices are in the language files and have to match the stores.
 - Privacy, terms and refunds are only in English and are edited by hand.
+- `get/index.html` (trycubi.app/get) sends phones to their store and is edited by hand. Its links have to
+  match `APPLE` and `GOOGLE` in `build.py`.
 - Pages listed in `ENGLISH` in `build.py` are only in `en.txt`. The best-apps page has prices and
   ratings of other apps with the date they were checked, so check them again now and then.
 - The cube solver is a guide in `en.txt` with `{{tool}}` in it, which is `solver.html`. The logic is in
